@@ -1,0 +1,246 @@
+{
+    "title": "Malta Authorisation A Electrician Exam - Practice Quiz (20 Questions)",
+    "instructions": "Multiple choice. Select the best answer. Based on syllabus M1-M9.",
+    "questions": [
+        {
+            "id": 1,
+            "question": "What is Ohm's Law in its three forms for AC networks?",
+            "options": [
+                "A: V=IR, I=V/R, R=V/I",
+                "B: P=VI, V=P/I, I=P/V",
+                "C: P=I\u00b2R, V=P/I, R=P/I\u00b2",
+                "D: All of the above"
+            ],
+            "answer": "A",
+            "explanation": "Syllabus M1.3: Ohm's Law VIR, IVR, RVI applied to impedances in AC networks.[file:3]"
+        },
+        {
+            "id": 2,
+            "question": "What are peak, average, and RMS values for a sine wave?",
+            "options": [
+                "A: Peak = RMS \u00d7 \u221a2, Average = 0.637 \u00d7 Peak",
+                "B: RMS = Peak / \u221a2 (0.707 Peak), Average = 0.637 Peak",
+                "C: Form factor = RMS / Average \u2248 1.11",
+                "D: All B and C"
+            ],
+            "answer": "D",
+            "explanation": "M1.6: For sinusoidal waves, RMS=Peak/\u221a2, Average=0.637Peak, Form factor=1.11.[file:3][file:2]"
+        },
+        {
+            "id": 3,
+            "question": "Calculate voltage drop for 20A load, 50m cable (2.5mm\u00b2 Cu), 230V.",
+            "options": [
+                "A: \u22483.5%",
+                "B: VD = (2 \u00d7 mV/A/m \u00d7 I \u00d7 L)/1000 %VD=(VD/230)\u00d7100",
+                "C: Use mV/A/m from tables (\u224812 for 2.5mm\u00b2)",
+                "D: B and C correct"
+            ],
+            "answer": "D",
+            "explanation": "M1.7 & M5.48: %VD limited to 3-5%; formula VD=(2\u00d712\u00d720\u00d750)/1000=2.4V, 1%.[file:3]"
+        },
+        {
+            "id": 4,
+            "question": "Power factor definition and formula?",
+            "options": [
+                "A: PF = cos\u03c6 = P / (V I)",
+                "B: Reactive VAR = V I sin\u03c6",
+                "C: Apparent VA = V I",
+                "D: All correct"
+            ],
+            "answer": "D",
+            "explanation": "M1.21: Real power P=VI\u00d7PF, in single-phase AC.[file:3]"
+        },
+        {
+            "id": 5,
+            "question": "Transformer turns ratio K = Vs/Vp = ?",
+            "options": [
+                "A: Ns/Np",
+                "B: Ip/Is",
+                "C: Core/shell type single-phase",
+                "D: A and B"
+            ],
+            "answer": "D",
+            "explanation": "M1.22: Vs/Vp = Ns/Np, Is/Ip = Ns/Np.[file:3]"
+        },
+        {
+            "id": 6,
+            "question": "RCD types and applications?",
+            "options": [
+                "A: Type AC: sinusoidal only",
+                "B: Type A: +pulsating DC",
+                "C: Type B: +smooth DC",
+                "D: All for ELCB/RCD"
+            ],
+            "answer": "D",
+            "explanation": "M2.24: Sensitivity, delay; applications per type.[file:3]"
+        },
+        {
+            "id": 7,
+            "question": "Earth loop impedance Zs = ?",
+            "options": [
+                "A: Ze + (R1+R2) \u00d7 factor",
+                "B: Max values in BS7671 Tables 41.2-4",
+                "C: TT system needs RCD <30mA",
+                "D: All"
+            ],
+            "answer": "D",
+            "explanation": "M6.72: Zs=Ze+(R1+R2)\u00d71.2 (70\u00b0C PVC); disconnection 0.4s sockets.[file:3][file:1]"
+        },
+        {
+            "id": 8,
+            "question": "TT earthing system in Malta?",
+            "options": [
+                "A: Local earth electrode required",
+                "B: Ze max 21\u03a9",
+                "C: RCD mandatory",
+                "D: All"
+            ],
+            "answer": "D",
+            "explanation": "M6.74: Standard in Malta; consumer electrode.[file:3][file:1]"
+        },
+        {
+            "id": 9,
+            "question": "Cable rating factors: Ci, Cg, Ca, Cf?",
+            "options": [
+                "A: Grouping, insulation, ambient, thermal",
+                "B: Used in Table 4D/4E BS7671",
+                "C: For single-phase <40A",
+                "D: All"
+            ],
+            "answer": "D",
+            "explanation": "M5.54: Derating for single-phase.[file:3]"
+        },
+        {
+            "id": 10,
+            "question": "BS7671: IET Wiring Regulations scope?",
+            "options": [
+                "A: Layout, amendments, single-phase <40A",
+                "B: Definitions, Part 7 special locations",
+                "C: Updates required",
+                "D: All"
+            ],
+            "answer": "D",
+            "explanation": "M4.43-44: Latest edition.[file:3][file:1]"
+        },
+        {
+            "id": 11,
+            "question": "Lethal shock current?",
+            "options": [
+                "A: >50mA through heart",
+                "B: 230V dangerous",
+                "C: Duration matters",
+                "D: All"
+            ],
+            "answer": "D",
+            "explanation": "M3.30: Effects on cardio members.[file:3]"
+        },
+        {
+            "id": 12,
+            "question": "Fire extinguishers for electrical?",
+            "options": [
+                "A: CO2 or dry powder",
+                "B: Never water",
+                "C: Types per fuel",
+                "D: All"
+            ],
+            "answer": "D",
+            "explanation": "M3.36: Appropriate uses.[file:3]"
+        },
+        {
+            "id": 13,
+            "question": "Standard lighting circuit?",
+            "options": [
+                "A: Radial, 1.5mm\u00b2, 6A MCB",
+                "B: Colour codes: Brown live, Blue neutral, Green/Yellow earth",
+                "C: Two-way switching",
+                "D: All"
+            ],
+            "answer": "D",
+            "explanation": "M5.51 & 57.[file:3]"
+        },
+        {
+            "id": 14,
+            "question": "Load diversity assessment?",
+            "options": [
+                "A: Use BS7671 Appendix 1 tables",
+                "B: Max demand = sum \u00d7 diversity factor",
+                "C: For design",
+                "D: All"
+            ],
+            "answer": "D",
+            "explanation": "M5.47.[file:3]"
+        },
+        {
+            "id": 15,
+            "question": "Special location: Garages?",
+            "options": [
+                "A: Local requirements",
+                "B: RCD sockets",
+                "C: BS7671 Part 7",
+                "D: All"
+            ],
+            "answer": "D",
+            "explanation": "M5.61 & M7.[file:3]"
+        },
+        {
+            "id": 16,
+            "question": "Testing sequence?",
+            "options": [
+                "A: Continuity, insulation R, loop Z, RCD",
+                "B: Instruments calibrated",
+                "C: Certify new installs",
+                "D: All"
+            ],
+            "answer": "D",
+            "explanation": "M9.79.[file:3]"
+        },
+        {
+            "id": 17,
+            "question": "Regulations: S.L.545.24?",
+            "options": [
+                "A: Electrical Installations Regs",
+                "B: Authorisation eligibility",
+                "C: Network Code Enemalta",
+                "D: A and B"
+            ],
+            "answer": "D",
+            "explanation": "M4.38 & 42.[file:3]"
+        },
+        {
+            "id": 18,
+            "question": "Series resistance total?",
+            "options": [
+                "A: Rt = R1 + R2 + ...",
+                "B: Current same, voltage divides",
+                "C: Parallel 1/Rt = sum 1/R",
+                "D: A and B"
+            ],
+            "answer": "D",
+            "explanation": "M1.4.[file:3][file:2]"
+        },
+        {
+            "id": 19,
+            "question": "Earth electrode types?",
+            "options": [
+                "A: Rods (Cu/steel), plates, tape",
+                "B: Pit for protection",
+                "C: Resistance area ~2.5m",
+                "D: All"
+            ],
+            "answer": "D",
+            "explanation": "M6.71.[file:3][file:1]"
+        },
+        {
+            "id": 20,
+            "question": "RCD trip time 30mA?",
+            "options": [
+                "A: <40ms at 5In",
+                "B: Test quarterly",
+                "C: Additional protection sockets",
+                "D: All"
+            ],
+            "answer": "D",
+            "explanation": "M2.24 & safety.[file:3][file:1]"
+        }
+    ]
+}
