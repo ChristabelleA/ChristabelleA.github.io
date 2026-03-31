@@ -209,7 +209,7 @@ export default function App() {
     
     let isCorrect = false;
     if (selectedQuiz.type === 'mc_v3') {
-      const selectedIndex = currentQuestion.options?.findIndex((opt, idx) => String.fromCharCode(65 + idx) === selectedOption);
+      const selectedIndex = currentQuestion.options?.findIndex((_, idx) => String.fromCharCode(65 + idx) === selectedOption);
       if (selectedIndex === currentQuestion.correct_index) isCorrect = true;
     } else {
       if (selectedOption === currentQuestion.answer) isCorrect = true;
@@ -383,9 +383,9 @@ export default function App() {
             </div>
 
             {isAnswerSubmitted && (
-              <div className={`feedback-box ${selectedQuiz.type === 'mc_v3' ? (currentQuestion.options?.findIndex((opt, idx) => String.fromCharCode(65 + idx) === selectedOption) === currentQuestion.correct_index ? 'correct' : 'incorrect') : (selectedOption === currentQuestion.answer ? 'correct' : 'incorrect')}`}>
+              <div className={`feedback-box ${selectedQuiz.type === 'mc_v3' ? (currentQuestion.options?.findIndex((_, idx) => String.fromCharCode(65 + idx) === selectedOption) === currentQuestion.correct_index ? 'correct' : 'incorrect') : (selectedOption === currentQuestion.answer ? 'correct' : 'incorrect')}`}>
                 <div className="feedback-title">
-                  {(selectedQuiz.type === 'mc_v3' ? (currentQuestion.options?.findIndex((opt, idx) => String.fromCharCode(65 + idx) === selectedOption) === currentQuestion.correct_index) : (selectedOption === currentQuestion.answer)) ? (
+                  {(selectedQuiz.type === 'mc_v3' ? (currentQuestion.options?.findIndex((_, idx) => String.fromCharCode(65 + idx) === selectedOption) === currentQuestion.correct_index) : (selectedOption === currentQuestion.answer)) ? (
                     <>
                       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
                       Correct!
