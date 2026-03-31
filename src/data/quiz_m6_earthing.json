@@ -1,0 +1,140 @@
+{
+  "quiz": "quiz_m6_earthing",
+  "source": "Authorisation A syllabus [file:3] + IET Wiring Regulations [file:1][file:2] + S.L. 545.24 [web:1]",
+  "topic": "quiz_m6_earthing",
+  "total_questions": 10,
+  "date": "2026-03-31",
+  "instructions": "MCQ: Choose A/B/C/D. Answers are distributed across different option positions. Explanations are detailed and include why the correct answer is correct and why the other options are incorrect.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "What earthing system is standard in Malta?",
+      "options": [
+        "TN-S",
+        "TN-C-S",
+        "TT",
+        "IT"
+      ],
+      "correct_index": 2,
+      "explanation": "The correct answer is C because the syllabus states that TT earthing is the standard method of earthing used in Malta. The other systems may exist in other jurisdictions or specific contexts, but TT is the expected exam answer here.",
+      "bs_ref": "M6.4"
+    },
+    {
+      "id": 2,
+      "question": "What is the purpose of the earth electrode in a TT system?",
+      "options": [
+        "To carry the normal load current",
+        "To provide a path for fault current to return to source through earth",
+        "To replace the neutral conductor",
+        "To increase lighting brightness"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because in TT systems the installation has its own earth electrode and fault currents return through the general mass of earth. The other options are incorrect because the electrode is not a working current conductor and does not replace the neutral.",
+      "bs_ref": "M6.4"
+    },
+    {
+      "id": 3,
+      "question": "What does earth loop impedance measure?",
+      "options": [
+        "The resistance of the phase conductor only",
+        "The total fault path impedance for an earth fault",
+        "The current through the neutral wire",
+        "The insulation quality of lamps"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because earth loop impedance is the impedance of the complete fault path that determines whether protective devices will disconnect quickly enough. The other options are incorrect because Zs is not a single conductor measurement or an insulation test.",
+      "bs_ref": "M6.2"
+    },
+    {
+      "id": 4,
+      "question": "Why is bonding of extraneous conductive parts necessary?",
+      "options": [
+        "To allow them to carry normal load current",
+        "To reduce differences in potential and shock risk",
+        "To increase cable size",
+        "To make RCD testing unnecessary"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because bonding keeps metallic parts such as pipes and structural metalwork at similar potential to reduce dangerous touch voltages. The other options are incorrect because bonding is a safety measure, not a current-carrying or sizing tool.",
+      "bs_ref": "M6.1"
+    },
+    {
+      "id": 5,
+      "question": "What is an earth fault current?",
+      "options": [
+        "A normal operating current",
+        "A current due to a short between a line conductor and earth",
+        "A current in the neutral during balance",
+        "A leakage current in a battery charger only"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because earth fault current is the current flowing when a live conductor makes contact with earth or exposed conductive parts. The other options are incorrect because they describe normal current, balanced neutral current, or a narrow appliance case.",
+      "bs_ref": "M6.3"
+    },
+    {
+      "id": 6,
+      "question": "Why must the earthing system be continuous and reliable?",
+      "options": [
+        "To reduce lighting flicker",
+        "To ensure fault current can flow and protective devices can disconnect",
+        "To eliminate voltage drop in the whole installation",
+        "To avoid using labels"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because a reliable earthing path is needed so fault current can be detected and disconnected by the protection. The other options are incorrect because earthing is not used for lighting quality or for avoiding documentation.",
+      "bs_ref": "M6.1"
+    },
+    {
+      "id": 7,
+      "question": "What is one important risk of multiple earth systems in the same premises?",
+      "options": [
+        "They always improve fault discrimination",
+        "They can create dangerous potential differences between systems",
+        "They lower conductor resistance to zero",
+        "They remove the need for bonding"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because multiple earthing arrangements without coordination can produce unwanted potential differences and circulating currents. The other options are incorrect because multiple systems do not guarantee discrimination, zero resistance, or removal of bonding requirements.",
+      "bs_ref": "M6.6"
+    },
+    {
+      "id": 8,
+      "question": "What should be tested when verifying an earthing installation?",
+      "options": [
+        "Only the light switches",
+        "Continuity, earth electrode resistance, and loop impedance as applicable",
+        "Only socket-outlet polarity",
+        "Only insulation of lamps"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because earthing verification includes the measurements necessary to prove that the system is intact and will disconnect faults safely. The other options are incomplete because they test only a small part of the installation.",
+      "bs_ref": "M6.2"
+    },
+    {
+      "id": 9,
+      "question": "Why is the earth fault loop impedance important for protection?",
+      "options": [
+        "It proves the conductor is coloured green-yellow",
+        "It helps confirm disconnection times can be met",
+        "It tells the meter reading",
+        "It sets the tariff band"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the loop impedance determines whether sufficient fault current will flow to operate the protective device within the required time. The other options are unrelated to safety disconnection performance.",
+      "bs_ref": "M6.2"
+    },
+    {
+      "id": 10,
+      "question": "What is the purpose of equipotential bonding in a building?",
+      "options": [
+        "To make all metalwork live",
+        "To keep exposed and extraneous metalwork at a similar potential",
+        "To increase load demand",
+        "To replace RCD protection"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because equipotential bonding reduces the risk of dangerous touch voltages by connecting accessible metal parts together and to the earthing system. The other options are incorrect because bonding is protective, not a method of energising metalwork or replacing RCDs.",
+      "bs_ref": "M6.1"
+    }
+  ]
+}

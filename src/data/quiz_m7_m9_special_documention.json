@@ -1,0 +1,140 @@
+{
+  "quiz": "quiz_m7_m9_special_documention",
+  "source": "Authorisation A syllabus [file:3] + IET Wiring Regulations [file:1][file:2] + S.L. 545.24 [web:1]",
+  "topic": "quiz_m7_m9_special_documention",
+  "total_questions": 10,
+  "date": "2026-03-31",
+  "instructions": "MCQ: Choose A/B/C/D. Answers are distributed across different option positions. Explanations are detailed and include why the correct answer is correct and why the other options are incorrect.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is the main purpose of special location requirements in BS 7671?",
+      "options": [
+        "To make installations more expensive",
+        "To reduce shock and fire risk in locations with increased danger",
+        "To replace all general wiring rules",
+        "To permit any equipment if it is new"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because special locations such as bathrooms, pools, and construction sites have greater exposure to shock, moisture, heat, or mechanical damage. The other options are incorrect because the purpose is safety, not cost increase, replacement of the rules, or blanket permission.",
+      "bs_ref": "M7.0"
+    },
+    {
+      "id": 2,
+      "question": "Which of the following is typically required in bathrooms and shower areas?",
+      "options": [
+        "Unrestricted socket-outlet placement",
+        "Zone-based restrictions and RCD protection",
+        "No protective earthing at all",
+        "Higher voltage supplies to reduce current"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because bathrooms are divided into zones with restrictions on equipment, wiring, and accessories, and low-voltage circuits in or passing through the location require additional RCD protection. The other options are incorrect because they either violate zone rules or increase the hazard.",
+      "bs_ref": "M7.1"
+    },
+    {
+      "id": 3,
+      "question": "What is the key safety principle in swimming pool zones?",
+      "options": [
+        "Use only ordinary domestic switches",
+        "Keep equipment restricted by zone and use SELV or RCD protection where required",
+        "Mount all equipment at floor level",
+        "Use metal accessories for better cooling"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because pool zones restrict what can be installed and often require SELV, RCD protection, or other special measures. The other options are incorrect because they ignore the hazard of water and the need for controlled equipment placement.",
+      "bs_ref": "M7.2"
+    },
+    {
+      "id": 4,
+      "question": "Why are saunas treated as special locations?",
+      "options": [
+        "Because they are always three-phase",
+        "Because high temperature and moisture require special cable and equipment selection",
+        "Because they cannot have any electrical equipment",
+        "Because they are exempt from protection"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because sauna environments expose equipment to high temperature and sometimes moisture, so cable insulation, accessories, and equipment ratings must be suitable. The other options are incorrect because saunas can have electrical equipment, but only properly selected and installed equipment.",
+      "bs_ref": "M7.3"
+    },
+    {
+      "id": 5,
+      "question": "What is the key requirement on construction sites for temporary electrical supplies?",
+      "options": [
+        "No protection is needed if the work is short term",
+        "Appropriate protection, isolation, and RCD measures are required",
+        "Only decorative lighting needs protection",
+        "Portable tools may be connected directly to the supply"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because construction sites require robust protection, isolation, and suitable earthing and RCD arrangements due to the high risk of damage and shock. The other options are incorrect because temporary work does not reduce the safety obligations.",
+      "bs_ref": "M7.4"
+    },
+    {
+      "id": 6,
+      "question": "What is the correct approach for agricultural locations?",
+      "options": [
+        "Use equipment without regard to external influences",
+        "Choose equipment and wiring suitable for moisture, dust, corrosion, and mechanical damage",
+        "Install only indoor-rated socket outlets outside",
+        "Avoid earthing to reduce corrosion"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because agricultural locations commonly have moisture, dust, corrosive atmospheres, and physical damage risks, so equipment must be selected accordingly. The other options are incorrect because they ignore the environment and would create unsafe installations.",
+      "bs_ref": "M7.5"
+    },
+    {
+      "id": 7,
+      "question": "Why are medical locations treated with extra care?",
+      "options": [
+        "Because they always use no voltage",
+        "Because failure could directly affect patient safety and life-support equipment",
+        "Because only lighting matters there",
+        "Because the circuits are easier to design"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because medical locations can involve life-support or essential equipment where loss of supply or shock risk has severe consequences. The other options are incorrect because the hazards are greater, not smaller.",
+      "bs_ref": "M7.10"
+    },
+    {
+      "id": 8,
+      "question": "What is the purpose of documentation and maintenance records?",
+      "options": [
+        "To prove the electrician was busy",
+        "To provide evidence of tests, changes, and safety status for future work",
+        "To eliminate the need for inspection",
+        "To replace all labels"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because documentation supports safe future maintenance, inspection, fault finding, and compliance. The other options are incorrect because records are not a substitute for inspection or labeling, and they are not merely administrative.",
+      "bs_ref": "M9.1"
+    },
+    {
+      "id": 9,
+      "question": "What should an inspection and testing record include?",
+      "options": [
+        "Only the final pass/fail result",
+        "Test results, defects found, and relevant observations",
+        "Only the owner’s address",
+        "Only the colour of the consumer unit"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because an inspection report must include the relevant measured values, observations, and any defects or departures. The other options are incomplete and would not provide meaningful evidence of compliance.",
+      "bs_ref": "M9.2"
+    },
+    {
+      "id": 10,
+      "question": "Why is recertification or periodic inspection recommended?",
+      "options": [
+        "To sell more paperwork",
+        "Because installations can deteriorate, be altered, or become unsafe over time",
+        "Because regulations never change",
+        "Because it removes the need for initial testing"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because installations age, get modified, and can develop faults, so periodic reinspection helps confirm ongoing safety. The other options are incorrect because initial testing does not guarantee permanent safety and regulations can change.",
+      "bs_ref": "M9.3"
+    }
+  ]
+}

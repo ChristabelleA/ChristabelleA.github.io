@@ -1,0 +1,82 @@
+{
+    "title": "Malta Authorisation A Electrician Exam - Free Text Questions",
+    "instructions": "Write down your answer or consider it mentally. Then reveal the official answer and grade yourself.",
+    "type": "free_text",
+    "questions": [
+        {
+            "id": 1,
+            "question": "State Ohm's Law.",
+            "answer": "The voltage (V) across a conductor is equal to the current (I) flowing through it multiplied by its resistance (R), expressed as V = I × R [file:3][web:45]"
+        },
+        {
+            "id": 2,
+            "question": "What is the conventional potential of the earth?",
+            "answer": "Zero volts [file:1]"
+        },
+        {
+            "id": 3,
+            "question": "What is the most common method of connection to earth?",
+            "answer": "Rod electrodes [file:1]"
+        },
+        {
+            "id": 4,
+            "question": "Which point on the DNO's supply transformer is connected to earth?",
+            "answer": "The Neutral [file:1]"
+        },
+        {
+            "id": 5,
+            "question": "How far from an earth rod does its resistance area extend?",
+            "answer": "Approximately 2.5 to 3 metres [file:1]"
+        },
+        {
+            "id": 6,
+            "question": "How is a ground level voltage gradient for an earth rod avoided?",
+            "answer": "By placing it underground in a pit [file:1]"
+        },
+        {
+            "id": 7,
+            "question": "What is created by bonding?",
+            "answer": "An equipotential zone [file:1]"
+        },
+        {
+            "id": 8,
+            "question": "List the three common DNO earthing systems.",
+            "answer": "TT, TN-S, TN-C-S [file:1]"
+        },
+        {
+            "id": 9,
+            "question": "In the formula Zs = Ze + (R1 + R2), what is represented by each of the symbols?",
+            "answer": "Zs: total loop impedance, Ze: external loop impedance, R1: resistance of line conductor, R2: resistance of protective conductor [file:1]"
+        },
+        {
+            "id": 10,
+            "question": "What is the maximum disconnection time for a 20 A final circuit supplied from a TN system?",
+            "answer": "0.4 seconds [file:1]"
+        },
+        {
+            "id": 11,
+            "question": "Which circuits in a caravan should be protected by a 30 mA RCD?",
+            "answer": "All circuits [file:1]"
+        },
+        {
+            "id": 12,
+            "question": "Why won't a line-neutral fault cause an RCD to trip?",
+            "answer": "The RCD will see it as a load and not an out of balance fault current [file:1]"
+        },
+        {
+            "id": 13,
+            "question": "How often should an RCD's test facility be operated?",
+            "answer": "Quarterly [file:1]"
+        },
+        {
+            "id": 14,
+            "question": "What is the purpose of the safety rules?",
+            "answer": "These rules are designed for the protection of the authority's staff and other persons against loss of life or limb and injury or damage to persons or property, the prevention of loss, damage or destruction of authority property and to ensure a safe and secure environment [web:46]"
+        },
+        {
+            "id": 15,
+            "question": "What number to be called for all emergency services in Malta?",
+            "answer": "112 [web:45]"
+        }
+    ]
+}

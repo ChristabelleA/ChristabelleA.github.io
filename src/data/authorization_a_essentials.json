@@ -1,0 +1,205 @@
+{
+  "quiz": "Malta Electrical Authorization Essentials",
+  "source": "Authorisation A syllabus [file:3] + Electrical Installations Regulations S.L.545.24 [web:1] + BS7671 reference material [file:1][file:2]",
+  "topic": "authorization_a_essentials",
+  "total_questions": 15,
+  "date": "2026-03-31",
+  "instructions": "MCQ: Choose A/B/C/D. Answers are distributed across different option positions. Explanations are detailed and include why the correct answer is correct and why the other options are incorrect.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is the main purpose of Malta's Electrical Installations Regulations S.L. 545.24?",
+      "options": [
+        "To regulate electrical installation works and establish an authorisation scheme",
+        "To replace BS 7671 with a completely separate wiring code",
+        "To regulate only the supply of bulk electricity to the public",
+        "To apply only to three-phase industrial installations above 300 A"
+      ],
+      "correct_index": 0,
+      "explanation": "The correct answer is A because S.L. 545.24 explicitly states that its scope is to regulate electrical installation works and to establish an authorisation scheme for service providers carrying out that activity. It is the legal framework that controls who may install, alter, extend, and certify installations in Malta. Option B is incorrect because the regulations do not replace BS 7671; they work alongside it and refer to it as the technical standard for installation practice. Option C is incorrect because the regulations are not about bulk public distribution; they apply to electrical installations on the customer side of the meter. Option D is incorrect because the regulations cover single-phase installations as well as larger three-phase work, not only industrial systems above 300 A.",
+      "bs_ref": "S.L. 545.24"
+    },
+    {
+      "id": 2,
+      "question": "Who may certify electrical installations under S.L. 545.24?",
+      "options": [
+        "Any electrician with experience",
+        "Only an authorised provider, or a warranted electrical engineer where required",
+        "Any person who has passed the theory exam",
+        "Only the Distribution System Operator"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the regulations state that only persons duly authorised under the regulations may certify electrical installations, and certain larger installations must also be certified by a warranted electrical engineer. Option A is incorrect because experience alone is not enough; certification is restricted to the persons recognised by the regulations. Option C is incorrect because passing the exam is only one part of eligibility for authorisation, not a standalone right to certify work. Option D is incorrect because the Distribution System Operator is not the certifying authority for customer-side installations; it is the regulator or authorised provider framework that applies.",
+      "bs_ref": "S.L. 545.24"
+    },
+    {
+      "id": 3,
+      "question": "What authorisation is required for single-phase electrical installation works in Malta?",
+      "options": [
+        "Authorisation B only",
+        "A temporary works permit",
+        "No authorisation is needed if the work is under 40 A",
+        "Authorisation A"
+      ],
+      "correct_index": 3,
+      "explanation": "The correct answer is D because Authorisation A covers the installation, alteration, extension, and certification of single-phase electrical installations. Option A is incorrect because Authorisation B also covers single-phase work, but it is not the only option; it is a higher authorisation that also extends to three-phase work. Option B is incorrect because the regulations do not use a generic temporary works permit for this purpose; they define formal authorisations instead. Option C is incorrect because the need for authorisation does not disappear below 40 A; the regulations still require authorisation for single-phase electrical installation work.",
+      "bs_ref": "S.L. 545.24"
+    },
+    {
+      "id": 4,
+      "question": "What is the normal supply voltage range covered by S.L. 545.24?",
+      "options": [
+        "110/220 V",
+        "230/400 (+/- 10%) V",
+        "240/415 (+/- 20%) V",
+        "12/24 V"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the regulations apply to electrical wiring installations at 230/400 V with a tolerance of plus or minus 10%. That is the declared low-voltage system used in Malta. Option A is incorrect because 110/220 V is not the stated regulated supply range in Malta. Option C is incorrect because 240/415 V is the older historic nominal system, not the current declared value in the regulations. Option D is incorrect because 12/24 V is extra-low voltage and not the supply range covered by the main installation regulations.",
+      "bs_ref": "S.L. 545.24"
+    },
+    {
+      "id": 5,
+      "question": "What is the earthing requirement in Malta under S.L. 545.24?",
+      "options": [
+        "The installation must use TT earthing with no earth electrode",
+        "The installation must rely only on the neutral conductor for fault protection",
+        "The installation must have a suitable and reliable connection to earth through one or more earth electrodes",
+        "Earthing is optional if RCDs are fitted"
+      ],
+      "correct_index": 2,
+      "explanation": "The correct answer is C because the regulations require a suitable and reliable connection to earth through one or more earth electrodes, solidly connected to a main earthing terminal. Option A is incorrect because TT earthing in Malta does require an earth electrode, not the absence of one. Option B is incorrect because the neutral conductor is not a substitute for earthing and cannot be used as the sole fault-protection path. Option D is incorrect because RCDs do not make earthing optional; the earthing arrangement is still mandatory and must be correct.",
+      "bs_ref": "S.L. 545.24"
+    },
+    {
+      "id": 6,
+      "question": "What protective device arrangement is required immediately after the meter for single-phase installations not exceeding 60 A per phase?",
+      "options": [
+        "A 100 mA RCD only",
+        "A fuse link only",
+        "A main double-pole switch fuse or circuit breaker, with overvoltage protection and a 30 mA RCD",
+        "A contactor with no isolation function"
+      ],
+      "correct_index": 2,
+      "explanation": "The correct answer is C because S.L. 545.24 requires a main double-pole switch fuse or circuit breaker immediately after the meter, followed by an overvoltage protective device and then a residual current device not more than 30 mA to earth. Option A is incorrect because 100 mA is not the standard final arrangement for this case; 30 mA is specified for the main supply intake in normal single-phase installations. Option B is incorrect because a fuse by itself does not satisfy the full required sequence of switching, overvoltage protection, and RCD protection. Option D is incorrect because a contactor is not the specified intake protective arrangement and does not by itself provide the required disconnection and protection functions.",
+      "bs_ref": "S.L. 545.24"
+    },
+    {
+      "id": 7,
+      "question": "What is correct for temporary installations used on construction sites under S.L. 545.24?",
+      "options": [
+        "They do not need RCD protection if cables are armoured",
+        "They must be protected by an RCD not exceeding 100 mA immediately after the meter, and hand/mobile tools must be on 30 mA RCD protection",
+        "They are exempt from earthing if the site is fenced",
+        "They can use metal-clad equipment freely in all parts of the installation"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the regulations require construction sites and crane installations to have suitable means of disconnection and overcurrent and earth leakage protection, with a residual current type device not exceeding 100 mA immediately after the meter, while hand and mobile tool circuits and security lighting must be protected by devices not exceeding 30 mA. Option A is incorrect because armoured cable does not remove the need for RCD and earth leakage protection. Option C is incorrect because earthing is still required, including an earth electrode and bonding of exposed metal that may come into contact with live conductors. Option D is incorrect because the regulations place restrictions on metal-clad equipment in certain temporary installations, especially decorative street lighting, and installation components must not create unsafe contact risks.",
+      "bs_ref": "S.L. 545.24"
+    },
+    {
+      "id": 8,
+      "question": "What does the requirement for all single-pole switches, circuit breakers and fusible cut-outs mean?",
+      "options": [
+        "They must be inserted in the neutral conductor",
+        "They may be inserted in either conductor if labeled correctly",
+        "They must be inserted in the phase conductors only",
+        "They must be inserted in the earth conductor only"
+      ],
+      "correct_index": 2,
+      "explanation": "The correct answer is C because the regulations state that all single-pole switches, circuit breakers, and fusible cut-outs must be inserted in the phase conductors only. Option A is incorrect because switching or fusing the neutral alone can leave live parts energized and create a shock hazard. Option B is incorrect because labeling does not make an incorrect conductor choice safe; the regulation requires the phase conductor specifically. Option D is incorrect because the earth conductor must never be used as a switched or fused conductor, since it is a protective path and must remain continuous.",
+      "bs_ref": "S.L. 545.24"
+    },
+    {
+      "id": 9,
+      "question": "When is overvoltage protection required in the standard intake arrangement described in S.L. 545.24?",
+      "options": [
+        "It is installed before the meter on all premises",
+        "It is only required for temporary installations",
+        "It is installed immediately after the main switch fuse or circuit breaker",
+        "It replaces the need for a main switch"
+      ],
+      "correct_index": 2,
+      "explanation": "The correct answer is C because the regulations specify that an overvoltage protective device should be installed immediately after the main switch fuse or circuit breaker for installations not exceeding 60 A per phase. Option A is incorrect because the regulation places it after the main intake switching device, not before the meter. Option B is incorrect because the requirement is not limited to temporary installations; it forms part of the standard intake arrangement. Option D is incorrect because overvoltage protection is a separate protective function and does not remove the need for a main isolating device.",
+      "bs_ref": "S.L. 545.24"
+    },
+    {
+      "id": 10,
+      "question": "What is the correct requirement for certification and documentation after completing an electrical installation?",
+      "options": [
+        "The owner keeps the installation record, but no schematic is needed",
+        "The authorised provider or warranted electrical engineer must issue the completion form, with a schematic and wiring layout, to the owner",
+        "Only the DSO may issue the completion form",
+        "A verbal handover is enough if the installation is tested"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because S.L. 545.24 requires that on completion of an electrical installation, including the earthing system and after testing, a form approved by the regulator must be completed and a copy given to the owner together with a schematic and wiring layout showing the type and composition of circuits and the means and location of protection and isolation. Option A is incorrect because the regulations require more than ownership of records; they require formal certification and technical documentation. Option C is incorrect because the Distribution System Operator does not issue the completion certificate for customer-side electrical installation work. Option D is incorrect because verbal handover is not sufficient; the regulations require written certification and drawings.",
+      "bs_ref": "S.L. 545.24"
+    },
+    {
+      "id": 11,
+      "question": "Which document in the syllabus specifically governs local electrical installation works in Malta?",
+      "options": [
+        "S.L. 545.24 Electrical Installations Regulations",
+        "BS 7671 only",
+        "IEC 60364 only",
+        "S.L. 545.34 only"
+      ],
+      "correct_index": 0,
+      "explanation": "The correct answer is A because the syllabus specifically names the Electrical Installations Regulations S.L. 545.24 as the local regulation governing electrical installation works. Option B is incorrect because BS 7671 is the technical wiring standard, not the Maltese legal framework itself. Option C is incorrect because IEC standards are general international standards and do not replace the local legal requirements. Option D is incorrect because S.L. 545.34 concerns electricity regulations, but it is not the specific installation code used for this topic.",
+      "bs_ref": "S.L. 545.24"
+    },
+    {
+      "id": 12,
+      "question": "What is the key purpose of the authorisation scheme under the regulations?",
+      "options": [
+        "To allow anyone to sign off minor jobs without testing",
+        "To ensure only qualified and eligible persons carry out regulated electrical work",
+        "To replace insurance requirements for contractors",
+        "To eliminate the need for certification"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the authorisation scheme is designed to ensure that only persons who are qualified, assessed, and eligible carry out regulated electrical work and certification. Option A is incorrect because signing off work without proper testing is not the intent of the regulations. Option C is incorrect because authorisation does not replace insurance or other legal responsibilities. Option D is incorrect because certification is still required; authorisation supports it rather than removing it.",
+      "bs_ref": "S.L. 545.24"
+    },
+    {
+      "id": 13,
+      "question": "Which statement about the Network Code is most accurate for the exam syllabus?",
+      "options": [
+        "It is a Maltese code for appliance repair",
+        "It is the local Enemalta code covering quality of supply and connection requirements",
+        "It applies only to underground cables",
+        "It is not relevant to electricians"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the syllabus explicitly requires familiarity with the local Enemalta Network Code and quality of supply. Option A is incorrect because the Network Code does not deal with appliance repair. Option C is incorrect because the Network Code is broader than underground cables and deals with supply and connection issues. Option D is incorrect because it is directly relevant to electricians working on installations connected to the supply network.",
+      "bs_ref": "S.L. 545.24"
+    },
+    {
+      "id": 14,
+      "question": "What is the main point of BS 7671 in relation to the exam syllabus?",
+      "options": [
+        "It is a guide for appliance servicing only",
+        "It is the British wiring regulations used as a technical reference for design and installation",
+        "It replaces all Maltese regulations",
+        "It applies only to high-voltage power stations"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because BS 7671 is the IET Wiring Regulations, used as the technical reference for design, erection, inspection, and testing of low-voltage installations. Option A is incorrect because it is not limited to appliance servicing. Option C is incorrect because it does not replace Maltese regulations; it supports them as the technical standard. Option D is incorrect because it primarily covers low-voltage installations, not high-voltage power stations.",
+      "bs_ref": "S.L. 545.24"
+    },
+    {
+      "id": 15,
+      "question": "Which topic is specifically included in M4 - Regulations?",
+      "options": [
+        "Calculation of transformer turns ratio",
+        "Electrical Installations Regulations, Network Code, supply regulations, and BS7671 scope",
+        "Magnetic flux density in motors",
+        "Heat energy and efficiency calculations"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because M4 - Regulations includes the Electrical Installations Regulations, the Network Code, the Electricity Connection and Supply Regulations, the Electricity Regulations, authorisation eligibility, and the scope of BS7671. Option A is incorrect because transformer calculations belong to electrical theory, not regulations. Option C is incorrect because magnetic flux density belongs to magnetism. Option D is incorrect because heat energy and efficiency are also part of electrical theory, not the regulations module.",
+      "bs_ref": "S.L. 545.24"
+    }
+  ]
+}

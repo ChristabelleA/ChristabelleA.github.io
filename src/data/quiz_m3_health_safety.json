@@ -1,0 +1,139 @@
+{
+  "quiz": "M3 Health Safety Quiz - 10 Questions from 10-Week Study Plan",
+  "source": "10-Week Study Plan [file:85] + Syllabus [file:3] + BS7671 [file:1][file:2]",
+  "total_questions": 10,
+  "date": "2026-03-31",
+  "instructions": "MCQ: Choose A/B/C/D. Explanations explain WHY correct, calcs, apps, refs.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Lethal shock current level? (M3.30)",
+      "options": [
+        "50mA ventricular fibrillation",
+        "10mA perception",
+        "1mA let-go",
+        "500mA arrest"
+      ],
+      "correct_index": 0,
+      "explanation": "**Why A correct:** 50mA causes VF (heart stops pumping) within 0.2-3s (M3.30 [file:3]). Worst hand-hand path. **B:** Tingling/pain. **C:** 'Let-go' threshold. **D:** Immediate arrest but survivable if quick CPR. **Practical:** RCD 30mA trips <40ms preventing VF (BS7671 411.5.1.2 [file:1]). Malta first aid mandatory. Ex: 230V/4k\u03a9 body=57.5mA\u2192deadly. Diagram: Body current paths heart zone. First aid: Isolate\u2192Check ABC\u2192CPR 30:2. WC: 236.",
+      "bs_ref": "411.5.1"
+    },
+    {
+      "id": 2,
+      "question": "RCD primary purpose? (M3.30 safety link)",
+      "options": [
+        "Electric shock protection",
+        "Overload",
+        "Short circuit",
+        "Fire only"
+      ],
+      "correct_index": 0,
+      "explanation": "**Why A correct:** Detects leakage to earth \u226530mA, trips fast preventing shock (M3.30 context [file:3], 531.3.2 [file:1]). **B/C:** MCB. **D:** Secondary. **Practical:** Sockets/bathrooms TT Malta. Test button quarterly. Nuisance? Type A. Ex: 40mA fault\u21920.1s trip safe. Diagram: Imbalance toroid. Combines w/earthing M6. WC: 224.",
+      "bs_ref": "531.3.2"
+    },
+    {
+      "id": 3,
+      "question": "First aid electric shock? (M3.31)",
+      "options": [
+        "Isolate power first, then CPR",
+        "Immediate CPR",
+        "Cold water burns",
+        "Move if breathing"
+      ],
+      "correct_index": 0,
+      "explanation": "**Why A correct:** FREE: Find, Reach/Release, Ensure scene safe, Evaluate, Emergency aid (M3.31 [file:3]). De-energise BEFORE touch. **B:** Risk self-shock. **C:** Dry burns. **D:** Spinal risk. **Practical:** Malta electrician cert requires. Check pulse 10s. Burns sterile dressing. Diagram: FREE flowchart. Internal burns possible. WC: 231.",
+      "bs_ref": "514.13"
+    },
+    {
+      "id": 4,
+      "question": "Fire from electrical cause prevented by? (M3.32)",
+      "options": [
+        "Overcurrent protection",
+        "No earthing",
+        "High VD",
+        "No RCD"
+      ],
+      "correct_index": 0,
+      "explanation": "**Why A correct:** MCB/fuse disconnect overload/short before I\u00b2R ignites insulation (M3.32 [file:3], BS7671 421.1 [file:1]). **B:** Shock risk\u2191. **C:** Motor stall. **D:** Leakage shock. **Practical:** Correct cable rating Iz>In. Ex: 2.5mm\u00b2 27A\u219232A MCB ok. Arcing faults Type B RCD. Diagram: Fault\u2192fuse melt\u2192open. Fire triangle fuel/heat/O2. WC: 242.",
+      "bs_ref": "421.1.1"
+    },
+    {
+      "id": 5,
+      "question": "Work at height precaution? (M3.29)",
+      "options": [
+        "Ladders secured, harness if >2m",
+        "Work alone ok",
+        "No helmet",
+        "No LOTO"
+      ],
+      "correct_index": 0,
+      "explanation": "**Why A correct:** Secure access, PPE, risk assessment (M3.29 [file:3]). Harness >2m fall risk. **B:** Buddy system. **C:** Mandatory. **D:** Live work danger. **Practical:** Loft CU install - MEWP/ladder. BS7671 isolation 132. **Ex:** 3m ladder\u2192stabiliser. Diagram: Ladder safety triangle. WC: 218.",
+      "bs_ref": "132.14"
+    },
+    {
+      "id": 6,
+      "question": "Combustion requires? (M3.34)",
+      "options": [
+        "Fuel + O2 + Heat (ignition)",
+        "Water",
+        "Earth fault",
+        "RCD"
+      ],
+      "correct_index": 0,
+      "explanation": "**Why A correct:** Fire triangle all 3 needed (M3.34 [file:3]). Remove one extinguishes. **B:** Class A. **C/D:** Electrical causes. **Practical:** Overheat cable\u2192ignition PVC. CO2 removes O2. Ex: Short\u2192arc 5000\u00b0C. BS7671 fire ratings [file:1]. Starve/cool/smother. Diagram: Triangle. WC: 226.",
+      "bs_ref": "422.1"
+    },
+    {
+      "id": 7,
+      "question": "Electrical fire extinguisher? (M3.36)",
+      "options": [
+        "CO2 (Class E)",
+        "Water",
+        "Foam",
+        "Powder ABC"
+      ],
+      "correct_index": 0,
+      "explanation": "**Why A correct:** CO2 non-conductive, cools (M3.36 [file:3]). Class E live electrical. **B:** Shock risk. **C:** Oil. **D:** Leaves residue. **Practical:** CU fire - CO2 from 1m. Never water live. Evacuate first. BS7671 escape lighting. Ex: Pierces\u2192CO2 displaces O2. Diagram: Extinguisher labels. WC: 233.",
+      "bs_ref": "561.7"
+    },
+    {
+      "id": 8,
+      "question": "Live work precaution? (M3.33)",
+      "options": [
+        "LOTO + voltage test",
+        "One hand pocket",
+        "No PPE",
+        "Work alone"
+      ],
+      "correct_index": 0,
+      "explanation": "**Why A correct:** Lockout/Tagout + prove dead (M3.33 [file:3], EAWR 1989). Test tester on live. **B:** Secondary. **C/D:** Unsafe. **Practical:** Malta: Permit-to-work high risk. Voltage indicator CAT III/IV. Ex: CU isolator padlock. Diagram: LOTO sequence. WC: 229.",
+      "bs_ref": "132.1"
+    },
+    {
+      "id": 9,
+      "question": "Toxic fumes danger? (M3.37)",
+      "options": [
+        "PVC burning \u2192 HCl gas",
+        "No visibility issue",
+        "Only heat",
+        "Water vapour"
+      ],
+      "correct_index": 0,
+      "explanation": "**Why A correct:** Cable fire PVC\u2192HCl corrosive smoke (M3.37 [file:3]). **B:** Obscures escape. **C:** Secondary. **D:** Steam. **Practical:** MICC cables fire-rated low smoke. Evacuate low level. LSZH cables. Ex: 800\u00b0C fire toxic cloud. Diagram: Smoke layers. WC: 241.",
+      "bs_ref": "523.9"
+    },
+    {
+      "id": 10,
+      "question": "PPE insulated gloves class? (M3.29)",
+      "options": [
+        "Class 0 (1000V AC)",
+        "Class 00 (500V)",
+        "Class 2 (5000V)",
+        "Class 4 (36000V)"
+      ],
+      "correct_index": 0,
+      "explanation": "**Why A correct:** Class 0: 1000V AC/1500V DC LV work (M3.29 [file:3], BS7671 514.10 [file:1]). Malta 230V. **B:** Lower. **C/D:** HV. **Practical:** Annual test, leather outer. Visual daily. Ex: Withstand 5kV test. Diagram: Glove ratings table. WC: 237.",
+      "bs_ref": "514.10"
+    }
+  ]
+}

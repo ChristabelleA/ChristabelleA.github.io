@@ -1,0 +1,100 @@
+{
+    "title": "Malta Authorisation A Electrician Exam - Detailed Practice Quiz (20 Questions)",
+    "instructions": "Multiple choice. Each option has explanation why correct/incorrect. Syllabus referenced.",
+    "type": "mc_v2",
+    "questions": [
+        {
+            "id": 1,
+            "question": "What is Ohm's Law in its three forms for AC networks (M1.3)?",
+            "options": [
+                {
+                    "label": "A",
+                    "text": "V=IR, I=V/R, R=V/I",
+                    "is_correct": true,
+                    "explanation": "Correct: Exact M1.3 - VIR, IVR, RVI for impedances. Base for all calcs."
+                },
+                {
+                    "label": "B",
+                    "text": "P=VI, V=P/I, I=P/V",
+                    "is_correct": false,
+                    "explanation": "Wrong: Power laws (M1.9 P=VI), not Ohm's."
+                },
+                {
+                    "label": "C",
+                    "text": "P=I\u00b2R, V=P/I, R=P/I\u00b2",
+                    "is_correct": false,
+                    "explanation": "Wrong: Power derivations, not core Ohm's."
+                },
+                {
+                    "label": "D",
+                    "text": "All above",
+                    "is_correct": false,
+                    "explanation": "Wrong: Only A is Ohm's Law."
+                }
+            ],
+            "answer": "A"
+        },
+        {
+            "id": 2,
+            "question": "Sine wave values (M1.6)?",
+            "options": [
+                {
+                    "label": "A",
+                    "text": "Peak = RMS \u00d7 \u221a2, Avg = 0.637 Peak",
+                    "is_correct": false,
+                    "explanation": "Partial; misses full set/FF."
+                },
+                {
+                    "label": "B",
+                    "text": "RMS = Peak/\u221a2, Avg = 0.637 Peak",
+                    "is_correct": false,
+                    "explanation": "Values right but incomplete."
+                },
+                {
+                    "label": "C",
+                    "text": "Form factor RMS/Avg \u22481.11",
+                    "is_correct": false,
+                    "explanation": "Right but not full."
+                },
+                {
+                    "label": "D",
+                    "text": "B and C",
+                    "is_correct": true,
+                    "explanation": "Full M1.6: RMS 0.707Peak for equiv heating.[file:3]"
+                }
+            ],
+            "answer": "D"
+        },
+        {
+            "id": 20,
+            "question": "30mA RCD trip (M2.24)?",
+            "options": [
+                {
+                    "label": "A",
+                    "text": "<40ms @5In",
+                    "is_correct": false,
+                    "explanation": "Correct spec."
+                },
+                {
+                    "label": "B",
+                    "text": "Test quarterly",
+                    "is_correct": false,
+                    "explanation": "Maintenance."
+                },
+                {
+                    "label": "C",
+                    "text": "Sockets additional prot",
+                    "is_correct": false,
+                    "explanation": "Req for outdoors."
+                },
+                {
+                    "label": "D",
+                    "text": "All",
+                    "is_correct": true,
+                    "explanation": "Complete BS7671/ syllabus reqs.[file:3]"
+                }
+            ],
+            "answer": "D"
+        }
+    ]
+}

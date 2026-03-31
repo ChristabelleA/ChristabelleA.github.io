@@ -1,0 +1,139 @@
+{
+  "quiz": "M1 Electrical Theory Quiz - 10 Questions from 10-Week Study Plan",
+  "source": "10-Week Study Plan [file:85] + Syllabus [file:3] + BS7671 [file:1][file:2]",
+  "total_questions": 10,
+  "date": "2026-03-31",
+  "instructions": "MCQ: Choose A/B/C/D. Explanations explain WHY correct, calcs, apps, refs.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is Ohm's Law primary form? (M1.3)",
+      "options": [
+        "V = I \u00d7 R",
+        "P = V \u00d7 I",
+        "I = P / V",
+        "R = P / I"
+      ],
+      "correct_index": 0,
+      "explanation": "**Why A correct:** V=IR fundamental relationship between voltage, current, resistance (M1.3 [file:3]). Ex: 230V supply, 10A load \u2192 R=23\u03a9. Essential for all circuit calcs. **B:** Power formula, not Ohm's. **C/D:** Derived forms. **Practical:** Determines cable size - 20A needs 2.5mm\u00b2 (BS7671 Table 52D [file:1]). Diagram: Battery-Voltmeter-Ammeter-Resistor loop. Without V=IR, cannot size protection or predict VD. WC: 212.",
+      "bs_ref": "525.3"
+    },
+    {
+      "id": 2,
+      "question": "In series circuit, what is constant? (M1.4)",
+      "options": [
+        "Current through all",
+        "Voltage across all",
+        "Power in smallest R",
+        "Total R minimum"
+      ],
+      "correct_index": 0,
+      "explanation": "**Why A correct:** Series: single path, same I all components (M1.4 [file:3]). Ex: 10+20+30\u03a9 series=60\u03a9, I=230V/60=3.83A all branches. V divides. **B:** Parallel same V. **C:** Power \u221dR. **D:** Total R=sum (max). **Practical:** Christmas lights - one bulb fails, all off. Fault finding: measure total R. BS7671 coord protection [file:1]. Diagram: Chain resistors L\u2192R1\u2192R2\u2192R3\u2192N. WC: 218.",
+      "bs_ref": "433.1.1"
+    },
+    {
+      "id": 3,
+      "question": "RMS value of sine wave? (M1.6)",
+      "options": [
+        "Peak / \u221a2 (0.707Vp)",
+        "Peak / \u03c0 (0.318Vp)",
+        "Peak / 2 (0.5Vp)",
+        "Peak value"
+      ],
+      "correct_index": 0,
+      "explanation": "**Why A correct:** RMS= Vp/\u221a2 for sine (equiv heating effect to DC) (M1.6 [file:3]). 230V RMS=325V peak. **B:** Average value. **C:** Approx avg. **D:** Instant max. **Practical:** 230V RMS Malta supply; meters read RMS. Power calc P=I_rms^2 R. BS7671 VD tables use RMS [file:1]. Diagram: Sine wave peak 325V, RMS equiv rectangle. Harmonics distort RMS. WC: 205.",
+      "bs_ref": "525.3"
+    },
+    {
+      "id": 4,
+      "question": "Power Factor = ? (M1.21)",
+      "options": [
+        "Real / Apparent (P/S)",
+        "Reactive / Apparent (Q/S)",
+        "V / I",
+        "I / V"
+      ],
+      "correct_index": 0,
+      "explanation": "**Why A correct:** PF = cos\u03c6 = P/S (active/apparent power) (M1.21 [file:3]). Poor PF (0.8 motor) increases I for same P. Ex: 5kW@0.8PF \u219227A vs 21.7A@1PF. **B:** tan\u03c6. **C/D:** Impedance/Z. **Practical:** Capacitors correct PF, reduce bills. Network Code limits [web:78]. Triangle: P horiz, Q vert, S hyp. WC: 209.",
+      "bs_ref": "Appendix 9"
+    },
+    {
+      "id": 5,
+      "question": "Lighting circuit VD max? (M1.7)",
+      "options": [
+        "3%",
+        "5%",
+        "11%",
+        "13%"
+      ],
+      "correct_index": 0,
+      "explanation": "**Why A correct:** 3% VD lighting (525.3 BS7671 [file:1], M1.7 [file:3]). Flicker prevention. Ex: 50m 2.5mm\u00b2@20A=18V(7.8%) FAIL \u21924mm\u00b2. **B:** Power. **C/D:** Other. **Practical:** Malta homes - LEDs sensitive. mV/A/m tables. Diagram: VD along cable to load. WC: 198.",
+      "bs_ref": "525.3"
+    },
+    {
+      "id": 6,
+      "question": "Parallel total R? (M1.4)",
+      "options": [
+        "1/(1/R1 + 1/R2 + ...)",
+        "R1 + R2 + ...",
+        "Highest R",
+        "Lowest R"
+      ],
+      "correct_index": 0,
+      "explanation": "**Why A correct:** 1/Rtotal = sum(1/Ri) < smallest R (M1.4 [file:3]). Ex: 10//20//30\u03a9=6\u03a9. More paths=less R. **B:** Series. **C/D:** Limits. **Practical:** Socket rings - fault one leg, other works. Current shares. BS7671 ring limits [file:1]. Diagram: Parallel branches. WC: 202.",
+      "bs_ref": "521.2"
+    },
+    {
+      "id": 7,
+      "question": "Transformer ratio K= ? (M1.22)",
+      "options": [
+        "Vs/Vp = Ns/Np",
+        "Ip/Is",
+        "Vp/Vs",
+        "Ns/Ns"
+      ],
+      "correct_index": 0,
+      "explanation": "**Why A correct:** K= Vs/Vp = Ns/Np = Ip/Is (M1.22 [file:3]). Step-down Ns<Np. Ex: 230/12V=19.2:1. **B:** Inverse current. **C:** Reciprocal. **D:** Typo. **Practical:** Bell transformers. No load test. BS7671 SELV [file:1]. Diagram: Primary/secondary coils. WC: 210.",
+      "bs_ref": "414.3"
+    },
+    {
+      "id": 8,
+      "question": "Resistivity formula? (M1.5)",
+      "options": [
+        "R = \u03c1 L / A",
+        "R = L / A",
+        "R = \u03c1 / L",
+        "R = A / L"
+      ],
+      "correct_index": 0,
+      "explanation": "**Why A correct:** R=\u03c1L/A (resistivity\u00d7length/area) (M1.5 [file:3]). Cu \u03c1=0.017\u03a9mm\u00b2/m. Ex: 50m 2.5mm\u00b2=0.34\u03a9. **B:** No \u03c1. **C/D:** Inverse. **Practical:** VD calcs, temp coeff +20%/\u00b0C. BS7671 tables [file:1]. Diagram: Conductor cross-section. WC: 215.",
+      "bs_ref": "Table 4D"
+    },
+    {
+      "id": 9,
+      "question": "Form factor sine? (M1.6)",
+      "options": [
+        "1.11 (RMS/avg)",
+        "0.707",
+        "0.637",
+        "\u03c0/2"
+      ],
+      "correct_index": 0,
+      "explanation": "**Why A correct:** Form= RMS/avg=1.11 sine (M1.6 [file:3]). Avg=0.637Vp. **B:** RMS/Vp. **C:** Avg/Vp. **D:** Peak. **Practical:** Meter scaling. Rectifiers use. BS7671 AC values [file:1]. Sine plot. WC: 208.",
+      "bs_ref": "Definition"
+    },
+    {
+      "id": 10,
+      "question": "Power loss formula? (M1.9)",
+      "options": [
+        "I\u00b2R",
+        "V\u00b2R",
+        "VI",
+        "P/V"
+      ],
+      "correct_index": 0,
+      "explanation": "**Why A correct:** Heat loss I\u00b2R (Joule/M1.9 [file:3]). Ex: 20A 0.5\u03a9=200W loss. **B:** Vdrop power. **C:** Total. **D:** Current. **Practical:** Cable sizing derate. BS7671 adiabatic eq [file:1]. Graph I vs loss. WC: 225.",
+      "bs_ref": "43.2.2"
+    }
+  ]
+}

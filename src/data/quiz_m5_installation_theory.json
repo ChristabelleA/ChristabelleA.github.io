@@ -1,0 +1,140 @@
+{
+  "quiz": "quiz_m5_installation_theory",
+  "source": "Authorisation A syllabus [file:3] + IET Wiring Regulations [file:1][file:2] + S.L. 545.24 [web:1]",
+  "topic": "quiz_m5_installation_theory",
+  "total_questions": 10,
+  "date": "2026-03-31",
+  "instructions": "MCQ: Choose A/B/C/D. Answers are distributed across different option positions. Explanations are detailed and include why the correct answer is correct and why the other options are incorrect.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is the first step in a simple circuit design procedure?",
+      "options": [
+        "Select the cable size",
+        "Determine the design current Ib",
+        "Choose the conduit size",
+        "Calculate the earth electrode resistance"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the design process starts with the design current, which is the current intended to be carried by the circuit in normal service. Cable size, protective device rating, and conduit size are selected after that value is known. The other options are incorrect because they come later in the design sequence or belong to separate parts of the design process.",
+      "bs_ref": "M5.1"
+    },
+    {
+      "id": 2,
+      "question": "Why must the nominal setting of protection In satisfy Ib <= In <= Iz?",
+      "options": [
+        "To ensure the cable is smaller than the load",
+        "To ensure the load is greater than the cable",
+        "To ensure the protective device can protect the conductor without nuisance tripping",
+        "To ensure the earth fault loop impedance is always zero"
+      ],
+      "correct_index": 2,
+      "explanation": "The correct answer is C because the protective device must carry the design current under normal conditions but still protect the cable from overload. If In is below Ib, the device may trip under normal load; if In is above Iz, the cable may overheat. The other options are incorrect because they misunderstand the purpose of coordination between load, protection, and cable capacity.",
+      "bs_ref": "433.1"
+    },
+    {
+      "id": 3,
+      "question": "Which factor de-rates cables when they are grouped together?",
+      "options": [
+        "Ca",
+        "Cg",
+        "Ci",
+        "Cf"
+      ],
+      "correct_index": 0,
+      "explanation": "The correct answer is A because Cg is the grouping factor, used when multiple loaded cables are installed together and heat each other up. The other factors refer to ambient temperature, thermal insulation, and protective device type, so they do not address cable grouping.",
+      "bs_ref": "M5.4"
+    },
+    {
+      "id": 4,
+      "question": "What is the main purpose of checking voltage drop in a design?",
+      "options": [
+        "To verify cable colour coding",
+        "To ensure equipment receives a supply within acceptable limits",
+        "To prove the earthing electrode is satisfactory",
+        "To confirm the installer is authorised"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because voltage drop is checked to ensure the connected equipment will operate correctly and safely within the allowed supply tolerance. Excessive voltage drop can cause poor lighting, motor starting issues, and overheating. The other options are unrelated to voltage-drop verification.",
+      "bs_ref": "525.3"
+    },
+    {
+      "id": 5,
+      "question": "Why are earthing and bonding included in installation design?",
+      "options": [
+        "To increase tariff charges",
+        "To prevent electric shock and maintain equipotential conditions",
+        "To reduce the number of circuit breakers needed",
+        "To avoid the need for testing"
+      ],
+      "correct_index": 3,
+      "explanation": "The correct answer is D because earthing and bonding provide a low-impedance fault path and keep exposed metalwork at similar potential, reducing shock risk. The other options are incorrect because earthing is a safety measure, not a billing or simplification tool.",
+      "bs_ref": "M5.2"
+    },
+    {
+      "id": 6,
+      "question": "Which is a standard final circuit arrangement?",
+      "options": [
+        "Lighting circuits, socket outlets, ring and radial circuits, fixed high loads",
+        "Only three-phase feeders",
+        "Only control circuits",
+        "Only generators"
+      ],
+      "correct_index": 0,
+      "explanation": "The correct answer is A because standard circuit arrangements include lighting circuits, socket outlets, ring and radial circuits, and dedicated circuits for fixed loads such as cookers. The other options are too narrow or describe specialised systems rather than standard final circuits.",
+      "bs_ref": "M5.1"
+    },
+    {
+      "id": 7,
+      "question": "What is the purpose of assessing accessibility and maintainability?",
+      "options": [
+        "To make the installation more decorative",
+        "To ensure safe operation, inspection, and future maintenance",
+        "To reduce power factor",
+        "To eliminate the need for labels"
+      ],
+      "correct_index": 2,
+      "explanation": "The correct answer is B because installations must be arranged so they can be safely operated, inspected, maintained, and repaired. The other options are incorrect because accessibility is a safety and lifecycle requirement, not an aesthetic or electrical-efficiency one.",
+      "bs_ref": "M5.4"
+    },
+    {
+      "id": 8,
+      "question": "Why are rating factors used in cable selection?",
+      "options": [
+        "To replace voltage drop calculations",
+        "To increase the nominal mains voltage",
+        "To compensate for installation conditions that reduce cable current-carrying capacity",
+        "To avoid using BS7671 tables"
+      ],
+      "correct_index": 2,
+      "explanation": "The correct answer is C because rating factors correct the tabulated cable capacity for real installation conditions such as ambient temperature, grouping, thermal insulation, and protective device type. The other options are incorrect because the factors do not replace design calculations or standards tables.",
+      "bs_ref": "M5.4"
+    },
+    {
+      "id": 9,
+      "question": "What must a design consider regarding future extension?",
+      "options": [
+        "Nothing, because overloads are illegal",
+        "Allowance for future load circuits and protective equipment",
+        "Only the current owner’s appliances",
+        "Only lighting points"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the design should provide capacity and space for future extension where reasonably foreseeable. The other answers are incorrect because electrical installations often change over time and should not be designed with no provision for growth.",
+      "bs_ref": "M5.6"
+    },
+    {
+      "id": 10,
+      "question": "What is the purpose of a schematic and wiring layout in installation documentation?",
+      "options": [
+        "To help with safe maintenance, alterations, and fault finding",
+        "To decorate the consumer unit door",
+        "To replace testing",
+        "To avoid using cable labels"
+      ],
+      "correct_index": 0,
+      "explanation": "The correct answer is A because documentation must show the circuit structure, protection, and isolation so that future work can be carried out safely and correctly. The other options are incorrect because diagrams do not replace testing or labeling; they support both.",
+      "bs_ref": "M5.9"
+    }
+  ]
+}

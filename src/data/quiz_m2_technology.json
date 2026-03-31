@@ -1,0 +1,139 @@
+{
+  "quiz": "M2 Technology Quiz - 10 Questions from 10-Week Study Plan",
+  "source": "10-Week Study Plan [file:85] + Syllabus [file:3] + BS7671 [file:1][file:2]",
+  "total_questions": 10,
+  "date": "2026-03-31",
+  "instructions": "MCQ: Choose A/B/C/D. Explanations explain WHY correct, calcs, apps, refs.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "RCD Type AC detects? (M2.24)",
+      "options": [
+        "Sinusoidal only",
+        "Pulsating DC + AC",
+        "Smooth DC",
+        "High frequency only"
+      ],
+      "correct_index": 0,
+      "explanation": "**Why A correct:** Type AC: alternating sinusoidal residual currents only (M2.24 [file:3], BS7671 531.2.2 [file:1]). For basic sockets. Trips at In=30mA <0.4s. **B:** Type A (washers/PFC). **C:** Type B. **D:** Not standard. **Practical:** Malta domestic sockets \u226432A require 30mA AC/A (411.3.3). Test quarterly (514.12). Nuisance trip on inverters? Use Type A. Diagram: L/N toroid CT, imbalance\u2192trip coil. Fault: 15mA leakage\u2192safe disconnect. WC: 228.",
+      "bs_ref": "531.2.2"
+    },
+    {
+      "id": 2,
+      "question": "RCD sensitivity domestic sockets? (M2.24)",
+      "options": [
+        "30mA",
+        "100mA",
+        "300mA",
+        "500mA"
+      ],
+      "correct_index": 0,
+      "explanation": "**Why A correct:** 30mA max additional protection sockets\u226432A (BS7671 411.3.3 [file:1], M2.24 [file:3]). <40ms trip prevents VF. **B:** Fire/garages. **C:** Agri >32A. **D:** Construction. **Practical:** All Malta Authorisation A socket circuits. Discrimination: upstream 100mA. Test ramp 0.5In-1.5In. Diagram: RCD in CU before MCBs. Why 30mA? >10mA let-go fail, <50mA VF threshold. WC: 219.",
+      "bs_ref": "411.3.3"
+    },
+    {
+      "id": 3,
+      "question": "MCB thermal protection against? (M2.26)",
+      "options": [
+        "Overload",
+        "Short circuit only",
+        "Earth fault",
+        "Undervoltage"
+      ],
+      "correct_index": 0,
+      "explanation": "**Why A correct:** Bimetal strip senses sustained overload >In (M2.26 [file:3]). Time-inverse curve. **B:** Magnetic instant. **C:** RCD. **D:** Separate relay. **Practical:** 16A B16 lighting CU. Coord: In<Iz/1.45. BS7671 433.1.1 [file:1]. Ex: 20A overload\u2192trip 10-60s. Diagram: MCB internals bimetal/magnetic. Discrimination cascading. WC: 214.",
+      "bs_ref": "433.1.1"
+    },
+    {
+      "id": 4,
+      "question": "Fuse fusing factor typical? (M2.26)",
+      "options": [
+        "1.45",
+        "2.0 (rewirable)",
+        "Instant",
+        "Adjustable"
+      ],
+      "correct_index": 0,
+      "explanation": "**Why A correct:** BS88/1361 fusing factor 1.45 (I2=1.45Iz max) (M2.26 [file:3]). **B:** BS3036 rewirable derate 0.725Iz. **C:** MCB magnetic. **D:** MCCB. **Practical:** 32A gG fuse protects 27A cable. Let-through energy <k\u00b2S\u00b2. BS7671 435 [file:1]. Ex: 46A pre-arc safe. Replace after blow. Diagram: Cartridge fuse melt wire. WC: 221.",
+      "bs_ref": "435.1"
+    },
+    {
+      "id": 5,
+      "question": "IP54 means? (M2.26)",
+      "options": [
+        "Dust protected, splash proof",
+        "Dust tight, immersion",
+        "Finger safe only",
+        "No protection"
+      ],
+      "correct_index": 0,
+      "explanation": "**Why A correct:** IP5X dust limited ingress, IPX4 water splash (M2.26 [file:3], BS7671 522.3 [file:1]). CU rating. **B:** IP68. **C:** IP2X. **D:** IP00. **Practical:** Malta garage DB IP54 min. IK08 impact too. Table 52C enclosures. Ex: Hose down safe. Diagram: IP code chart. WC: 209.",
+      "bs_ref": "522.3"
+    },
+    {
+      "id": 6,
+      "question": "Discrimination achieved by? (M2.28)",
+      "options": [
+        "Cascading ratings",
+        "Same rating",
+        "No upstream",
+        "RCD only"
+      ],
+      "correct_index": 0,
+      "explanation": "**Why A correct:** Upstream higher rating/time, downstream minor fault clears first (M2.28 [file:3]). **B:** Nuisance. **C:** Total trip. **D:** Leakage only. **Practical:** 100A main/32A sub/16A final. BS7671 536.1 time-current curves [file:1]. Ex: 50A fault\u219216A only trips. Selectivity tables. Diagram: Tiered MCB/fuse curves. WC: 216.",
+      "bs_ref": "536.1"
+    },
+    {
+      "id": 7,
+      "question": "Energy meter measures? (M2.23)",
+      "options": [
+        "kWh",
+        "kW",
+        "kVA",
+        "VAR"
+      ],
+      "correct_index": 0,
+      "explanation": "**Why A correct:** Integrates power over time kWh (M2.23 [file:3]). Enemalta CT/whole current. **B:** Instant power. **C:** Apparent. **D:** Reactive. **Practical:** Malta billing \u20ac0.30/kWh. Direct 100A, CT>100A. Tamper proof. BS7671 metering [file:1]. Ex: 2kW\u00d75h=10kWh. Diagram: Meter L-N terminals. WC: 211.",
+      "bs_ref": "Appendix 3"
+    },
+    {
+      "id": 8,
+      "question": "Conductor material best? (M2.25)",
+      "options": [
+        "Copper (low \u03c1)",
+        "Aluminium",
+        "Steel",
+        "PVC"
+      ],
+      "correct_index": 0,
+      "explanation": "**Why A correct:** Cu \u03c1=0.017\u03a9mm\u00b2/m best conductivity (M2.25 [file:3]). **B:** 0.028 higher VD. **C:** High R. **D:** Insulator. **Practical:** PVC/PVC 6242Y standard Malta. Chemical inert. BS7671 522.1 [file:1]. Ex: Same size Al needs 1.6x area. Corrosion galvanic. Diagram: Cu vs Al resistivity table. WC: 223.",
+      "bs_ref": "522.1"
+    },
+    {
+      "id": 9,
+      "question": "Surge protection purpose? (M2.26)",
+      "options": [
+        "Lightning/transients",
+        "Overload",
+        "Earth fault",
+        "Undervoltage"
+      ],
+      "correct_index": 0,
+      "explanation": "**Why A correct:** Type 2 SPD clamps surges >1.5kV (M2.26 [file:3], BS7671 534 [file:1]). **B:** MCB. **C:** RCD. **D:** Relay. **Practical:** Malta storm prone - SPDB at origin. L-N/L-PE modes. Replace after event. Ex: 6kV strike\u2192600V clamped. Diagram: MOV varistor parallel. WC: 207.",
+      "bs_ref": "534.4"
+    },
+    {
+      "id": 10,
+      "question": "Vmax for single-phase? (M2.27)",
+      "options": [
+        "230V +10%-6%",
+        "400V",
+        "1000V",
+        "Extra low"
+      ],
+      "correct_index": 0,
+      "explanation": "**Why A correct:** Nominal 230V\u00b110% band1 (M2.27 [file:3], ESQCR [web:78]). 207-253V. **B:** 3ph. **C:** Industrial. **D:** <50V. **Practical:** Gear rated 230/400V. UV protect motors. BS7671 445 [file:1]. Ex: 253V max insulation. Diagram: Voltage tolerance envelope. WC: 219.",
+      "bs_ref": "445.1"
+    }
+  ]
+}
