@@ -41,8 +41,8 @@
         "Ci",
         "Cf"
       ],
-      "correct_index": 0,
-      "explanation": "The correct answer is A because Cg is the grouping factor, used when multiple loaded cables are installed together and heat each other up. The other factors refer to ambient temperature, thermal insulation, and protective device type, so they do not address cable grouping.",
+      "correct_index": 1,
+      "explanation": "The correct answer is B because Cg is the grouping factor, used when multiple loaded cables are installed together and heat each other up. The other factors refer to ambient temperature, thermal insulation, and protective device type, so they do not address cable grouping.",
       "bs_ref": "M5.4"
     },
     {
@@ -67,8 +67,8 @@
         "To reduce the number of circuit breakers needed",
         "To avoid the need for testing"
       ],
-      "correct_index": 3,
-      "explanation": "The correct answer is D because earthing and bonding provide a low-impedance fault path and keep exposed metalwork at similar potential, reducing shock risk. The other options are incorrect because earthing is a safety measure, not a billing or simplification tool.",
+      "correct_index": 1,
+      "explanation": "The correct answer is B because earthing and bonding provide a low-impedance fault path and keep exposed metalwork at similar potential, reducing shock risk. The other options are incorrect because earthing is a safety measure, not a billing or simplification tool.",
       "bs_ref": "M5.2"
     },
     {
@@ -93,7 +93,7 @@
         "To reduce power factor",
         "To eliminate the need for labels"
       ],
-      "correct_index": 2,
+      "correct_index": 1,
       "explanation": "The correct answer is B because installations must be arranged so they can be safely operated, inspected, maintained, and repaired. The other options are incorrect because accessibility is a safety and lifecycle requirement, not an aesthetic or electrical-efficiency one.",
       "bs_ref": "M5.4"
     },
