@@ -1,0 +1,139 @@
+{
+  "quiz": "M3 Health & Safety Quiz - Level 2 (Harder than Level 1)",
+  "source": "10-Week Study Plan file85 Syllabus file3 BS7671 file1file2",
+  "totalquestions": 10,
+  "date": "2026-04-04",
+  "instructions": "MCQ Choose ABCD. Explanations explain WHY correct, calcs, apps, refs.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Calculate body resistance dry skin 500\u03a9 vs wet 1000\u03a9, 230V shock current? M3.30",
+      "options": [
+        "A: Dry 460mA lethal VF, wet 230mA cardiac",
+        "B: Dry 230mA, wet 460mA",
+        "C: Both 50mA let-go",
+        "D: Wet safer higher R"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: I=V/R dry I=230/500=0.46A=460mA>>50mA VF, wet 230mA still lethal but path dependent M3.30 file3. B reversed. C below threshold. D wrong wet R lower I higher. Practical: Gloves wet? Dry hands. RCD backup. WC 245.",
+      "bsref": "411.5.1"
+    },
+    {
+      "id": 2,
+      "question": "RCD trip time 5xIn=150mA for Type AC domestic? M2.24/M3.30",
+      "options": [
+        "A: <40ms additional protection",
+        "B: 500ms fire",
+        "C: >300ms general",
+        "D: Instant magnetic"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: 30mA RCD 5In <40ms shock prot BS531.3 M3.30 file3. B Type F. C TT max. D MCB. Practical: Test 1.5In ramp monthly. WC 240.",
+      "bsref": "531.3.2"
+    },
+    {
+      "id": 3,
+      "question": "FREE first aid electric shock sequence detail? M3.31",
+      "options": [
+        "A: Find-Reach-Release-Ensure-Evaluate",
+        "B: CPR-Airway-Breathing",
+        "C: Isolate-CPR-Defib",
+        "D: Move-Check-Pulse"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: FREE protocol safe rescue before aid M3.31 file3. B ABC after safe. C order wrong. D unsafe move. Practical: Malta cert mandatory. WC 238.",
+      "bsref": "514.13"
+    },
+    {
+      "id": 4,
+      "question": "Arc flash energy cal 20kA 0.1s PPE cat? M3.32",
+      "options": [
+        "A: Cat 2 8cal/cm\u00b2 arc rating",
+        "B: Cat 1 4cal",
+        "C: No PPE",
+        "D: Rubber only"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Incident E=(4.2 V I t)/D\u00b2 approx NFPA70E cat2 for LV M3.32 file3. B low. C deadly. D gloves partial. Practical: CU flash suit FR hood. WC 265.",
+      "bsref": "421.1.1"
+    },
+    {
+      "id": 5,
+      "question": "Ladder safe angle 4:1 height 4m base distance? M3.29",
+      "options": [
+        "A: 1m secure top/bottom",
+        "B: 2m",
+        "C: 0.5m",
+        "D: Vertical"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: 75\u00b0 angle base=height/4=1m stabilisers tie M3.29 file3. B too far slip. C steep fall. D collapse. Practical: MEWP >2m pref. WC 245.",
+      "bsref": "132.14"
+    },
+    {
+      "id": 6,
+      "question": "Class K fire extinguisher cooking oil? M3.36",
+      "options": [
+        "A: Wet chemical saponification",
+        "B: CO2",
+        "C: Water",
+        "D: Powder"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Class K wet chem converts oil to soap blanket M3.36 file3. B reignite. C spread. D messy. Practical: Commercial kitchen isolator first. WC 255.",
+      "bsref": "561.7"
+    },
+    {
+      "id": 7,
+      "question": "LOTO sequence prove dead tester verification? M3.33",
+      "options": [
+        "A: Test tester live-dead-live",
+        "B: Just LOTO",
+        "C: Visual only",
+        "D: Voltage stick"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Prove tester on known live, prove dead, retest live after M3.33 file3 EAWR. B induced. C phantom. D no verify. Practical: CAT IV tester. WC 260.",
+      "bsref": "132.1"
+    },
+    {
+      "id": 8,
+      "question": "CO toxicity 400ppm TLV 8hr exposure electrical fire? M3.37",
+      "options": [
+        "A: Headache dizzy <1% O2Hb safe limit",
+        "B: 50ppm alarm",
+        "C: 1000ppm lethal 1hr",
+        "D: No toxic elec"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: OSHA TLV 50ppm 400ppm impair judgement fire evac M3.37 file3. B low alarm. C acute. D wrong. Practical: LSZH cables low CO. WC 270.",
+      "bsref": "523.9"
+    },
+    {
+      "id": 9,
+      "question": "Insulated glove class 00 AC max use voltage work? M3.29",
+      "options": [
+        "A: 500V AC test 2500V",
+        "B: 1000V",
+        "C: 50V SELV",
+        "D: 100V"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Class 00 500V AC 1000V DC annual test 2.5kV M3.29 file3 EN60903. B class0. C safe. D wrong. Practical: Visual daily leather protectors. WC 275.",
+      "bsref": "514.10"
+    },
+    {
+      "id": 10,
+      "question": "Risk assessment hierarchy PPE position? M3.29",
+      "options": [
+        "A: Last resort after eliminate/substitute",
+        "B: First always",
+        "C: Never needed",
+        "D: Replace training"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Hierarchy eliminate/control/engineering/PPE/admin M3.29 file3. B wrong order. C unsafe. D partial. Practical: RA method statement. WC 285.",
+      "bsref": "132.14"
+    }
+  ]
+}

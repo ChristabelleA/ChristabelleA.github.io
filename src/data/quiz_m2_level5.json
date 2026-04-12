@@ -1,0 +1,139 @@
+{
+  "quiz": "M2 Technology Quiz - Level 5 (Harder than Level 4)",
+  "source": "10-Week Study Plan file85 Syllabus file3 BS7671 file1file2",
+  "totalquestions": 10,
+  "date": "2026-04-04",
+  "instructions": "MCQ Choose ABCD. Explanations explain WHY correct, calcs, apps, refs.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Selective coord 500mA Type S RCD 200ms 30mA 25ms Imax test? M2.24",
+      "options": [
+        "A: 5A ratio >10x In time gap",
+        "B: 0.3A same",
+        "C: Instant S",
+        "D: No Imax"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Type S delay 100-500ms Imax 5-10A >30mA 0.3A gap BS T10 M2.24 file3. Ex: 2A leak sub only. Practical: Commercial block. Ramp test. WC 265.",
+      "bsref": "531.3.2"
+    },
+    {
+      "id": 2,
+      "question": "ACB 3200A 120kA 1s fuses 1250A discrim energy limit? M2.28",
+      "options": [
+        "A: Fuse I\u00b2t << ACB withstand full discrim",
+        "B: ACB lower",
+        "C: Peak kA only",
+        "D: Thermal equiv"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: ACB short-time high I\u00b2t fuse pre-arc discrim 100kA+ M2.28 file3 BS60947-2 TCC file1. Ex: 80kA fuse 0.2s ACB hold. Practical: Substation. WC 280.",
+      "bsref": "536.1"
+    },
+    {
+      "id": 3,
+      "question": "Legacy BS3036 5A radials 1mm\u00b2 clipped derate full Iz? M2.26",
+      "options": [
+        "A: 0.725*14.5*0.96=10A >5A OK",
+        "B: 5A nom",
+        "C: 11A MCB",
+        "D: U/S replace"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Iz1mm=14.5 Ca70=13.9 *ff0.725=10>5 coord M2.26 file3 App3 T4Ca file1. B: No. C: Modern. D: If overload. Practical: Period EICR. WC 270.",
+      "bsref": "435.1"
+    },
+    {
+      "id": 4,
+      "question": "Ex ia IS1 cat1 H2 IP68 intrinsically safe barrier? M2.26",
+      "options": [
+        "A: Spark proof low power gas grp",
+        "B: Ex d flameproof",
+        "C: Ex e terminals",
+        "D: Non-sparking n"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Ex ia 2fault safe Ia nA barrier IS H2 hydrogen IP68 M2.26 file3 IEC60079-11 file1. B: Contain. C: Inc safe. D: Runtime. Practical: Petrochem sensors. WC 285.",
+      "bsref": "522.3"
+    },
+    {
+      "id": 5,
+      "question": "Generator ATS 630A 42kA 3s MCCB back-up rating? M2.28",
+      "options": [
+        "A: Withstand 25kA 0.3s discrim",
+        "B: 42kA full",
+        "C: Instant",
+        "D: RCD gen"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: MCCB clear fault in gen withstand time M2.28 file3 BS60947 file1. Ex: Interlock G-set. Practical: Hospital standby. WC 290.",
+      "bsref": "536.1"
+    },
+    {
+      "id": 6,
+      "question": "Hall effect CT DC 200A/10mA output err temp drift? M2.23",
+      "options": [
+        "A: 0.5% \u00b1temp coeff",
+        "B: AC only",
+        "C: Saturate DC",
+        "D: Burden high"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Hall DC/AC linear low drift <0.1%/\u00b0C M2.23 file3. B: Rogowski AC. C: Toroid. D: Low. Practical: Solar bi-dir meter. WC 260.",
+      "bsref": "Appendix 3"
+    },
+    {
+      "id": 7,
+      "question": "Trefoil vs flat SWA AC resistance derate 50Hz? M2.25",
+      "options": [
+        "A: Trefoil lower proximity loss",
+        "B: Flat better",
+        "C: Same DC",
+        "D: HF only"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Trefoil sym field cancel proximity derate1 vs flat 1.2 M2.25 file3 BS App4(4) file1. Practical: Submain MV. WC 300.",
+      "bsref": "522.1"
+    },
+    {
+      "id": 8,
+      "question": "Network SPD T1+T2 hybrid Ucp<1.3kV coord T3? M2.26",
+      "options": [
+        "A: <10m fine protect coord",
+        "B: 50m ok",
+        "C: T3 first",
+        "D: Single T1"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Hybrid origin T1+T2 Ucp low protect T3 equip M2.26 file3 BS EN61643-11 file1. Practical: Data centre. WC 295.",
+      "bsref": "534.4"
+    },
+    {
+      "id": 9,
+      "question": "Brown-out 195V 15% drop motor slip torque? M2.27",
+      "options": [
+        "A: Torque V\u00b2 slip rise stall",
+        "B: Current limit",
+        "C: PF improve",
+        "D: OV like"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: T\u221dV\u00b2/s slip(s)=1-N/Ns rise low V overload heat M2.27 file3. Practical: VSD ride-thru. WC 310.",
+      "bsref": "445.1"
+    },
+    {
+      "id": 10,
+      "question": "Smart RCBO AFDD integrated arc+EF+OC trip threshold? M2.26",
+      "options": [
+        "A: >3A series arc 30mA EF",
+        "B: 150mA fire",
+        "C: Temp 80\u00b0C",
+        "D: RF only"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: AFDD arc sig >3-5A +RCD/MCB multi M2.26 file3 BS63198 file1. Practical: Timber loft fire prev. WC 320.",
+      "bsref": "421.1.1"
+    }
+  ]
+}

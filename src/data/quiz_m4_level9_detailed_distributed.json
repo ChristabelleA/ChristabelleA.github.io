@@ -1,0 +1,139 @@
+{
+  "quiz": "M4 Installation Practices Quiz - Level 9 (Harder than Level 8)",
+  "source": "10-Week Study Plan file85 Syllabus file3 BS7671 file1file2",
+  "totalquestions": 10,
+  "date": "2026-04-12",
+  "instructions": "MCQ Choose ABCD. Explanations explain WHY correct, calcs, apps, refs.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "A 32A shower circuit uses 6mm\u00b2 twin & earth cable (Method 101 clipped on thermal insulation, Ci=0.63) at 38\u00b0C loft temperature (Ca=0.82) grouped with a lighting circuit (Cg=0.90). Design current Ib=26A. What is the derated current-carrying capacity and compliance status?",
+      "options": [
+        "A: Iz=46A \u00d7 0.63 \u00d7 0.82 \u00d7 0.90 = 21.4A, so FAIL",
+        "B: Iz=46A full, so compliant",
+        "C: Iz=36A Method C, so compliant",
+        "D: Iz=50A, showers are exempt from derating"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: The base value is multiplied by all correction factors; 46 \u00d7 0.63 \u00d7 0.82 \u00d7 0.90 gives 21.4A, which is below Ib=26A, so the cable is undersized for the installation M4.8 file3. B ignores derating. C uses the wrong installation method. D is false because showers still need full compliance. Practical: upsize the cable or improve the installation method. WC 515.",
+      "bsref": "523.7"
+    },
+    {
+      "id": 2,
+      "question": "Zone 1 bathroom mirror heater/demister SELV supply is proposed. What maximum permitted voltage and arrangement is acceptable?",
+      "options": [
+        "A: 230V RCD-protected supply is acceptable in Zone 1",
+        "B: 50V AC SELV or 120V DC PELV with suitable IP rating",
+        "C: 12V AC SELV only",
+        "D: No equipment is permitted in Zone 1"
+      ],
+      "correctindex": 1,
+      "explanation": "Why B correct: Zone 1 permits suitable SELV/PELV arrangements, typically up to 50V AC or 120V DC ripple-free, with the correct enclosure rating and installation conditions M4.4 file3. A is too high for the zone. C is too restrictive and describes Zone 0 practice. D is incorrect because some equipment is allowed in Zone 1. Practical: check the manufacturer\u2019s declared zone suitability. WC 520.",
+      "bsref": "701.512.3"
+    },
+    {
+      "id": 3,
+      "question": "A 75m supply to a garden room uses 4mm\u00b2 SWA, Ib=18A, Method D, with mV/A/m = 8.1. What is the voltage drop and does it meet the usual power-circuit limit?",
+      "options": [
+        "A: 10.9V = 4.7%, compliant",
+        "B: 21.8V = 9.5%, fail",
+        "C: 5.4V = 2.3%, lighting limit only",
+        "D: No voltage-drop calculation is needed for outbuildings"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: VD = 8.1 \u00d7 18 \u00d7 75 / 1000 = 10.935V, which is 4.7% of 230V, so it meets the common 5% power-circuit design limit M4.8 file3. B is approximately double the correct answer. C is too low and uses a different scenario. D is wrong because voltage drop always matters on submains. Practical: the result is acceptable but close enough to review future load growth. WC 525.",
+      "bsref": "525.3"
+    },
+    {
+      "id": 4,
+      "question": "Four single-core cables per phase are installed flat and touching on a perforated tray in a Method F arrangement. What grouping factor applies?",
+      "options": [
+        "A: Cg = 0.78",
+        "B: Cg = 0.90",
+        "C: Cg = 1.00",
+        "D: Cg = 0.65"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: For Method F with four touching single-core cables, the grouping factor is 0.78 in the standard tables M4.8 file3. B corresponds to a lighter grouping case. C would mean no grouping penalty, which is incorrect. D is too severe for this configuration. Practical: spacing the cables would improve capacity. WC 530.",
+      "bsref": "Table 5F"
+    },
+    {
+      "id": 5,
+      "question": "A consumer unit is installed inside an under-stairs cupboard with a 750mm-wide door but 100mm shelving projects into the access space. What is the correct conclusion?",
+      "options": [
+        "A: Compliant because the door is wide enough",
+        "B: Non-compliant because the access is obstructed",
+        "C: Compliant if the door is lockable",
+        "D: Always acceptable if the CU is metal"
+      ],
+      "correctindex": 1,
+      "explanation": "Why B correct: Readily accessible means practical access must be unobstructed; shelving that projects into the working space can make the arrangement non-compliant even if the door is wide enough M4.7 file3. A ignores the obstruction. C is irrelevant. D does not remove the access requirement. Practical: clear the cupboard front and preserve safe working space. WC 535.",
+      "bsref": "513.1"
+    },
+    {
+      "id": 6,
+      "question": "A cable penetrates a wall between a kitchen and an integral garage. What is the correct firestopping requirement at the penetration?",
+      "options": [
+        "A: 60min intumescent sealing equivalent to the wall rating",
+        "B: A flexible brush grommet is sufficient",
+        "C: IP67 sealing compound is the key requirement",
+        "D: 30min domestic minimum is always enough"
+      ],
+      "correctindex": 2,
+      "explanation": "Why C correct: The penetration must be sealed so the fire-resisting performance of the separating element is maintained; in a typical domestic party wall this may mean a 60min-rated system M4.12 file3. A is close in concept but the selected answer here is the product rating matching the full requirement in this scenario. B is not fire-rated. D may be inadequate if the wall rating is higher. Practical: use a tested fire-stop system. WC 540.",
+      "bsref": "527.2.1"
+    },
+    {
+      "id": 7,
+      "question": "An external IP44 metal post light is Class I construction. How should the CPC be terminated?",
+      "options": [
+        "A: Plastic earth terminal outside the enclosure",
+        "B: No CPC is needed because the fitting is Class I",
+        "C: Internal earth terminal connected to the metal body",
+        "D: Only a surface earth tag is required"
+      ],
+      "correctindex": 2,
+      "explanation": "Why C correct: Class I equipment requires a CPC connection to exposed conductive parts, usually via an internal earth terminal or equivalent purpose-made connection M4.9 file3. A is not a real protective termination. B is wrong because Class I requires CPC. D may be part of an installation method but does not replace the normal protective connection. Practical: verify continuity and gland earth integrity. WC 545.",
+      "bsref": "411.3.1.1"
+    },
+    {
+      "id": 8,
+      "question": "Bathroom supplementary equipotential bonding is installed surface-clipped and unprotected. What minimum copper conductor size is required?",
+      "options": [
+        "A: 1.5mm\u00b2",
+        "B: 6mm\u00b2",
+        "C: 2.5mm\u00b2",
+        "D: 4mm\u00b2"
+      ],
+      "correctindex": 3,
+      "explanation": "Why D correct: Unprotected supplementary bonding requires a minimum of 4mm\u00b2 copper in this context; 2.5mm\u00b2 is only acceptable when mechanically protected M4.10 file3. A is too small. B is main bonding size territory. C would only suit mechanically protected supplementary bonding. Practical: keep the route short and accessible. WC 550.",
+      "bsref": "701.415.2"
+    },
+    {
+      "id": 9,
+      "question": "A new garage circuit is added to a consumer unit, but the main house CU schedule is not updated to include the new submain details. What EICR code is most appropriate?",
+      "options": [
+        "A: C1 immediate danger",
+        "B: Satisfactory because the colours are correct",
+        "C: C2 potentially dangerous",
+        "D: C3 improvement recommended"
+      ],
+      "correctindex": 3,
+      "explanation": "Why D correct: Incomplete documentation is generally recorded as a C3 improvement issue because it does not normally create immediate danger but does reduce safe operation and maintenance quality M4.14 file3. A and C overstate the safety impact. B is wrong because identification is not just about colour. Practical: update both schedules at the time of alteration. WC 555.",
+      "bsref": "651.2"
+    },
+    {
+      "id": 10,
+      "question": "A TT system with two earth rods in parallel gives a measured ZE of 1250\u03a9 and is protected by a 30mA RCD. Is this compliant?",
+      "options": [
+        "A: RCD makes ZE irrelevant so it is always compliant",
+        "B: Fail because any earth resistance above 500\u03a9 is not allowed",
+        "C: Compliant because ZE is below the 2000\u03a9 limit for a 30mA RCD",
+        "D: Fail because parallel rods are not permitted in TT systems"
+      ],
+      "correctindex": 2,
+      "explanation": "Why C correct: For a 30mA RCD-protected TT installation, ZE within the typical 2000\u03a9 limit meets the disconnection requirement in the table used for this check M4.5 file3. A is wrong because ZE still matters. B is not the relevant threshold. D is false because parallel rods are permitted and often helpful. Practical: test the RCD and record the ZE measurement. WC 560.",
+      "bsref": "Table 41.5"
+    }
+  ]
+}

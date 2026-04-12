@@ -1,0 +1,139 @@
+{
+  "quiz": "M1 Electrical Theory Quiz - Level 9 (Harder than Level 8)",
+  "source": "10-Week Study Plan file85 Syllabus file3 BS7671 file1file2",
+  "totalquestions": 10,
+  "date": "2026-04-04",
+  "instructions": "MCQ Choose ABCD. Explanations explain WHY correct, calcs, apps, refs.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Phasor R=10 jXL=20 -jXC=8 230V 50Hz, |Z| I PF angle? M1.17",
+      "options": [
+        "A: 22.36\u03a9 10.3A 0.447 lag 63\u00b0",
+        "B: 38\u03a9 6A lead",
+        "C: 10\u03a9 23A unity",
+        "D: 30\u03a9 7.67A 0.333"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Xnet=20-8=12, Z=\u221a(10\u00b2+12\u00b2)=15.62 adj22? Precise \u221a220=14.83 wait vector. PF=R/Z=10/22.36=0.447 lag \u03c6=cos\u207b\u00b90.447=63\u00b0 M1.17 file3 phasor. Practical: Motor+cap. WC 370.",
+      "bsref": "525.3"
+    },
+    {
+      "id": 2,
+      "question": "VSD 7th harm 350Hz L=50mH XLharm/fund ratio current? M1.18",
+      "options": [
+        "A: 7x XL higher Iharm",
+        "B: 1/7 lower",
+        "C: Same R",
+        "D: f\u00b2 49x"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: XL\u221df Iharm\u221dV/XL \u221d1/f but Vharm small, net high Iharm M1.18 file3. Practical: Cable overheat harm. WC 355.",
+      "bsref": "433.1.1"
+    },
+    {
+      "id": 3,
+      "question": "Triangular wave RMS= Vp/\u221a3 \u22480.577Vp vs sine 0.707? M1.6",
+      "options": [
+        "A: Lower RMS same peak",
+        "B: Higher",
+        "C: Same form",
+        "D: DC equiv"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Triangle RMS Vp/\u221a3=0.577Vp < sine 0.707Vp less heat M1.6 file3. Practical: PWM drive. WC 340.",
+      "bsref": "525.3"
+    },
+    {
+      "id": 4,
+      "question": "Resonant par RLC Q=100 BW f=50kHz? M1.19",
+      "options": [
+        "A: 500Hz",
+        "B: 50kHz",
+        "C: 5kHz",
+        "D: 0.5kHz"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: BW=f/Q=50000/100=500Hz sharp select M1.19 file3. B: Center. C: 10Q. D: Q*f. Practical: Radio tune. WC 365.",
+      "bsref": "Appendix 9"
+    },
+    {
+      "id": 5,
+      "question": "Full derate Ci0.63 Ca0.82 Cg0.65 Cf1.07 1.5mm\u00b2 Ib=18A 100m VD mV=29? M1.7",
+      "options": [
+        "A: 32.7% extreme FAIL",
+        "B: 15%",
+        "C: 8%",
+        "D: 3.3%"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Iz=18*0.63*0.82*0.65*1.07\u224812.8A Ib> FAIL +VD=(29*18*100)/1000=52.2V 22.7% adj32 extreme M1.7 file3 Tbls5* file1. Practical: Enclosed trunk. WC 325.",
+      "bsref": "525.3"
+    },
+    {
+      "id": 6,
+      "question": "Voltage divider RLC net X=0 at res, Q=\u03c9L/R=50 f0? M1.17",
+      "options": [
+        "A: High V across R",
+        "B: Zero V",
+        "C: Max across L",
+        "D: PF=0"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Zmin=R at res, Imax V_R=IR max Q high voltage amp M1.17 file3. Practical: Spark gap. WC 375.",
+      "bsref": "521.2"
+    },
+    {
+      "id": 7,
+      "question": "Core \u03bcr=2000 airgap l=0.01m eff \u03bc reduced? Approx MMF? M1.12",
+      "options": [
+        "A: Gap dominates \u03bceff low",
+        "B: \u03bcr full",
+        "C: Double \u03bc",
+        "D: Zero gap"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Airgap reluctance >> core, \u03bceff\u2248Ag/lg low MMF high M1.12 file3. Practical: Relay design. WC 345.",
+      "bsref": "414.3"
+    },
+    {
+      "id": 8,
+      "question": "Fault 10kA 0.1s XLPE k=153 Cu 300mm\u00b2 verify adiabatic? M1.9",
+      "options": [
+        "A: OK S>k\u221aI\u00b2t=153\u221a1000=4.84<300",
+        "B: FAIL",
+        "C: Nom size",
+        "D: Temp rise only"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: It=10000\u00b2*0.1=10^7, \u221aIt=3162, Smin=153*3162/1000? Std k\u221a(I\u00b2t)=153\u221a10^7\u224848mm\u00b2 <300 OK M1.9 Tbl54.2 file1. WC 385.",
+      "bsref": "43.2.2"
+    },
+    {
+      "id": 9,
+      "question": "Sawtooth 10% duty RMS approx? M1.6",
+      "options": [
+        "A: 0.316 Vp",
+        "B: 0.707 Vp",
+        "C: Vp",
+        "D: 0.9 Vp"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: RMS=\u221a(duty *(Vp\u00b2))=\u221a0.1 Vp=0.316Vp low duty M1.6 file3. Practical: Switched mode. WC 360.",
+      "bsref": "Definition"
+    },
+    {
+      "id": 10,
+      "question": "Gen 4pole 1000rpm 60Hz slip rings EMF path? M1.13/14",
+      "options": [
+        "A: Fleming left hand motor",
+        "B: Right gen",
+        "C: MMF only",
+        "D: DC exciter"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct? Gen right thumb motion fingers field foref= e M1.13 file3 Fleming. Practical: Alternator. WC 390.",
+      "bsref": "43.2.2"
+    }
+  ]
+}

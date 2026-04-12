@@ -1,0 +1,139 @@
+{
+  "quiz": "M4 Installation Practices Quiz - Level 7 (Harder than Level 6)",
+  "source": "10-Week Study Plan file85 Syllabus file3 BS7671 file1file2",
+  "totalquestions": 10,
+  "date": "2026-04-05",
+  "instructions": "MCQ Choose ABCD. Explanations explain WHY correct, calcs, apps, refs.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "A 6mm\u00b2 twin & earth cable installed in thermal insulation for 600mm, Method 100, supplies a 32A shower circuit. Ambient temperature is 35\u00b0C and two other loaded circuits are grouped nearby. Is the cable compliant after derating? M4.8",
+      "options": [
+        "A: No, derated capacity falls below 32A so cable or method must change",
+        "B: Yes, 6mm\u00b2 is always enough for a 32A shower",
+        "C: Yes, thermal insulation does not affect current rating",
+        "D: No, because only 10mm\u00b2 may be used for showers"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Thermal insulation, ambient temperature, and grouping all reduce current-carrying capacity, so a 6mm\u00b2 cable that may be acceptable unclipped can become undersized after correction factors are applied M4.8 file3. B is unsafe because size alone does not guarantee compliance. C is false because insulation has a major derating effect. D is too absolute because sizing depends on method and design current. Practical: recalculate with Ci, Ca, and Cg or change the route. WC 420.",
+      "bsref": "523.7"
+    },
+    {
+      "id": 2,
+      "question": "A shaver supply unit is proposed inside Zone 2 of a bathroom. Which statement is most accurate? M4.4",
+      "options": [
+        "A: It may be installed if it is specifically suitable for the location and protected correctly",
+        "B: Any normal 13A twin socket is acceptable in Zone 2",
+        "C: No equipment at all is permitted in Zone 2",
+        "D: Only SELV luminaires are allowed in every bathroom zone"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Bathroom equipment in Zone 2 must be suitable for the location and comply with the relevant section requirements, including the correct ingress protection and additional protection measures M4.4 file3. B is wrong because a standard 13A twin socket is not allowed there. C is too broad. D is incorrect because Zone 2 allows more than luminaires. Practical: always check the manufacturer's installation zone declaration. WC 415.",
+      "bsref": "701.512.3"
+    },
+    {
+      "id": 3,
+      "question": "A 25m garden office supply uses 2.5mm\u00b2 SWA protected by a 20A device. The calculated voltage drop is 10.2V. Is this acceptable for a power circuit? M4.8",
+      "options": [
+        "A: Yes, because 10.2V is below the 5% limit for power circuits",
+        "B: No, because any voltage drop above 3% is unacceptable",
+        "C: No, because SWA must always be 4mm\u00b2 outdoors",
+        "D: Yes, because voltage drop does not apply to outbuildings"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: The usual limit for a power circuit is 5% of 230V, which is 11.5V, so a drop of 10.2V is within the recommended design limit M4.8 file3. B uses the lighting limit. C is false because cable size depends on design. D is wrong because voltage drop still matters in submains and outbuildings. Practical: future load growth may still justify upsizing. WC 425.",
+      "bsref": "525.3"
+    },
+    {
+      "id": 4,
+      "question": "Several single-core conductors are pulled through a ferrous metal trunking system. What installation rule must be followed? M4.6",
+      "options": [
+        "A: Conductors of the same circuit must be run together to limit heating and induced effects",
+        "B: Live conductors should be separated from neutrals to improve cooling",
+        "C: CPCs should always be omitted from metallic containment",
+        "D: Ferrous trunking must not be used for AC circuits"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Conductors of the same circuit must be kept together in ferrous containment so their magnetic fields cancel as far as possible and do not cause excessive heating M4.6 file3. B increases induced heating. C is unsafe. D is false because metallic containment is common when correctly arranged. Practical: this is especially important with high-current single-core cables. WC 430.",
+      "bsref": "521.5.1"
+    },
+    {
+      "id": 5,
+      "question": "A domestic consumer unit is mounted under a staircase cupboard. Which statement is best? M4.7",
+      "options": [
+        "A: It is acceptable if readily accessible and not creating an obstruction or hazard",
+        "B: It is automatically prohibited by BS7671",
+        "C: It must only be installed there if hidden behind stored items",
+        "D: It does not need labelling if under stairs"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: A consumer unit may be under stairs provided it remains accessible, can be operated safely, and does not obstruct escape or maintenance access M4.7 file3. B is too absolute. C is poor practice because access would be hindered. D is wrong because labelling is still required. Practical: avoid cluttered cupboards and preserve clear working space. WC 435.",
+      "bsref": "513.1"
+    },
+    {
+      "id": 6,
+      "question": "A cable penetrates a wall between a kitchen and an integral garage. What must the installer do at the penetration? M4.12",
+      "options": [
+        "A: Reinstate the fire resistance and sealing of the wall around the cable",
+        "B: Leave a free air gap for cable cooling",
+        "C: Fill with ordinary decorator's caulk only",
+        "D: No action is needed in a domestic building"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Where a cable passes through a building element that provides fire separation, the penetration must be sealed so that the original fire-resisting performance is maintained M4.12 file3. B defeats the barrier. C may not provide rated fire stopping. D is incorrect. Practical: use an approved fire-stopping product for the required rating. WC 440.",
+      "bsref": "527.2.1"
+    },
+    {
+      "id": 7,
+      "question": "An external metal light fitting is mounted on a wall and supplied by a final circuit with a CPC. What additional design point is most important? M4.9/10",
+      "options": [
+        "A: Ensure the fitting is correctly earthed and suitable for external IP conditions",
+        "B: Omit the CPC because the fitting is outdoors",
+        "C: Use only plastic screws to avoid earthing",
+        "D: Earthing is optional if the lamp is LED"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: A metal external fitting must be connected to the protective conductor where required and also be suitable for exposure to rain and weather M4.9/10 file3. B and D are unsafe. C does not remove the need for proper protective measures. Practical: check the class of equipment and manufacturer instructions. WC 445.",
+      "bsref": "411.3.1.1"
+    },
+    {
+      "id": 8,
+      "question": "A bathroom supplementary bonding conductor is installed without mechanical protection. What minimum copper size is expected? M4.10",
+      "options": [
+        "A: 4mm\u00b2 copper",
+        "B: 1.0mm\u00b2 copper",
+        "C: 2.5mm\u00b2 copper",
+        "D: 6mm\u00b2 copper"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Supplementary bonding is typically 2.5mm\u00b2 if mechanically protected, or 4mm\u00b2 if not mechanically protected M4.10 file3. B is too small. C would only apply when protected. D is generally main bonding territory. Practical: route and clip bonding neatly and accessibly. WC 450.",
+      "bsref": "701.415.2"
+    },
+    {
+      "id": 9,
+      "question": "An installer adds a new circuit to a garage but forgets to update the circuit schedule at the consumer unit. Why is this a problem? M4.14",
+      "options": [
+        "A: Future inspection, maintenance, and fault-finding become less safe and less efficient",
+        "B: It has no importance if the cable colours are correct",
+        "C: The schedule is optional in domestic work",
+        "D: It only matters for three-phase installations"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Circuit identification is part of safe operation and maintenance, so missing or outdated schedules can lead to confusion and incorrect isolation M4.14 file3. B is not enough. C is false. D is wrong because identification matters on all systems. Practical: update schedules at the time of alteration. WC 455.",
+      "bsref": "514.9.1"
+    },
+    {
+      "id": 10,
+      "question": "A TT installation has a measured ZE of 1450\u03a9 with 30mA RCD protection. Which statement is most accurate? M4.5",
+      "options": [
+        "A: The result may be acceptable because it is within the typical 2000\u03a9 criterion for 30mA RCD protection",
+        "B: It is automatically unsafe because all TT systems must be below 100\u03a9",
+        "C: It is acceptable only if no bonding is installed",
+        "D: ZE is irrelevant in TT systems with RCDs"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: For a 30mA RCD-protected TT arrangement, the measured external earth fault loop impedance can still be acceptable if it remains within the maximum value used for the required disconnection time M4.5 file3. B is a common practical target, not an absolute rule. C is unrelated. D is false because ZE still matters. Practical: lower values are usually preferred in real installations. WC 460.",
+      "bsref": "Table 41.5"
+    }
+  ]
+}

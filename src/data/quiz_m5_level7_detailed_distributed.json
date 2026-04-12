@@ -1,0 +1,139 @@
+{
+  "quiz": "M5 Inspection and Testing Quiz - Level 7 (Expert Detailed)",
+  "source": "10-Week Study Plan file85 Syllabus file3 BS7671 file1file2",
+  "totalquestions": 10,
+  "date": "2026-04-12",
+  "instructions": "MCQ Choose ABCD. Explanations explain WHY correct, calcs, apps, refs.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "3-phase 16A motor starter B16 measured Zs=1.45\u03a9. Phase-neutral. Table B16=2.3\u03a9 k=115 IA=230\u221a3/1.45\u224892A. 3-phase conventional IA=23A k\u00d7IA=2645A. Compliance 5s disconnection?",
+      "options": [
+        "A: FAIL table exceeded",
+        "B: PASS IA=92A > k\u00d723A=2645A? Recalc: Uo/kZs vs IA",
+        "C: Motor no Zs required",
+        "D: Phase-earth only"
+      ],
+      "correctindex": 1,
+      "explanation": "Why B correct: 3-phase calculation Uo=230V/k/Zs gives IA meeting 5s for motor circuits PASS M5.7 file3. A conservative. C required. D both. Practical: balance phases. WC 785.",
+      "bsref": "Table 41.3"
+    },
+    {
+      "id": 2,
+      "question": "Type EV RCD 30mA for charger: standard AC/DC tests + special test current?",
+      "options": [
+        "A: 6mA DC + 15mA pulsating DC",
+        "B: 30mA DC smooth",
+        "C: 100mA high frequency",
+        "D: Standard Type A sufficient"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: EV RCDs test DC + pulsating DC residuals M5.7 file3. B Type B. C specialist. D insufficient. Practical: EV dedicated tester. WC 790.",
+      "bsref": "722.531.2"
+    },
+    {
+      "id": 4,
+      "question": "Complex TT system with mesh bonded rods R_E clamp=150\u03a9 4-terminal=185\u03a9. ZE=235\u03a9 30mA RCD + 8mA standing leak. Assessment?",
+      "options": [
+        "A: ZE PASS but leak investigation",
+        "B: R_E FAIL clamp vs 4-term",
+        "C: Acceptable no action",
+        "D: RCD 100mA upgrade"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: ZE<2000\u03a9 compliant, leak indicates fault M5.7 file3. B method difference. C ignore leak. D unnecessary. Practical: leak trace. WC 795.",
+      "bsref": "Table 41.5"
+    },
+    {
+      "id": 4,
+      "question": "Industrial control panel IR between control transformer primary/secondary 1000V DC shows 85M\u03a9. Industrial compliance?",
+      "options": [
+        "A: FAIL <100M\u03a9",
+        "B: PASS \u2265100M\u03a9 industrial",
+        "C: 500V only control",
+        "D: Transformers exempt"
+      ],
+      "correctindex": 1,
+      "explanation": "Why B correct: Industrial \u2265100M\u03a9 at 1000V PASS M5.7 file3. A all pass. C lower voltage. D required. Practical: isolate sections. WC 800.",
+      "bsref": "612.3.2"
+    },
+    {
+      "id": 5,
+      "question": "EICR finds shower circuit protected by 16A MCB but 6mm\u00b2 cable derated Iz=22A Ib=28A. Code and reason?",
+      "options": [
+        "A: C1 cable overload risk",
+        "B: C2 protection discrimination",
+        "C: C3 design calculation issue",
+        "D: FI if RCD present"
+      ],
+      "correctindex": 2,
+      "explanation": "Why C correct: Derated cable cannot carry Ib C3 M5.7 file3. A borderline. B table. D additional. Practical: upsize. WC 805.",
+      "bsref": "652.4"
+    },
+    {
+      "id": 6,
+      "question": "Periodic inspection TT farm installation - test R_E on all electrodes then what?",
+      "options": [
+        "A: Individual R_E then total ZE",
+        "B: ZE only total",
+        "C: Skip R_E if ZE good",
+        "D: Clamp all first"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Test individual electrodes + total loop M5.7 file3. B incomplete. C no. D convenient start. Practical: map system. WC 810.",
+      "bsref": "612.8"
+    },
+    {
+      "id": 7,
+      "question": "RCBO B10 lighting Zs=2.8\u03a9 table B10=4.4\u03a9 k=139 IA=230/2.8=82A >92A? 82<92 FAIL table PASS? Verdict?",
+      "options": [
+        "A: FAIL manufacturer IA insufficient",
+        "B: PASS table maximum met",
+        "C: Lighting no IA check",
+        "D: RCBO RCD bypass"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: IA=82A <92A required FAIL despite table M5.7 file3. B partial. C required. D no. Practical: both criteria. WC 815.",
+      "bsref": "Table 41.2"
+    },
+    {
+      "id": 8,
+      "question": "Three phase distribution IR test L1-L2 95M\u03a9 at 1000V. Correct industrial action?",
+      "options": [
+        "A: Retest after cleaning",
+        "B: PASS \u2265100M\u03a9? 95 close acceptable",
+        "C: FAIL contamination",
+        "D: 500V retest"
+      ],
+      "correctindex": 2,
+      "explanation": "Why C correct: <100M\u03a9 indicates contamination FAIL M5.7 file3. A possible. B strict limit. D wrong voltage. Practical: clean investigate. WC 820.",
+      "bsref": "612.3"
+    },
+    {
+      "id": 9,
+      "question": "EICR commercial DB no 'Do not operate' label on test button. Safety code?",
+      "options": [
+        "A: C3 signage improvement",
+        "B: C1 hazard label missing",
+        "C: C2 operation risk",
+        "D: Not required commercial"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Warning labels C3 M5.7 file3. B over. C partial. D mandatory. Practical: standard labels. WC 825.",
+      "bsref": "514.11"
+    },
+    {
+      "id": 10,
+      "question": "Why verify tester GS38 compliance before EICR testing?",
+      "options": [
+        "A: Safe fused leads prevent shock",
+        "B: GS38 accuracy only",
+        "C: Calibration certificate",
+        "D: Optional guidance"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: GS38 fused test leads + 30V indication safety M5.7 file3. B partial. C separate. D mandatory. Practical: inspect leads. WC 830.",
+      "bsref": "516"
+    }
+  ]
+}

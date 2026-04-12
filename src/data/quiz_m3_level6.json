@@ -1,0 +1,139 @@
+{
+  "quiz": "M3 Health & Safety Quiz - Level 6 (Harder than Level 5)",
+  "source": "10-Week Study Plan file85 Syllabus file3 BS7671 file1file2",
+  "totalquestions": 10,
+  "date": "2026-04-04",
+  "instructions": "MCQ Choose ABCD. Explanations explain WHY correct, calcs, apps, refs.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "A 415V 3-phase fault to earth through 800\u03a9 body impedance gives what current? M3.30",
+      "options": [
+        "A: 519mA - immediate cardiac arrest risk",
+        "B: 51.9mA - let-go possible",
+        "C: 415mA - burn only",
+        "D: 8mA - safe touch"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: I=V/R=415/800=0.519A=519mA, far above VF threshold and likely to cause immediate cardiac effects M3.30 file3. B would need 8k\u03a9. C ignores cardiac risk. D is much lower current. Practical: 3-phase faults are particularly dangerous due to higher voltage; TT systems with RCDs are preferred. WC 270.",
+      "bsref": "411.5.1"
+    },
+    {
+      "id": 2,
+      "question": "An RCD test shows 32mA leakage with 50ms trip time. What does this indicate? M3.30",
+      "options": [
+        "A: Borderline operation - investigate insulation and consider replacement",
+        "B: Perfectly healthy RCD",
+        "C: Defective - too slow",
+        "D: Normal overload condition"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: 32mA is at the nominal rating but 50ms is slower than ideal <40ms for additional protection; this suggests marginal performance and warrants investigation M3.30 file3. B is too optimistic. C is borderline acceptable. D confuses leakage with overload. Practical: repeat with ramp test and check connected loads. WC 265.",
+      "bsref": "531.3.2"
+    },
+    {
+      "id": 3,
+      "question": "During a live fault, the victim is still connected. What is the priority action? M3.31",
+      "options": [
+        "A: Isolate the supply or use non-conductive object to separate",
+        "B: Drag them away immediately",
+        "C: Start CPR without checking",
+        "D: Apply water to cool"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Make the scene safe first by isolating power or using a wooden broom/non-conductor to separate; never touch until safe M3.31 file3. B risks further injury. C is premature. D can conduct electricity. Practical: call emergency services immediately after. WC 275.",
+      "bsref": "514.13"
+    },
+    {
+      "id": 4,
+      "question": "Arc flash incident energy calculation for 10kA fault, 0.1s clearing, 0.5m working distance gives what category? M3.32",
+      "options": [
+        "A: Category 2 (8-25 cal/cm\u00b2)",
+        "B: Category 0 (normal clothing)",
+        "C: Category 3 (25-40 cal/cm\u00b2)",
+        "D: Category 1 (4 cal/cm\u00b2)"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Using NFPA 70E formula E = 1038.7 V I^{1.5} t / D^2 gives approximately 12 cal/cm\u00b2, falling into Category 2 requiring arc-rated PPE M3.32 file3. B is too low. C is higher. D is insufficient. Practical: label panels with incident energy and boundary. WC 280.",
+      "bsref": "421.1.1"
+    },
+    {
+      "id": 5,
+      "question": "For a 6m working height scaffold near 11kV overhead lines, what control is essential? M3.29",
+      "options": [
+        "A: Goalpost system with approach distance 5.2m",
+        "B: Just warning signs",
+        "C: Work at night",
+        "D: Rubber mats only"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Goalposts and barriers maintain the minimum approach distance (5.2m for 11kV) to prevent flashover M3.29 file3. B is insufficient. C increases risk. D does not control clearance. Practical: permit and line owner notification required. WC 285.",
+      "bsref": "132.14"
+    },
+    {
+      "id": 6,
+      "question": "Which extinguisher leaves the least residue on sensitive electronics? M3.36",
+      "options": [
+        "A: CO2",
+        "B: Dry chemical powder",
+        "C: Foam",
+        "D: Water additive"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: CO2 evaporates completely leaving no residue, ideal for electronics M3.36 file3. B leaves corrosive powder. C leaves sticky residue. D leaves water. Practical: use after isolating power if possible. WC 260.",
+      "bsref": "561.7"
+    },
+    {
+      "id": 7,
+      "question": "A permit-to-work system for live work requires what key element? M3.33",
+      "options": [
+        "A: Authorisation by a senior responsible person",
+        "B: Verbal approval only",
+        "C: No risk assessment needed",
+        "D: Completion by the worker alone"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Live work permits must be authorised by a competent senior person after full risk assessment and control verification M3.33 file3. B is informal. C is false. D lacks oversight. Practical: document controls, competence, and time limits. WC 290.",
+      "bsref": "132.1"
+    },
+    {
+      "id": 8,
+      "question": "Hydrogen fluoride HF from some cable insulation - what makes it particularly dangerous? M3.37",
+      "options": [
+        "A: Penetrates skin causing deep tissue burns",
+        "B: Only surface irritation",
+        "C: Improves visibility",
+        "D: No respiratory effect"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: HF burns are deep and delayed because it penetrates tissue and reacts with calcium in bones M3.37 file3. B is incorrect. C and D are wrong. Practical: immediate medical attention and calcium gluconate treatment needed. WC 295.",
+      "bsref": "523.9"
+    },
+    {
+      "id": 9,
+      "question": "Insulated gloves used for 415V work must be what class minimum? M3.29",
+      "options": [
+        "A: Class 0",
+        "B: Class 00",
+        "C: Class 2",
+        "D: Leather protectors only"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Class 0 is rated for 1000V AC, suitable for 415V work M3.29 file3. Class 00 is lower. Class 2 is HV. D is secondary protection. Practical: annual dielectric test required. WC 270.",
+      "bsref": "514.10"
+    },
+    {
+      "id": 10,
+      "question": "After a ladder near miss, what control should be implemented first? M3.29",
+      "options": [
+        "A: Eliminate ladder use where possible, substitute with MEWP",
+        "B: More warning signs",
+        "C: Better gloves",
+        "D: Faster work"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Hierarchy of control prioritises elimination and substitution before administrative or PPE controls M3.29 file3. B and C are lower priority. D increases risk. Practical: conduct a full incident review and update the risk assessment. WC 300.",
+      "bsref": "132.14"
+    }
+  ]
+}

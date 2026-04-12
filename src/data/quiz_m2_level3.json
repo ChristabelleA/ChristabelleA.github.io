@@ -1,0 +1,139 @@
+{
+  "quiz": "M2 Technology Quiz - Level 3 (Harder than Level 2)",
+  "source": "10-Week Study Plan file85 Syllabus file3 BS7671 file1file2",
+  "totalquestions": 10,
+  "date": "2026-04-04",
+  "instructions": "MCQ Choose ABCD. Explanations explain WHY correct, calcs, apps, refs.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Type B RCD 100mA TT main, downstream 30mA sockets discrim time? M2.24",
+      "options": [
+        "A: B 500ms selective >30mA 40ms",
+        "B: Both 40ms nuisance",
+        "C: Type AC sub",
+        "D: No time delay"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: TT main Type B 100mA >0.5s, final 30mA <0.1s BS536.1 Table7 selectivity M2.24 file3. Ex: 50mA fault sub trips first. B: Total. C: DC miss. D: Instant. Practical: Farm TT. Test Imax. Diagram: TCC delay. WC 240.",
+      "bsref": "531.3.2"
+    },
+    {
+      "id": 2,
+      "question": "MCB C32 let-through I\u00b2t 6kA fault vs fuse 50A? M2.26",
+      "options": [
+        "A: MCB ~20kA\u00b2s lower than fuse discrim",
+        "B: Higher MCB magnetic fast",
+        "C: Same k\u00b2S",
+        "D: Fuse only SC"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: MCB let I\u00b2t low ~10-50kA\u00b2s < fuse pre-arc discrim M2.26 file3 BS476 discrim tables file1. Ex: 6kA 0.01s MCB clears. B: No. C: Match. D: Thermal. Practical: Cascade save upstream. WC 235.",
+      "bsref": "433.1.1"
+    },
+    {
+      "id": 3,
+      "question": "BS3036 rewire 15A derate Iz for 1.5mm\u00b2? M2.26",
+      "options": [
+        "A: 0.725*17.5=12.7A",
+        "B: 15A full",
+        "C: 20A",
+        "D: 10A"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Rewire ff high derate 0.725 Iz coord M2.26 file3 BS3036 App3 17.5A*0.725=12.7A MCB 20A. B: gG. C: Lighting. D: Old. Practical: Legacy fuse replace MCB. WC 232.",
+      "bsref": "435.1"
+    },
+    {
+      "id": 4,
+      "question": "IP68 IK09 submersible coastal CU rating? M2.26",
+      "options": [
+        "A: Continuous immersion 20J axe",
+        "B: IP65 IK08",
+        "C: IP44 indoor",
+        "D: IP54 standard"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: IP68 subm/IPX8 1m30min IK09 10J heavy M2.26 file3 BS60529 EN62262 file1. B: Jet. C: Finger. D: Splash garage. Practical: Flood zone GRP SS. Ex: Salt IP68+. WC 228.",
+      "bsref": "522.3"
+    },
+    {
+      "id": 5,
+      "question": "Back-up protection 630A MCCB 50kA 32A MCB 10kA Icc? M2.28",
+      "options": [
+        "A: MCB withstand 25kA 0.1s MCCB clear",
+        "B: 50kA full",
+        "C: 10kA only",
+        "D: No back-up"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: MCCB clear fault before MCB Icc exceed 10kA withstand M2.28 file3 BS536.2 tables file1. Ex: 30kA MCCB 50ms. B: Rated. C: Down. D: Selective. Practical: DB main. WC 245.",
+      "bsref": "536.1"
+    },
+    {
+      "id": 6,
+      "question": "CT 1000/5 VA=5 class0.5 800A err burden cable? M2.23",
+      "options": [
+        "A: 1% high burden drop",
+        "B: 0.5% ideal",
+        "C: Whole 100A",
+        "D: Reactive err"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Vs=5/5=1V burden R=1V/5A=0.2\u03a9 >CL0.5 limit err>1% M2.23 file3. B: Low VA. C: Direct. D: PF. Practical: Long CT lead Vdrop. WC 238.",
+      "bsref": "Appendix 3"
+    },
+    {
+      "id": 7,
+      "question": "Cu 70mm\u00b2 vs Al 120mm\u00b2 same It VD \u03c1 ratio? M2.25",
+      "options": [
+        "A: Equivalent 1.71 \u03c1Al/Cu",
+        "B: Al better",
+        "C: Cu half area",
+        "D: Same S"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: \u03c1Al=0.028 \u03c1Cu=0.017 ratio1.65 area1.71 same R/VD M2.25 file3 BS522.8 file1. B: No. C: \u03c1 low. D: No. Practical: OH Al cheap. WC 250.",
+      "bsref": "522.1"
+    },
+    {
+      "id": 8,
+      "question": "SPD Type 1 coord Type 2 Ucp max distance? M2.26",
+      "options": [
+        "A: 10m L-NPE modes",
+        "B: 100m",
+        "C: Same DB",
+        "D: After meter"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Type1 origin Type2 <10m coord clamp Ucp<1.5kV M2.26 file3 BS534.4.2 file1. B: Too far. C: Single. D: No. Practical: T1 T2 cascade. WC 242.",
+      "bsref": "534.4"
+    },
+    {
+      "id": 9,
+      "question": "UV 198V on 230V motor derate torque? M2.27",
+      "options": [
+        "A: Torque \u221d V\u00b2 70%",
+        "B: Current up",
+        "C: PF drop",
+        "D: No UV prot"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: P\u221dV\u00b2/Eff torque drop (198/230)\u00b2=74% stall risk M2.27 file3 BS445 file1. B: Yes heat. C: Minor. D: Needed. Practical: Relay 0.9Un. WC 255.",
+      "bsref": "445.1"
+    },
+    {
+      "id": 10,
+      "question": "RCBO vs RCD+MCB discrim advantage? M2.24/28",
+      "options": [
+        "A: Selective per circuit no common trip",
+        "B: Cheaper",
+        "C: Single pole",
+        "D: No test"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: RCBO indep trip OC/EF discrim per final M2.24 file3 BS EN61009 file1. B: No. C: TP. D: Quarterly. Practical: Domestic AFDD RCBO. WC 265.",
+      "bsref": "411.3.3"
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "quiz": "M3 Health & Safety Quiz - Level 4 (Harder than Level 3)",
+  "source": "10-Week Study Plan file85 Syllabus file3 BS7671 file1file2",
+  "totalquestions": 10,
+  "date": "2026-04-04",
+  "instructions": "MCQ Choose ABCD. Explanations explain WHY correct, calcs, apps, refs.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Shock risk 230V through body 2k\u03a9 wet hands, calculate current and compare to let-go? M3.30",
+      "options": [
+        "A: 115mA above VF",
+        "B: 11.5mA below let-go",
+        "C: 50mA exactly",
+        "D: 230mA as safe"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: I=V/R=230/2000=0.115A=115mA, above fibrillation/let-go region and hazardous M3.30 file3. B is too low by factor 10. C would require 4.6k\u03a9. D is extreme and not safe. Practical: wet skin greatly lowers resistance so isolation and RCDs are essential. WC 245.",
+      "bsref": "411.5.1"
+    },
+    {
+      "id": 2,
+      "question": "A 30mA RCD trips at 23mA in 35ms during test. Is it acceptable? M3.30",
+      "options": [
+        "A: Yes, within fast-disconnect expectation",
+        "B: No, must be 500ms",
+        "C: No, only if 10mA",
+        "D: Yes, only for fire protection"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: A 30mA device should operate quickly; 35ms at 23mA indicates effective shock protection in the expected operating region M3.30 file3. B is too slow for additional protection. C is irrelevant. D confuses shock and fire applications. Practical: trip test with ramp tester and record results. WC 240.",
+      "bsref": "531.3.2"
+    },
+    {
+      "id": 3,
+      "question": "What is the safest order before starting maintenance on a motor circuit? M3.33",
+      "options": [
+        "A: Isolate, lock off, prove dead, then work",
+        "B: Work first and isolate later",
+        "C: Remove covers first, then test",
+        "D: Switch off only"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Safe isolation means disconnecting, locking/tagging, and proving dead before touching conductors M3.33 file3. B and C are dangerous because they expose the worker to live parts. D is incomplete because switching off alone does not prevent re-energisation. Practical: use a voltage indicator and test it before and after proving dead. WC 250.",
+      "bsref": "132.1"
+    },
+    {
+      "id": 4,
+      "question": "A fire starts in a cable tray full of PVC cables. What hazard is most likely to worsen evacuation? M3.37",
+      "options": [
+        "A: Toxic corrosive smoke and reduced visibility",
+        "B: Water dripping only",
+        "C: Lack of current flow",
+        "D: Lower cable resistance"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Burning PVC can release dense smoke and corrosive gases such as HCl, which reduce visibility and irritate the lungs M3.37 file3. B is minor compared with toxic smoke. C and D do not describe the main emergency hazard. Practical: evacuate low, avoid breathing smoke, and use the correct extinguisher only if safe. WC 255.",
+      "bsref": "523.9"
+    },
+    {
+      "id": 5,
+      "question": "For work at height, what best describes the hierarchy of controls? M3.29",
+      "options": [
+        "A: Eliminate the hazard before relying on PPE",
+        "B: PPE is always the first control",
+        "C: Training replaces all controls",
+        "D: Signage alone is sufficient"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: The hierarchy of control starts with elimination and engineering controls before PPE; PPE is the last line of defence M3.29 file3. B is the wrong order. C is helpful but cannot replace control measures. D is only a warning, not protection. Practical: use MEWPs, edge protection, and secure access where possible. WC 245.",
+      "bsref": "132.14"
+    },
+    {
+      "id": 6,
+      "question": "What extinguisher is most suitable for a live 230V electrical panel fire? M3.36",
+      "options": [
+        "A: CO2",
+        "B: Water jet",
+        "C: Foam",
+        "D: Wet chemical"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: CO2 is non-conductive and suitable for live electrical equipment because it removes oxygen without leaving residue M3.36 file3. Water and foam may conduct electricity, while wet chemical is for cooking oils. Practical: isolate if possible, then use the correct extinguisher. WC 230.",
+      "bsref": "561.7"
+    },
+    {
+      "id": 7,
+      "question": "Which statement about a permit-to-work for live LV work is correct? M3.33",
+      "options": [
+        "A: It should only be used when de-energising is impossible and risk assessed",
+        "B: It makes live work safe",
+        "C: It replaces PPE",
+        "D: It is required for all domestic socket work"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Live work is only justified when no safer alternative exists and the risks are assessed and controlled M3.33 file3. B and C are false because permits do not eliminate danger or remove PPE requirements. D is too broad. Practical: authorisation and supervision are normally required. WC 260.",
+      "bsref": "132.1"
+    },
+    {
+      "id": 8,
+      "question": "A person inhales smoke from burning PVC insulation. What is the main concern? M3.37",
+      "options": [
+        "A: Corrosive acidic fumes and possible respiratory injury",
+        "B: Only heat damage",
+        "C: No health effect if brief",
+        "D: Improved visibility"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: PVC smoke may contain corrosive hydrogen chloride and other toxic products that can injure the respiratory tract M3.37 file3. B ignores chemical toxicity. C is unsafe because even short exposure can be harmful. D is the opposite of what happens. Practical: remove the casualty to fresh air and call emergency help if needed. WC 250.",
+      "bsref": "523.9"
+    },
+    {
+      "id": 9,
+      "question": "Which glove class is appropriate for 230V LV work with insulated gloves? M3.29",
+      "options": [
+        "A: Class 0",
+        "B: Class 4",
+        "C: Class 00 only for 230V",
+        "D: No glove needed"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Class 0 gloves are rated for LV work up to 1000V AC, so they are suitable for 230V applications when selected correctly M3.29 file3. Class 4 is HV, and class 00 is lower-rated. D is unsafe. Practical: inspect gloves before every use and use leather protectors where required. WC 235.",
+      "bsref": "514.10"
+    },
+    {
+      "id": 10,
+      "question": "A ladder is to be used for a short electrical task. What is the best control? M3.29",
+      "options": [
+        "A: Secure the ladder, maintain 4:1 angle, and use it only for light short-duration work",
+        "B: Use it free-standing without support",
+        "C: Stand on the top rung",
+        "D: Use it if you are wearing gloves only"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: A secured ladder at the correct angle is a control measure for short-duration, light-duty tasks when more suitable access equipment is not needed M3.29 file3. B and C are unsafe. D is irrelevant because gloves do not control falls. Practical: inspect ladder condition before use and keep three points of contact. WC 240.",
+      "bsref": "132.14"
+    }
+  ]
+}

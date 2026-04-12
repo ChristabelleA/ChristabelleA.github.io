@@ -1,0 +1,139 @@
+{
+  "quiz": "M5 Inspection and Testing Quiz - Level 1 (Detailed)",
+  "source": "10-Week Study Plan file85 Syllabus file3 BS7671 file1file2",
+  "totalquestions": 10,
+  "date": "2026-04-12",
+  "instructions": "MCQ Choose ABCD. Explanations explain WHY correct, calcs, apps, refs.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Before starting inspection and testing on a domestic installation, what is the first safety action the electrician should take?",
+      "options": [
+        "A: Check the consumer unit labels only",
+        "B: Prove the tester is set to the correct function before touching the installation",
+        "C: Switch off the main switch and verify dead using the approved safe-isolation procedure",
+        "D: Start with insulation resistance testing immediately"
+      ],
+      "correctindex": 2,
+      "explanation": "Why C correct: Safe isolation is the first essential step before any inspection or testing; the supply must be isolated and the circuit proved dead using an approved procedure M5.1 file3. A is not enough. B is good practice for the instrument but not the first safety step. D is only done after safe isolation. Practical: lock off, test before touch, and post warning notices. WC 455.",
+      "bsref": "132.16"
+    },
+    {
+      "id": 2,
+      "question": "Which test is normally performed first on a newly installed radial circuit after visual inspection?",
+      "options": [
+        "A: Continuity of protective conductors and ring final checks",
+        "B: Insulation resistance",
+        "C: Polarity",
+        "D: Earth fault loop impedance"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Continuity testing is the first electrical verification step in the standard test sequence, and on final circuits the protective conductor and any ring conductors are confirmed before other tests M5.1 file3. B and C come later in the sequence. D is normally performed after continuity and polarity checks. Practical: confirm the CPC path is intact before energising tests. WC 460.",
+      "bsref": "612.2"
+    },
+    {
+      "id": 3,
+      "question": "A continuity test on a protective conductor shows 0.38\u03a9 on a short domestic circuit. What does this value most likely indicate?",
+      "options": [
+        "A: A reasonable low-resistance CPC path for a short run",
+        "B: A dead short between live conductors",
+        "C: An insulation resistance failure",
+        "D: The circuit is definitely reversed"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: A low continuity reading such as 0.38\u03a9 is generally consistent with a sound protective conductor path on a short circuit M5.1 file3. B is a different fault type. C is checked by insulation resistance testing, not continuity. D is a polarity issue, not a continuity result. Practical: compare the reading against expected length and conductor size. WC 465.",
+      "bsref": "612.2.1"
+    },
+    {
+      "id": 4,
+      "question": "What is the main purpose of an insulation resistance test on a domestic circuit?",
+      "options": [
+        "A: To check that conductors are properly insulated from each other and from earth",
+        "B: To prove the RCD trip time is correct",
+        "C: To measure the cable current rating",
+        "D: To confirm the socket polarity only"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Insulation resistance testing verifies that conductors are not leaking current to each other or to earth, which is essential for safety and fault prevention M5.1 file3. B is the RCD test. C is a design value, not a test. D is checked separately by polarity tests. Practical: disconnect sensitive equipment before applying test voltage. WC 470.",
+      "bsref": "612.3"
+    },
+    {
+      "id": 5,
+      "question": "What test is used to confirm that line and neutral are not reversed at a socket outlet?",
+      "options": [
+        "A: Earth fault loop impedance",
+        "B: Polarity test",
+        "C: Continuity of ring final circuit",
+        "D: RCD trip time test"
+      ],
+      "correctindex": 1,
+      "explanation": "Why B correct: Polarity testing confirms the correct connection of line, neutral, and CPC at outlets and accessories M5.1 file3. A can suggest faults but does not prove polarity. C checks circuit integrity. D checks additional protection function. Practical: use a socket tester or approved test method after isolation. WC 475.",
+      "bsref": "612.6"
+    },
+    {
+      "id": 6,
+      "question": "A socket circuit is protected by a 30mA RCD. Which test verifies that the RCD will disconnect the supply quickly enough?",
+      "options": [
+        "A: Continuity test",
+        "B: Insulation resistance test",
+        "C: RCD trip time test",
+        "D: Earth electrode resistance test"
+      ],
+      "correctindex": 2,
+      "explanation": "Why C correct: RCD trip-time testing proves that the device operates within the required disconnection time and current conditions M5.1 file3. A and B do not test device operation. D is more relevant to TT earthing system checks. Practical: test at rated residual current and at x5 where required. WC 480.",
+      "bsref": "612.9"
+    },
+    {
+      "id": 7,
+      "question": "During testing, why should a lighting circuit with LED drivers often be disconnected before insulation resistance is applied?",
+      "options": [
+        "A: To protect electronic components from test voltage damage",
+        "B: Because LEDs increase continuity readings",
+        "C: Because it changes the earth fault loop impedance",
+        "D: Because it is only needed on three-phase circuits"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Insulation resistance test voltage can damage electronic drivers, dimmers, and other sensitive equipment, so they should be disconnected or bypassed where required M5.1 file3. B is unrelated. C is a different test. D is false because the concern exists on single-phase circuits too. Practical: follow manufacturers' instructions and test in sections if needed. WC 485.",
+      "bsref": "612.3.1"
+    },
+    {
+      "id": 8,
+      "question": "What does a low earth fault loop impedance reading generally indicate on a socket circuit?",
+      "options": [
+        "A: The circuit has high resistance and poor fault protection",
+        "B: The protective path is good and disconnection should be effective",
+        "C: The insulation resistance has failed",
+        "D: The RCD is unnecessary on that circuit"
+      ],
+      "correctindex": 1,
+      "explanation": "Why B correct: A low earth fault loop impedance means the fault current path is good enough for protective devices to disconnect rapidly M5.1 file3. A is the opposite of what a low reading suggests. C is not what this test measures. D is false because RCDs may still be required for additional protection. Practical: compare the measured Zs with the disconnection requirement. WC 490.",
+      "bsref": "612.11"
+    },
+    {
+      "id": 9,
+      "question": "A circuit test sheet has all readings entered, but no pass/fail judgment is written. What is the main problem?",
+      "options": [
+        "A: No problem because the numbers are enough",
+        "B: The inspector has not interpreted compliance against the standard",
+        "C: The circuit must be rewired",
+        "D: It only matters for consumer units, not final circuits"
+      ],
+      "correctindex": 1,
+      "explanation": "Why B correct: Test results must be interpreted against the relevant limits so that a clear pass/fail decision can be made and recorded M5.1 file3. A is incomplete. C is not automatically required. D is false because all circuits need a compliance decision. Practical: record measured values and the assessment outcome together. WC 495.",
+      "bsref": "612.12"
+    },
+    {
+      "id": 10,
+      "question": "Why is a visual inspection performed before electrical testing?",
+      "options": [
+        "A: To confirm the tester battery is charged",
+        "B: To detect visible defects and safety issues before energising or measuring",
+        "C: To replace the need for all other tests",
+        "D: To check only the cable colours"
+      ],
+      "correctindex": 1,
+      "explanation": "Why B correct: Visual inspection identifies obvious damage, incorrect accessories, unsafe routing, missing covers, and installation defects before tests are carried out M5.1 file3. A is irrelevant. C is wrong because visual inspection does not replace electrical testing. D is far too limited. Practical: many serious faults are found before a meter is used. WC 500.",
+      "bsref": "611.1"
+    }
+  ]
+}

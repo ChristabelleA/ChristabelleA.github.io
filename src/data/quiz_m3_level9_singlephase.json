@@ -1,0 +1,139 @@
+{
+  "quiz": "M3 Health & Safety Quiz - Level 9 (Harder than Level 8) - Single Phase Focus",
+  "source": "10-Week Study Plan file85 Syllabus file3 BS7671 file1file2",
+  "totalquestions": 10,
+  "date": "2026-04-05",
+  "instructions": "MCQ Choose ABCD. Explanations explain WHY correct, calcs, apps, refs.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "230V ring L-N fault + E leak R_LN=500\u03a9 R_LE=3k\u03a9 parallel total I RCD see? M3.30",
+      "options": [
+        "A: 460\u03a9 500mA RCD 470mA imbalance",
+        "B: 500\u03a9 460mA",
+        "C: 3.5k\u03a9 66mA",
+        "D: 0\u03a9 SC"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Par R=1/(1/500+1/3000)=460\u03a9 total I=500mA RCD sees In=30mA L-N imbalance M3.30 file3. B ignore E. C series. D MCB. Practical: Mixed fault RCD+OC. WC 310.",
+      "bsref": "411.5.1"
+    },
+    {
+      "id": 2,
+      "question": "RCD earth loop imped test shows Z=1.2\u03a9 25mA leak - root cause? M3.30",
+      "options": [
+        "A: Ze high + neutral imbalance insulation",
+        "B: RCD fault",
+        "C: Normal",
+        "D: Load PF"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: High Ze poor loop + leak = RCD trip margin M3.30 file3. B test. C risk. D wrong. Practical: PIR Ze log. WC 315.",
+      "bsref": "531.3.2"
+    },
+    {
+      "id": 3,
+      "question": "Single phase shock fall unconscious 4min no pulse bystander CPR outcome? M3.31",
+      "options": [
+        "A: 20-30% survival AED doubles",
+        "B: 100% hospital",
+        "C: 5% no CPR",
+        "D: 80% defib alone"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: VF CPR 25% AED 50% bystander M3.31 file3. B wrong. C low. D insuff. Practical: Chain survival. WC 325.",
+      "bsref": "514.13"
+    },
+    {
+      "id": 4,
+      "question": "Outbuilding DB 2.5kA 0.25s incident E 450mm working dist cat? M3.32",
+      "options": [
+        "A: Cat1 boundary ~0.5m FR balaclava",
+        "B: Cat0",
+        "C: Cat2 suit",
+        "D: Calculate unnecessary"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: E~4cal cat1 M3.32 file3. B risk. C over. D mandate. Practical: Software label. WC 335.",
+      "bsref": "421.1.1"
+    },
+    {
+      "id": 5,
+      "question": "Zone 1 mirror light live repair hierarchy controls? M3.29",
+      "options": [
+        "A: SELV battery eliminate + RCD backup",
+        "B: Extension ladder",
+        "C: Wet gloves",
+        "D: Torch only"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: SELV elim live M3.29 file3. B fall wet. C cond fail. D partial. Practical: 24V LED. WC 340.",
+      "bsref": "132.14"
+    },
+    {
+      "id": 6,
+      "question": "Transformer elec fire oil + PVC hybrid extinguisher? M3.36",
+      "options": [
+        "A: CO2 class E after isol",
+        "B: Water oil float",
+        "C: Foam cond",
+        "D: Wet chem PVC"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: CO2 non-cond oil blanket M3.36 file3. B spread. C shock. D kitchen. Practical: Remote isol. WC 345.",
+      "bsref": "561.7"
+    },
+    {
+      "id": 7,
+      "question": "Garage consumer live continuity test PTW revocation criteria? M3.33",
+      "options": [
+        "A: Time expired unauthorised person",
+        "B: Self extend",
+        "C: No revoke domestic",
+        "D: Verbal cancel"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: PTW time/person specific revoke M3.33 file3. B no. C wrong. D informal. Practical: Signed handover. WC 350.",
+      "bsref": "132.1"
+    },
+    {
+      "id": 8,
+      "question": "XLPE fire vs PVC smoke toxicity AIT 230\u00b0C low halogen? M3.37",
+      "options": [
+        "A: Lower tox AIT high self-extinguish",
+        "B: Higher PVC",
+        "C: Same CO",
+        "D: No ignite"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: XLPE 230\u00b0C AIT low smoke tox M3.37 file3. B PVC 200\u00b0C. C partial. D ignites. Practical: Commercial. WC 355.",
+      "bsref": "523.9"
+    },
+    {
+      "id": 9,
+      "question": "Class 0 gloves visual damage + 3kV leak 0.8mA after test? M3.29",
+      "options": [
+        "A: Pass visual ok leak<1mA",
+        "B: Fail damage",
+        "C: Reject leak",
+        "D: 1year ok"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: No visible defect + leak acceptable M3.29 file3 EN60903. B if damage. C <1mA pass. D overdue. Practical: Daily inspect. WC 360.",
+      "bsref": "514.10"
+    },
+    {
+      "id": 10,
+      "question": "3 ladder incidents 6month RA trend analysis KPI? M3.29",
+      "options": [
+        "A: Root cause elim 100% podium substitution",
+        "B: 20% reduction signs",
+        "C: PPE issue",
+        "D: Training module"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Trend zero tolerance elim M3.29 file3. B insufficient. C/D reactive. Practical: Safety KPI dashboard. WC 365.",
+      "bsref": "132.14"
+    }
+  ]
+}

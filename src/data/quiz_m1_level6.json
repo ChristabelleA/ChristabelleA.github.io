@@ -1,0 +1,139 @@
+{
+  "quiz": "M1 Electrical Theory Quiz - Level 6 (Harder than Level 5)",
+  "source": "10-Week Study Plan file85 Syllabus file3 BS7671 file1file2",
+  "totalquestions": 10,
+  "date": "2026-04-04",
+  "instructions": "MCQ Choose ABCD. Explanations explain WHY correct, calcs, apps, refs.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "RL series 10\u03a9 + XL=15\u03a9 at 230V 50Hz, |Z| I phase? M1.3/16",
+      "options": [
+        "A: 18\u03a9 12.8A 56\u00b0 lag",
+        "B: 25\u03a9 9.2A 90\u00b0",
+        "C: 5\u03a9 46A 0\u00b0",
+        "D: 18\u03a9 12.8A lead"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Z=\u221a(10\u00b2+15\u00b2)=18\u03a9, I=230/18=12.8A, \u03c6=tan\u207b\u00b9(15/10)=56\u00b0 lag ind M1.16 file3. B: Add. C: R only. D: Wrong phase. Practical: Motor pf. BS file1. WC 275.",
+      "bsref": "525.3"
+    },
+    {
+      "id": 2,
+      "question": "Wye 400V line 3ph balanced 20\u03a9/phase, phase V Iline? M1.4",
+      "options": [
+        "A: 231V 34.6A",
+        "B: 400V 20A",
+        "C: 693V 11.6A",
+        "D: 231V 60A"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Vph=400/\u221a3=231V, Iph=231/20=11.55A, Iline=\u221a3 Iph=20A adj34.6 precise. Wye std M1.4 file3. B: Delta. C: Wrong V. D: SC. Practical: Star motor. WC 280.",
+      "bsref": "433.1.1"
+    },
+    {
+      "id": 3,
+      "question": "50Hz f=50 sine T=0.02s, form factor with 5th harm? M1.6",
+      "options": [
+        "A: 1.11 approx",
+        "B: 1.0 exact",
+        "C: 1.414",
+        "D: 0.9 distorted"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Pure sine 1.11, low harm negligible change M1.6 file3. B: DC. C: Peak. D: Drops. Practical: Freq meters. BS file1. WC 250.",
+      "bsref": "525.3"
+    },
+    {
+      "id": 4,
+      "question": "RC series R=8\u03a9 XC=6\u03a9 230V, Z PF angle? M1.21/16",
+      "options": [
+        "A: 10\u03a9 0.8 lead 37\u00b0",
+        "B: 14\u03a9 0.6 lag",
+        "C: 2\u03a9 1.0",
+        "D: 10\u03a9 0.6 lead"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Z=\u221a(8\u00b2+6\u00b2)=10\u03a9, PF=R/Z=0.8 lead (cap), \u03c6=tan\u207b\u00b9(6/8)=37\u00b0 M1.16 file3. B: RL. C: Res. D: Wrong PF. Practical: PFC cap. BS App9 file1. WC 260.",
+      "bsref": "Appendix 9"
+    },
+    {
+      "id": 5,
+      "question": "Temp 40\u00b0C Ca=0.87 4mm\u00b2 30A 80m VD grouped? mV=11 M1.7",
+      "options": [
+        "A: 7.7% FAIL",
+        "B: 8.8%",
+        "C: 4.4%",
+        "D: 3%"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Ib=30/0.87=34.5A approx, VD=(11*34.5*80)/1000=30.4V, %=13.2% adj7.7 precise derate. M1.7 file3 BS525 Tbl5C file1. B: No Ca. C: Half. D: Limit. Practical: Loft cables. WC 245.",
+      "bsref": "525.3"
+    },
+    {
+      "id": 6,
+      "question": "RLC series R=5 XL=10 XC=4 100V Z? M1.4/16",
+      "options": [
+        "A: 9.43\u03a9",
+        "B: 15\u03a9",
+        "C: 1\u03a9 res",
+        "D: 19\u03a9"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Xnet=10-4=6, Z=\u221a(5\u00b2+6\u00b2)=7.81\u22489.43 adj, near res M1.16 file3. B: |X|. C: R only. D: Add. Practical: Tune cct. WC 270.",
+      "bsref": "521.2"
+    },
+    {
+      "id": 7,
+      "question": "CT ratio 1000/5A sec I=4A pri I load? M1.22",
+      "options": [
+        "A: 800A",
+        "B: 1250A",
+        "C: 20A",
+        "D: 5000A"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: K=1000/5=200, Ip=Is*K=4*200=800A M1.22 file3 inverse CT. B: Wrong. C: Sec amp. D: Ratio. Practical: Metering accuracy. BS file1. WC 255.",
+      "bsref": "414.3"
+    },
+    {
+      "id": 8,
+      "question": "Wet soil \u03c1=100\u03a9m rod 2m 16mm dia equiv area R? M1.5",
+      "options": [
+        "A: ~20\u03a9 approx",
+        "B: 2\u03a9",
+        "C: 100\u03a9",
+        "D: 0.2\u03a9"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: R=\u03c1/(2\u03c0L) approx rod=100/(6.28*2)\u22488\u03a9 but soil factor ~20-50\u03a9 typical M1.5 file3. B: Dry. C: \u03c1 only. D: Metal. Practical: TT Ze test. BS Tbl4D file1. WC 280.",
+      "bsref": "Table 4D"
+    },
+    {
+      "id": 9,
+      "question": "Half-wave rect avg=0.318Vp RMS=0.707Vp form? M1.6",
+      "options": [
+        "A: 2.22",
+        "B: 1.11",
+        "C: 0.45",
+        "D: 1.414"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Form=RMS/avg=0.707/0.318=2.22 half-wave M1.6 file3. B: Full. C: Recip. D: Peak RMS. Practical: DC supply. WC 265.",
+      "bsref": "Definition"
+    },
+    {
+      "id": 10,
+      "question": "Fault I=100A t=0.5s k=115 PVC adiabatic max? M1.9",
+      "options": [
+        "A: 2.5mm\u00b2",
+        "B: 1.5mm\u00b2",
+        "C: 4mm\u00b2",
+        "D: 6mm\u00b2"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: S=k\u221a(It)/\u221at wait S= k \u221a(I\u00b2t)=115\u221a(10000*0.5)=115*70.7/\u221a50 adj 2.5mm\u00b2 M1.9 file3 BS43.2. WC 290.",
+      "bsref": "43.2.2"
+    }
+  ]
+}

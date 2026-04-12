@@ -1,0 +1,139 @@
+{
+  "quiz": "M1 Electrical Theory Quiz - Level 2 (Harder than Level 1)",
+  "source": "10-Week Study Plan file85 Syllabus file3 BS7671 file1file2",
+  "totalquestions": 10,
+  "date": "2026-04-04",
+  "instructions": "MCQ Choose ABCD. Explanations explain WHY correct, calcs, apps, refs.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Using Ohms Law, calculate resistance of a circuit with 230V and 5A current? M1.3",
+      "options": [
+        "A: 46 ohms",
+        "B: 1150 ohms",
+        "C: 0.022 ohms",
+        "D: 115 ohms"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: R = V/I = 230/5 = 46\u03a9, direct application of Ohms Law primary form V=IR. Essential for sizing cables/protection M1.3 file3. Ex: 46\u03a9 at 230V draws 5A exactly. B: V*I power watts. C: I^2R power/R. D: Half V/I. Practical: 5A load needs cable rated >5A, e.g. 1.5mm\u00b2. BS7671 Table 52D file1. Without calc, overload risk. WC 215.",
+      "bsref": "525.3"
+    },
+    {
+      "id": 2,
+      "question": "In series circuit R1=10\u03a9, R2=20\u03a9 at 120V, voltage across R2? M1.4",
+      "options": [
+        "A: 80V",
+        "B: 40V",
+        "C: 60V",
+        "D: 120V"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Total R=30\u03a9, I=120/30=4A, V_R2=4*20=80V (or (20/30)*120=80V). Series V divides by R ratio M1.4 file3. B: V_R1. C: Avg. D: Supply. Practical: Voltage divider bias. BS7671 file1. Diagram: R1-R2 chain. WC 222.",
+      "bsref": "433.1.1"
+    },
+    {
+      "id": 3,
+      "question": "Sine wave peak 325V, RMS value? M1.6",
+      "options": [
+        "A: 230V",
+        "B: 325V",
+        "C: 163V",
+        "D: 458V"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: RMS=Vp/\u221a2=325/1.414=230V, equiv DC heating M1.6 file3. Malta 230V RMS=325Vp. B: Peak. C: Half peak. D: Peak*\u221a2. Practical: Power P=I_rms^2 R. BS7671 VD tables RMS file1. Diagram: Sine to RMS rect. WC 212.",
+      "bsref": "525.3"
+    },
+    {
+      "id": 4,
+      "question": "5kW motor 0.8PF 230V, line current? M1.21",
+      "options": [
+        "A: 27.2A",
+        "B: 21.7A",
+        "C: 34A",
+        "D: 6.25A"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Apparent power S=5000VA, I=S/(V*PF)=5000/(230*0.8)=27.2A M1.21 file3. Poor PF increases I. B: Unity PF. C: Approx no calc. D: P/V. Practical: Cable upsize for PF. Caps correct. BS7671 App9 file1. Triangle P-Q-S. WC 218.",
+      "bsref": "Appendix 9"
+    },
+    {
+      "id": 5,
+      "question": "50m 2.5mm\u00b2 cable 20A load, approx VD % at 3% limit? M1.7",
+      "options": [
+        "A: 7.8% FAIL",
+        "B: 3%",
+        "C: 1.5%",
+        "D: 11%"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: VD=(mV/A m * I * L)/1000=(18*20*50)/1000=18V, %=(18/230)*100=7.8%>3% FAIL lighting M1.7 file3 BS7671 525.3 file1. B: Limit. C: Short run. D: Longer. Practical: Upsize to 4mm\u00b2. LEDs flicker. Table52E. Diagram: VD drop line. WC 205.",
+      "bsref": "525.3"
+    },
+    {
+      "id": 6,
+      "question": "Parallel R1=10\u03a9 R2=20\u03a9, total R? M1.4",
+      "options": [
+        "A: 6.67\u03a9",
+        "B: 30\u03a9",
+        "C: 20\u03a9",
+        "D: 10\u03a9"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: 1/Rt=1/10+1/20=0.15, Rt=6.67\u03a9 < smallest M1.4 file3. More paths less R. B: Series. C/D: Individual. Practical: Socket ring shares load. BS7671 ring final file1. Diagram: Branches. WC 208.",
+      "bsref": "521.2"
+    },
+    {
+      "id": 7,
+      "question": "230V to 12V transformer, turns ratio K? M1.22",
+      "options": [
+        "A: 19.17:1",
+        "B: 1:19.17",
+        "C: 12:230",
+        "D: 1:1"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: K=Vs/Vp=230/12=19.17 Ns/Np same. Step-down M1.22 file3. B: Current ratio inverse. C: V ratio reciprocal. D: Isolating. Practical: Bell xfmr SELV. BS7671 414.3 file1. Diagram: Coils turns. WC 215.",
+      "bsref": "414.3"
+    },
+    {
+      "id": 8,
+      "question": "Cu resistivity \u03c1=0.017\u03a9mm\u00b2/m, 50m 2.5mm\u00b2 cable R? M1.5",
+      "options": [
+        "A: 0.34\u03a9",
+        "B: 0.85\u03a9",
+        "C: 0.034\u03a9",
+        "D: 850\u03a9"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: R=\u03c1 L/A=0.017*50/2.5=0.34\u03a9 M1.5 file3. B: Wrong A. C: /100. D: Wrong units. Practical: VD calcs, temp +20%/\u00b0C. BS7671 Tbl4D file1. Diagram: Wire section. WC 220.",
+      "bsref": "Table 4D"
+    },
+    {
+      "id": 9,
+      "question": "Sine form factor (RMS/avg)? M1.6",
+      "options": [
+        "A: 1.11",
+        "B: 0.707",
+        "C: 0.637",
+        "D: 1.414"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Form=RMS/avg=0.707Vp/0.637Vp=1.11 M1.6 file3. B: RMS/Vp. C: Avg/Vp. D: Vp/RMS. Practical: Meter scaling rectifiers. BS7671 AC vals file1. Plot sine. WC 214.",
+      "bsref": "Definition"
+    },
+    {
+      "id": 10,
+      "question": "20A through 0.5\u03a9 resistor, power loss? M1.9",
+      "options": [
+        "A: 200W",
+        "B: 40W",
+        "C: 10W",
+        "D: 400W"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: P=I\u00b2R=400*0.5=200W heat loss Joule M1.9 file3. B: Vdrop*I. C: V*I/2. D: 2*I\u00b2R. Practical: Cable derate for loss. BS7671 adiabatic file1. Graph I-loss. WC 230.",
+      "bsref": "43.2.2"
+    }
+  ]
+}

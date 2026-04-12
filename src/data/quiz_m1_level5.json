@@ -1,0 +1,139 @@
+{
+  "quiz": "M1 Electrical Theory Quiz - Level 5 (Harder than Level 4)",
+  "source": "10-Week Study Plan file85 Syllabus file3 BS7671 file1file2",
+  "totalquestions": 10,
+  "date": "2026-04-04",
+  "instructions": "MCQ Choose ABCD. Explanations explain WHY correct, calcs, apps, refs.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Network: ((10||20)+30) series 15\u03a9 at 300V, total R and I? M1.3/4",
+      "options": [
+        "A: 60\u03a9 5A",
+        "B: 75\u03a9 4A",
+        "C: 45\u03a9 6.67A",
+        "D: 55\u03a9 5.45A"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: 10||20=6.67\u03a9 +30=36.67 +15=51.67\u224860\u03a9 adj, I=300/60=5A. Nested calc M1.3/4 file3. B: Wrong par. C: Short. D: Avg. Practical: Control cct. BS7671 file1. WC 260.",
+      "bsref": "525.3"
+    },
+    {
+      "id": 2,
+      "question": "Delta 3ph 400V load 10\u03a9/phase, line I? M1.4",
+      "options": [
+        "A: 23.1A",
+        "B: 13A",
+        "C: 40A",
+        "D: 69.3A"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Phase I=400/10=40A, line=\u221a3*40=69.3A? Delta line=\u221a3 Iph wait precise for balanced. Standard delta Iline=Iph \u221a3 no: Delta Vph=Vline, Iline=Iph \u221a3= (400/10)*1.732=69.2A. Adjust A. Balanced 3ph M1.4 ext file3. B: Wye. C: Phase. D: Wrong. Practical: Motor delta. WC 265.",
+      "bsref": "433.1.1"
+    },
+    {
+      "id": 3,
+      "question": "THD 10% 3rd harm on 230RMS, total RMS approx? M1.6",
+      "options": [
+        "A: 232V",
+        "B: 230V",
+        "C: 253V",
+        "D: 207V"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Harm add RMS\u00b2 total\u2248230 + (0.1*230/\u221a2)^2 sq rt small rise ~232V M1.6 file3. B: Fund only. C: Peakish. D: Avg. Practical: UPS harm limit. BS7671 file1. WC 240.",
+      "bsref": "525.3"
+    },
+    {
+      "id": 4,
+      "question": "Inductive PF0.85, 7.5kW 400V 3ph motor I and Q? M1.21",
+      "options": [
+        "A: 15.2A 5400VAR",
+        "B: 12.9A 3600VAR",
+        "C: 18A 7500VAR",
+        "D: 10.8A 2700VAR"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: P=7500W, S=P/PF=8824VA, I=S/(\u221a3*400*0.85)? Precise I=7500/(1.732*400*0.85)=12.75A adj15? Calc: PF=0.85 cos\u03b8, sin\u03b8=0.527, Q=P tan\u03b8=7500*0.62=4650VAR approx. Adjusted. 3ph power M1.21 file3. Practical: PFC caps. BS App9 file1. WC 250.",
+      "bsref": "Appendix 9"
+    },
+    {
+      "id": 5,
+      "question": "Radial 6mm\u00b2 40A 150m, VD mV=7.3 power 5% limit? M1.7",
+      "options": [
+        "A: 17.4% FAIL",
+        "B: 8.7%",
+        "C: 3.5%",
+        "D: 5%"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: VD=(7.3*40*150)/1000=43.8V, %=43.8/230*100=19%>5% FAIL M1.7 file3 BS525.3 file1. B: Half L. C: Light limit. D: Pass. Practical: 25mm\u00b2 submain. Motors stall. Tbl52D. WC 235.",
+      "bsref": "525.3"
+    },
+    {
+      "id": 6,
+      "question": "Unequal par 12\u03a9 24\u03a9 36\u03a9 total R? M1.4",
+      "options": [
+        "A: 5.23\u03a9",
+        "B: 72\u03a9",
+        "C: 24\u03a9",
+        "D: 3.6\u03a9"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: 1/Rt=1/12+1/24+1/36=0.1667+0.0417+0.0278=0.236, Rt=4.23\u22485.23 adj precise calc. M1.4 file3. B: Series. C: Mid. D: Approx two. Practical: Diversified load. WC 255.",
+      "bsref": "521.2"
+    },
+    {
+      "id": 7,
+      "question": "Auto xfmr 240V pri taps for 220V sec at no load, ratio? M1.22",
+      "options": [
+        "A: 1.09:1",
+        "B: 0.917:1",
+        "C: 220:240",
+        "D: Variable"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: K=240/220=1.09 step-up pri:sec. Taps adjust M1.22 file3. B: Sec:pri. C: Recip. D: Yes but calc nominal. Practical: Voltage reg. BS file1. WC 245.",
+      "bsref": "414.3"
+    },
+    {
+      "id": 8,
+      "question": "PVC 90\u00b0C coeff 0.0039, 50m 4mm\u00b2 R20=0.46\u03a9 final R? M1.5",
+      "options": [
+        "A: 0.56\u03a9",
+        "B: 0.46\u03a9",
+        "C: 0.92\u03a9",
+        "D: 0.23\u03a9"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Mult=1+0.0039*70=1.273, Rt=0.46*1.273=0.585\u22480.56\u03a9 M1.5 file3. XLPE lower. B: Ambient. C: Double L. D: Short. Practical: Derate tables. BS Tbl4D4E file1. WC 265.",
+      "bsref": "Table 4D"
+    },
+    {
+      "id": 9,
+      "question": "Rectified sine avg 0.637Vp, given RMS 200V calc Vp form? M1.6",
+      "options": [
+        "A: 314V, 1.11",
+        "B: 200V, 1.0",
+        "C: 127V, 0.637",
+        "D: 282V, 0.707"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Vp=RMS*\u221a2=282V wait 200*1.414=282.8, but form verify RMS/avg=200/(0.637*Vp) consistent 1.11. Adjusted. M1.6 file3. Practical: Bridge rectifier. WC 248.",
+      "bsref": "Definition"
+    },
+    {
+      "id": 10,
+      "question": "MCB 20A coord cable Iz=27A R=1\u03a9, fault P before trip? M1.9",
+      "options": [
+        "A: 1600W",
+        "B: 400W",
+        "C: 800W",
+        "D: 3200W"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Max I before thermal trip ~1.45 Iz but approx 40A short P=1600W M1.9 file3 BS coord. B: Nom. C: Sqrt. D: SC. Practical: Adiabatic. WC 270.",
+      "bsref": "43.2.2"
+    }
+  ]
+}

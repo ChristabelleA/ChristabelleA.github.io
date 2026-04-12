@@ -1,0 +1,139 @@
+{
+  "quiz": "M5 Inspection and Testing Quiz - Level 5 (Master Level)",
+  "source": "10-Week Study Plan file85 Syllabus file3 BS7671 file1file2",
+  "totalquestions": 10,
+  "date": "2026-04-12",
+  "instructions": "MCQ Choose ABCD. Explanations explain WHY correct, calcs, apps, refs.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "B20 radial socket Zs=1.65\u03a9 measured. Manufacturer k=136 IA=230/1.65=139A. Table max Zs B20=2.87\u03a9. Using manufacturer data, does it meet 0.4s disconnection?",
+      "options": [
+        "A: Yes, IA=139A > 136\u00d7100A=136A marginal PASS",
+        "B: No, exceeds table 2.87\u03a9",
+        "C: No, IA < 200A conventional",
+        "D: Table always governs"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Manufacturer k\u00d7conventional IA=136\u00d7100A=136A measured IA=139A >136A so meets 0.4s even if table exceeded M5.5 file3. B table conservative. C wrong IA. D manufacturer data permitted. Practical: verify k value source. WC 675.",
+      "bsref": "Table 41.3"
+    },
+    {
+      "id": 2,
+      "question": "Type A RCD 30mA domestic: t\u0394 In=38ms, 5In=32ms, ramp test trips at 22mA. Correct compliance verdict?",
+      "options": [
+        "A: PASS all <40ms + ramp <30mA",
+        "B: FAIL ramp excessive",
+        "C: AC ramp only required",
+        "D: Type S time delay needed"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: General Type A <40ms all multiples + ramp sensitivity PASS M5.5 file3. B within limits. C incomplete. D selective. Practical: test both buttons. WC 680.",
+      "bsref": "612.9.1"
+    },
+    {
+      "id": 3,
+      "question": "TT system 3\u00d7 parallel rods R_E=280\u03a9 total + R_i=30\u03a9 = ZE=310\u03a9 with 30mA RCD. Also measured 5mA standing leakage. Compliance assessment?",
+      "options": [
+        "A: PASS ZE but investigate leakage",
+        "B: FAIL R_E >200\u03a9",
+        "C: RCD nuisance likely",
+        "D: ZE perfect no leakage"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: ZE=310\u03a9 <2000\u03a9 compliant but 5mA standing indicates potential fault M5.5 file3. B rod target. C possible. D ignore leak. Practical: trace leakage. WC 685.",
+      "bsref": "Table 41.5"
+    },
+    {
+      "id": 4,
+      "question": "Mixed installation: lighting IR 250V DC L-E 0.9M\u03a9, N-E 1.1M\u03a9, L-N 0.7M\u03a9 with dimmer bypassed. Lighting circuit verdict?",
+      "options": [
+        "A: FAIL L-N <1M\u03a9",
+        "B: PASS all \u22651M\u03a9 250V lighting",
+        "C: Retest 500V industrial",
+        "D: Dimmer requires 2M\u03a9"
+      ],
+      "correctindex": 1,
+      "explanation": "Why B correct: Domestic lighting \u22651M\u03a9 at 250V DC all combinations PASS M5.5 file3. A all pass. C wrong voltage. D no. Practical: document conditions. WC 690.",
+      "bsref": "612.3.2"
+    },
+    {
+      "id": 5,
+      "question": "Visual inspection 13A fused spur feeds 2kW shower. Spur fuse 13A. EICR code and reason?",
+      "options": [
+        "A: C1 overload immediate danger",
+        "B: C2 coordination failure",
+        "C: C3 inappropriate device",
+        "D: FI standard practice"
+      ],
+      "correctindex": 1,
+      "explanation": "Why B correct: 13A fuse cannot protect shower circuit C2 M5.5 file3. A borderline. C partial. D wrong. Practical: 16A DP switch. WC 695.",
+      "bsref": "652.2"
+    },
+    {
+      "id": 6,
+      "question": "TT socket circuit test sequence with RCD protection - why test Zs before RCD function tests?",
+      "options": [
+        "A: RCD trips during Zs test",
+        "B: Zs determines RCD rating",
+        "C: RCD test first isolates",
+        "D: Functional before Zs"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Zs test energised trips RCD - test before RCD function M5.5 file3. B wrong. C opposite. D last. Practical: note RCD operation. WC 700.",
+      "bsref": "612.2"
+    },
+    {
+      "id": 7,
+      "question": "B16 MCB Zs=1.85\u03a9 table max=2.3\u03a9. Manufacturer k=115 IA=230/1.85=124A. Conventional IA=100A k\u00d7IA=11500. Verdict using manufacturer data?",
+      "options": [
+        "A: FAIL table exceeded",
+        "B: PASS IA=124A > k\u00d7100A=115A",
+        "C: FAIL conventional 100A only",
+        "D: RCD bypasses calculation"
+      ],
+      "correctindex": 1,
+      "explanation": "Why B correct: Manufacturer data IA=124A > k\u00d7conventional 115A PASS even table exceeded M5.5 file3. A table conservative. C ignores manufacturer. D no. Practical: document k source. WC 705.",
+      "bsref": "Table 41.3"
+    },
+    {
+      "id": 8,
+      "question": "Earth electrode 4-terminal fall-of-potential test vs clamp method - why different applications?",
+      "options": [
+        "A: Clamp single rod, 4-term multiple/accuracy",
+        "B: 4-term DC only",
+        "C: Clamp TT systems only",
+        "D: Same accuracy always"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Clamp convenient single rod, 4-terminal accurate complex systems M5.5 file3. B AC/DC both. C TN possible. D 4-term superior. Practical: verify method. WC 710.",
+      "bsref": "612.8"
+    },
+    {
+      "id": 9,
+      "question": "Visual inspection finds socket with no cover plate exposing live terminals. Correct EICR code?",
+      "options": [
+        "A: C1 immediate danger",
+        "B: C3 cosmetic issue",
+        "C: C2 potential hazard",
+        "D: Code 4 not inspected"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Exposed live parts immediate risk C1 M5.5 file3. B downplay. C borderline. D visible. Practical: fit cover immediately. WC 715.",
+      "bsref": "652.2"
+    },
+    {
+      "id": 10,
+      "question": "Complete test certificate shows all measured values but no 'PASS/FAIL' judgements against limits. Main problem?",
+      "options": [
+        "A: Inspector failed to interpret compliance",
+        "B: Values sufficient without judgement",
+        "C: Only commercial needs judgement",
+        "D: Client signature substitutes"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Test results require interpretation against standards for compliance statement M5.5 file3. B incomplete record. C all installations. D verification only. Practical: complete certificate. WC 720.",
+      "bsref": "612.13"
+    }
+  ]
+}

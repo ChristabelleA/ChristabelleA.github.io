@@ -1,0 +1,139 @@
+{
+  "quiz": "M5 Inspection and Testing Quiz - Level 6 (Advanced Detailed)",
+  "source": "10-Week Study Plan file85 Syllabus file3 BS7671 file1file2",
+  "totalquestions": 10,
+  "date": "2026-04-12",
+  "instructions": "MCQ Choose ABCD. Explanations explain WHY correct, calcs, apps, refs.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "During Zs testing on RCD-protected circuit, the RCD trips at 1.5\u00d7I\u0394n. Correct action?",
+      "options": [
+        "A: Record Zs as 'RCD operated'",
+        "B: Reset and continue higher current",
+        "C: Fail circuit immediately",
+        "D: Test RCD first then Zs"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: RCD trips during Zs indicates additional protection working - record accordingly M5.6 file3. B dangerous. C premature. D sequence Zs before RCD. Practical: note trip level. WC 730.",
+      "bsref": "612.11"
+    },
+    {
+      "id": 2,
+      "question": "Type B RCD 30mA test required for EV charger circuit: standard t\u0394 + what additional?",
+      "options": [
+        "A: DC current ramp test",
+        "B: 1000A short circuit test",
+        "C: 6mA DC test current",
+        "D: No special tests"
+      ],
+      "correctindex": 2,
+      "explanation": "Why C correct: Type B requires DC residual current test at 6mA DC M5.6 file3. A partial. B not field. D insufficient. Practical: specialist tester. WC 735.",
+      "bsref": "612.9.3"
+    },
+    {
+      "id": 3,
+      "question": "Earth electrode clamp test single rod R_E=850\u03a9. Verify with 4-terminal shows 920\u03a9. Why discrepancy?",
+      "options": [
+        "A: Clamp assumes parallel paths",
+        "B: 4-terminal more accurate",
+        "C: Instrument calibration",
+        "D: Same result expected"
+      ],
+      "correctindex": 1,
+      "explanation": "Why B correct: 4-terminal gold standard, clamp approximate M5.6 file3. A multiple rods. C possible. D no. Practical: use 4-terminal confirmation. WC 740.",
+      "bsref": "612.8"
+    },
+    {
+      "id": 4,
+      "question": "IR test mixed SELV circuit 50V shows 0.8M\u03a9 L-E. SELV compliance \u2265 ? M\u03a9",
+      "options": [
+        "A: 0.5M\u03a9 SELV",
+        "B: 1.0M\u03a9 standard",
+        "C: 0.2M\u03a9 extra-low",
+        "D: 10M\u03a9 high voltage"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: SELV circuits \u22650.5M\u03a9 M5.6 file3. B normal. C too low. D industrial. Practical: test SELV separately. WC 745.",
+      "bsref": "612.3"
+    },
+    {
+      "id": 5,
+      "question": "EICR inspection finds CU metal door earthed but no main switch. Correct code?",
+      "options": [
+        "A: C2 no means of isolation",
+        "B: C3 documentation issue",
+        "C: C1 exposed live parts",
+        "D: FI if RCD present"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: No isolation means potentially dangerous C2 M5.6 file3. B minor. C no. D insufficient. Practical: install switch. WC 750.",
+      "bsref": "652.3"
+    },
+    {
+      "id": 6,
+      "question": "Test sequence new TN installation with RCDs - after polarity before RCD tests?",
+      "options": [
+        "A: Earth fault loop impedance Zs",
+        "B: Functional switching",
+        "C: Earth electrode test",
+        "D: Correct, then earth fault loop impedance Zs"
+      ],
+      "correctindex": 3,
+      "explanation": "Why D correct: Continuity \u2192 IR \u2192 Polarity \u2192 Zs \u2192 RCD \u2192 functional M5.6 file3. B last. C TT only. Practical: Zs before RCD trips it. WC 755.",
+      "bsref": "612.2"
+    },
+    {
+      "id": 7,
+      "question": "RCBO B6 lighting Zs=4.2\u03a9 table max=3.7\u03a9 k=139 IA=230/4.2=55A <92A. Using table data verdict?",
+      "options": [
+        "A: FAIL table maximum exceeded",
+        "B: PASS manufacturer IA sufficient",
+        "C: Lighting no Zs limit",
+        "D: RCD function bypasses"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Measured 4.2\u03a9 > table 3.7\u03a9 FAIL M5.6 file3. B IA insufficient. C required. D no. Practical: upsize conductors. WC 760.",
+      "bsref": "Table 41.2"
+    },
+    {
+      "id": 8,
+      "question": "Three phase motor circuit IR test between phases shows 150M\u03a9 at 1000V DC. Industrial motor compliance?",
+      "options": [
+        "A: PASS \u2265100M\u03a9 industrial",
+        "B: FAIL <1000M\u03a9",
+        "C: 500V domestic only",
+        "D: Motor exempt IR"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Industrial \u2265100M\u03a9 at appropriate voltage PASS M5.6 file3. B wrong limit. C voltage. D required. Practical: disconnect motor. WC 765.",
+      "bsref": "612.3.2"
+    },
+    {
+      "id": 9,
+      "question": "EICR finds distribution board with no warning label 'Danger: live parts'. Required code?",
+      "options": [
+        "A: C3 improvement signage",
+        "B: C1 missing safety label",
+        "C: C2 identification fail",
+        "D: Code 4 optional"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Missing warning labels C3 M5.6 file3. B over. C partial. D mandatory. Practical: standard label. WC 770.",
+      "bsref": "514.11"
+    },
+    {
+      "id": 10,
+      "question": "Why perform functional test last in complete sequence?",
+      "options": [
+        "A: Verify correct operation after all safety verified",
+        "B: First confirm continuity",
+        "C: RCD trips functional",
+        "D: Zs changes function"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Functional switching confirms all works correctly after safety tests M5.6 file3. B first dead test. C avoid. D no. Practical: lamps/sockets operate. WC 775.",
+      "bsref": "612.12"
+    }
+  ]
+}

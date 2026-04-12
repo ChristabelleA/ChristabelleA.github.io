@@ -1,0 +1,139 @@
+{
+  "quiz": "M4 Installation Practices Quiz - Level 6 (Harder than Level 5)",
+  "source": "10-Week Study Plan file85 Syllabus file3 BS7671 file1file2",
+  "totalquestions": 10,
+  "date": "2026-04-05",
+  "instructions": "MCQ Choose ABCD. Explanations explain WHY correct, calcs, apps, refs.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "A 4mm\u00b2 twin & earth cable (Method C, 40\u00b0C ambient, 5 circuits grouped) supplies a 28A cooker circuit. After derating Ca=0.71 and Cg=0.75, is the installation compliant? M4.8",
+      "options": [
+        "A: No, derated Iz=36\u00d70.71\u00d70.75=19.2A < 28A FAIL",
+        "B: Yes, 4mm\u00b2 always sufficient",
+        "C: Yes, derating only applies to lofts",
+        "D: Yes, cooker circuits are exempt"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Derated Iz=36\u00d70.71\u00d70.75=19.2A which is less than Ib=28A, so the cable is undersized and must be upgraded to 6mm\u00b2 or the grouping reduced M4.8 file3 Tables 4D5/5C/5D. B wrong. C incorrect. D no exemption. Practical: Upsize or use Method A. WC 395.",
+      "bsref": "Table 4D5"
+    },
+    {
+      "id": 2,
+      "question": "A bathroom contains a socket outlet installed in Zone 2 at 1.2m horizontal distance from the bath edge. What protection requirements must be met? M4.4",
+      "options": [
+        "A: IPX4 rating and protected by 30mA RCD",
+        "B: No requirements in Zone 2",
+        "C: SELV only in all zones",
+        "D: IP44 and MCB protection only"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: 701.410.3.4 Zone 2 socket-outlets must have IPX4 water resistance and be protected by 30mA RCD M4.4 file3. B wrong. C only Zone 0/1. D RCD required. Practical: Shaver socket preferred. WC 400.",
+      "bsref": "701.410.3.4"
+    },
+    {
+      "id": 3,
+      "question": "An outbuilding 35m from the house is supplied by a buried 4mm\u00b2 SWA cable (Method D). Load is 16A. Calculate the voltage drop and check compliance. M4.8",
+      "options": [
+        "A: VD=7.3\u00d716\u00d735/1000=4.1V=1.8% compliant <5%",
+        "B: VD=9.2% fails",
+        "C: No limit for outbuildings",
+        "D: VD=8.2V=3.6% marginal"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: mV/A/m for 4mm\u00b2 SWA=7.3, VD=7.3\u00d716\u00d735/1000=4.1V, 4.1/230\u00d7100=1.8% well within 5% M4.8 file3 Tbl4D4B. B overestimate. C required. D wrong table. Practical: 6mm\u00b2 for longer or heavier runs. WC 405.",
+      "bsref": "525.3"
+    },
+    {
+      "id": 4,
+      "question": "Six 6mm\u00b2 single-core cables are installed in flat formation on a perforated cable tray. Which derating method applies and what is Cg? M4.8",
+      "options": [
+        "A: Method F, Cg=0.67 for 6 cables",
+        "B: Method C, Cg=0.85",
+        "C: Method A, Cg=1.00",
+        "D: No derating for trays"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Perforated tray flat Method F, Table 5F Cg=0.67 for 6 single-core cables M4.8 file3. B different method. C wrong. D derating applies. Practical: Trefoil reduces losses. WC 410.",
+      "bsref": "Table 5F"
+    },
+    {
+      "id": 5,
+      "question": "A cable route passes through a fire-compartment wall in a domestic installation. What is required at the penetration? M4.12",
+      "options": [
+        "A: Firestopping maintaining the wall's fire resistance rating",
+        "B: A rubber grommet only",
+        "C: No requirement if cable is PVC",
+        "D: IP seal only"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: 527.2.1 requires the fire resistance of the wall to be maintained at any penetration using appropriate intumescent sealing M4.12 file3. B inadequate. C wrong. D IP not fire. Practical: Intumescent putty or pad. WC 415.",
+      "bsref": "527.2.1"
+    },
+    {
+      "id": 6,
+      "question": "What is the maximum permitted voltage drop for a final lighting circuit in a domestic installation? M4.8",
+      "options": [
+        "A: 3% of 230V = 6.9V",
+        "B: 5% of 230V = 11.5V",
+        "C: 10% = 23V",
+        "D: No limit for lighting"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: BS7671 recommends 3% for lighting circuits within an installation, equating to 6.9V maximum drop M4.8 file3 525.3. B power circuits. C excessive. D required. Practical: Size cable for VD not just Iz. WC 420.",
+      "bsref": "525.3"
+    },
+    {
+      "id": 7,
+      "question": "Supplementary bonding is required in a bathroom between exposed metalwork. What is the minimum conductor size? M4.10",
+      "options": [
+        "A: 2.5mm\u00b2 if mechanically protected or 4mm\u00b2 if not",
+        "B: 6mm\u00b2 always",
+        "C: 16mm\u00b2 same as main bond",
+        "D: No supplementary bonding needed PME"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: 701.415.2 supplementary bonding min 2.5mm\u00b2 mechanically protected or 4mm\u00b2 bare M4.10 file3. B main. C over. D still needed unless conditions met. Practical: Green/yellow clamp. WC 425.",
+      "bsref": "701.415.2"
+    },
+    {
+      "id": 8,
+      "question": "A new kitchen is installed. The circuit schedule for the CU is not updated. What is the risk on EICR inspection? M4.14",
+      "options": [
+        "A: C2 or C3 observation for missing documentation",
+        "B: No issue, verbal records sufficient",
+        "C: Only noted if circuit fails",
+        "D: Acceptable if colour coded"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: 514.9.1 requires updated schedules; missing documentation is an EICR code C2/C3 M4.14 file3. B wrong. C not sufficient. D documentation mandatory. Practical: Laminated schedule updated. WC 430.",
+      "bsref": "514.9.1"
+    },
+    {
+      "id": 9,
+      "question": "A 16A Type A RCBO protects a socket circuit in a kitchen. An appliance has a 5mA EMI filter. Does the RCBO have nuisance risk? M4.9",
+      "options": [
+        "A: Possibly if multiple appliances total >10mA cumulative",
+        "B: No risk, 16A rated",
+        "C: Only with 30mA Type AC",
+        "D: Never in kitchen"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Multiple appliances each 5mA can sum to near 30mA threshold causing nuisance trips M4.9 file3. B rating unrelated. C Type A is better. D risk present. Practical: Segregate circuits. WC 435.",
+      "bsref": "531.3.2"
+    },
+    {
+      "id": 10,
+      "question": "What is the minimum TT earth electrode resistance to ensure a 30mA RCD achieves compliance? M4.5",
+      "options": [
+        "A: No minimum on resistance alone - ZE must be <2000\u03a9",
+        "B: 10\u03a9 absolute minimum",
+        "C: 200\u03a9 maximum rod resistance",
+        "D: No limit with any RCD"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Table 41.5 the compliance check is the total ZE <2000\u03a9 for 30mA RCD; rod resistance alone has no fixed minimum M4.5 file3. B no minimum rod R. C rod guideline. D limit exists. Practical: Test ZE with EFL instrument. WC 440.",
+      "bsref": "Table 41.5"
+    }
+  ]
+}

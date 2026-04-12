@@ -1,0 +1,139 @@
+{
+  "quiz": "M3 Health & Safety Quiz - Level 7 (Harder than Level 6) - Single Phase Focus",
+  "source": "10-Week Study Plan file85 Syllabus file3 BS7671 file1file2",
+  "totalquestions": 10,
+  "date": "2026-04-04",
+  "instructions": "MCQ Choose ABCD. Explanations explain WHY correct, calcs, apps, refs.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "230V bathroom socket wet hands R=800\u03a9 + parallel 2k\u03a9 foot, equiv R current? M3.30",
+      "options": [
+        "A: 571\u03a9 402mA extreme VF",
+        "B: 800\u03a9 287mA",
+        "C: 2800\u03a9 82mA",
+        "D: 1000\u03a9 230mA"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: 1/Req=1/800+1/2000=0.00175 Req=571\u03a9 I=230/571=0.402A lethal M3.30 file3. B ignore foot. C series. D avg. Practical: Zone2 IPX4 RCD30mA. WC 285.",
+      "bsref": "411.5.1"
+    },
+    {
+      "id": 2,
+      "question": "Single phase ring RCD 28mA persistent 100M\u03a9 IR - cause action? M3.30",
+      "options": [
+        "A: Insulation defect megger trace appliances",
+        "B: Normal ignore",
+        "C: RCD drift replace",
+        "D: Load high"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: IR100M\u03a9 poor 2.5mm\u00b2 leak cumulate 28mA M3.30 file3. B risk fire. C test first. D OC MCB. Practical: Disconnect test PIR<1M fail. WC 290.",
+      "bsref": "531.3.2"
+    },
+    {
+      "id": 3,
+      "question": "Loft CU live fault fall 3m unconscious - full response? M3.31",
+      "options": [
+        "A: Safe isolate CPR10s pulse AED call",
+        "B: Move CPR",
+        "C: Water burns",
+        "D: Shock pads"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: FREE+ABC+AED after safe M3.31 file3. B spinal. C wrong. D after CPR. Practical: Defib every site. WC 300.",
+      "bsref": "514.13"
+    },
+    {
+      "id": 4,
+      "question": "Consumer unit 4kA 0.2s single phase flash suit cat boundary? M3.32",
+      "options": [
+        "A: Cat1 ~0.6m FR shirt hood",
+        "B: Cat0 cotton",
+        "C: Cat2 full suit",
+        "D: No label"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: E~5cal/cm\u00b2 cat1 boundary 0.6m M3.32 file3 NFPA. B burn. C overkill. D illegal. Practical: Arc rating label. WC 310.",
+      "bsref": "421.1.1"
+    },
+    {
+      "id": 5,
+      "question": "Bathroom ladder 2.5m to FCU near basin - controls? M3.29",
+      "options": [
+        "A: IPX4 SELV 12V or MEWP RCD bonded",
+        "B: Ladder only",
+        "C: No guard zone1",
+        "D: Dry hands"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Zone2 SELV RCD supp bond elim live M3.29 file3. B fall wet. C risk. D insuff. Practical: 12V PELV tools. WC 315.",
+      "bsref": "132.14"
+    },
+    {
+      "id": 6,
+      "question": "Kitchen CU fire grease + elec hybrid extinguisher? M3.36",
+      "options": [
+        "A: Wet chem class K+E",
+        "B: CO2 grease reignite",
+        "C: Water spread",
+        "D: Powder residue"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Wet chem saponify oil + non-cond elec M3.36 file3. B cold reignite. C explode. D clean hard. Practical: Commercial kit isol. WC 320.",
+      "bsref": "561.7"
+    },
+    {
+      "id": 7,
+      "question": "Meter tail live test consumer PTW delegated auth? M3.33",
+      "options": [
+        "A: Authorised person RA method statement",
+        "B: Self auth",
+        "C: No PTW domestic",
+        "D: Test dead first"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Live LV PTW competent auth RA controls M3.33 file3. B no. C wrong. D contradict live. Practical: 2-person min. WC 325.",
+      "bsref": "132.1"
+    },
+    {
+      "id": 8,
+      "question": "Cable fire smoke log reduction factor SR halogen free? M3.37",
+      "options": [
+        "A: SR<120 high visibility LSZH",
+        "B: SR>680 poor PVC",
+        "C: No smoke elec",
+        "D: CO only"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: SR smoke release low SR<120 good evac M3.37 file3 BS EN45545. B high. C wrong. D toxic. Practical: Tunnels FRLS. WC 330.",
+      "bsref": "523.9"
+    },
+    {
+      "id": 9,
+      "question": "Class 0 gloves air test leak 1mA at 5kV fail criterion? M3.29",
+      "options": [
+        "A: >1mA reject",
+        "B: 5mA ok",
+        "C: Visual pass",
+        "D: 0.5mA pass"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Proof test leak >1mA reject M3.29 file3 EN60903. B high. C insuff. D strict. Practical: Cert 6/12 months. WC 335.",
+      "bsref": "514.10"
+    },
+    {
+      "id": 10,
+      "question": "Post near miss ladder RA hierarchy upgrade path? M3.29",
+      "options": [
+        "A: Eliminate ladder \u2192 fixed platform/podium",
+        "B: Signs/training",
+        "C: Gloves/harness",
+        "D: Warning tape"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Top hierarchy elim/sub eng M3.29 file3. B/C/D lower. Practical: Trend analysis repeat incidents. WC 340.",
+      "bsref": "132.14"
+    }
+  ]
+}

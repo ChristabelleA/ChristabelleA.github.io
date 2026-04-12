@@ -1,0 +1,139 @@
+{
+  "quiz": "M2 Technology Quiz - Level 4 (Harder than Level 3)",
+  "source": "10-Week Study Plan file85 Syllabus file3 BS7671 file1file2",
+  "totalquestions": 10,
+  "date": "2026-04-04",
+  "instructions": "MCQ Choose ABCD. Explanations explain WHY correct, calcs, apps, refs.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "TT farm 300mA Type G upstream 30mA Type A discrim Imax ratio? M2.24",
+      "options": [
+        "A: 10:1 time/Imax >5x In",
+        "B: 1:1 same",
+        "C: Instant both",
+        "D: Type AC sub"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: 300mA Imax 3A >30mA 0.3A ratio10 +time 200ms vs 40ms BS T536.1.12 M2.24 file3. Ex: 1A leak sub only. B: Nuis. C: No. D: DC fail. Practical: Agri livestock. WC 250.",
+      "bsref": "531.3.2"
+    },
+    {
+      "id": 2,
+      "question": "MCCB 250A 80kA fuses BS88 500A discrim k\u00b2S let-through? M2.28",
+      "options": [
+        "A: Fuse low I\u00b2t MCCB discrim up 50kA",
+        "B: MCCB higher",
+        "C: Equal",
+        "D: No fuse"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Fuse pre-arc I\u00b2t << MCCB magnetic let-through discrim M2.28 file3 manuf TCC file1. Ex: 60kA fuse clear 100ms MCCB hold. Practical: Main incomer. WC 260.",
+      "bsref": "536.1"
+    },
+    {
+      "id": 3,
+      "question": "Rewire 20A clip70\u00b0C 2.5mm\u00b2 Iz derate coord? M2.26",
+      "options": [
+        "A: 0.725*27A*0.94=18.4A OK",
+        "B: 20A full",
+        "C: 15A only",
+        "D: MCB 32A"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Iz=27*0.94 Ca=25.4 *0.725 ff=18.4>20? Borderline coord M2.26 file3 BS App3 Tbl4D file1. B: No derate. C: Strict. D: Replace. Practical: Period insp uprate. WC 255.",
+      "bsref": "435.1"
+    },
+    {
+      "id": 4,
+      "question": "Explosion proof Ex d IP67 IK10 petrol station DB? M2.26",
+      "options": [
+        "A: Flameproof enclosure",
+        "B: IP65 std",
+        "C: Increased safety e",
+        "D: IP54"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Ex d contain explosion IP67 IK10 gas/vapour M2.26 file3 BS EN IEC60079 file1. B: Dust. C: Terminals. D: General. Practical: Fuel zone ATEX. WC 265.",
+      "bsref": "522.3"
+    },
+    {
+      "id": 5,
+      "question": "Short-time withstand MCCB 400A 20kA 3s rating? M2.28",
+      "options": [
+        "A: Thermal I\u00b2t coord downstream",
+        "B: Instant only",
+        "C: 50kA peak",
+        "D: RCD time"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: MCCB short-time 20kA 3s I\u00b2t >> MCB discrim M2.28 file3 BS60947-2 file1. Ex: 15kA fault hold 3s. Practical: Generator changeover. WC 270.",
+      "bsref": "536.1"
+    },
+    {
+      "id": 6,
+      "question": "Rogowski CT flex 1000A/100mV burden err class? M2.23",
+      "options": [
+        "A: <1% low burden air core",
+        "B: 5% rigid",
+        "C: Hall effect DC",
+        "D: Whole current"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Rogowski mV out low phase err <1% M2.23 file3. B: High. C: DC. D: Low A. Practical: Retrofit clamp no sat. WC 245.",
+      "bsref": "Appendix 3"
+    },
+    {
+      "id": 7,
+      "question": "Proximity Cu cables grouped derate factor? M2.25",
+      "options": [
+        "A: Additional to Cg skin mutual heat",
+        "B: Ignore <50mm",
+        "C: Cg only",
+        "D: Al less"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Proximity >Cg derate AC mutual field heat M2.25 file3 BS App4 file1. B: No. C: Basic. D: Similar. Practical: Trefoil vs flat. WC 275.",
+      "bsref": "522.1"
+    },
+    {
+      "id": 8,
+      "question": "SPD remote monitoring status surge count Uoc? M2.26",
+      "options": [
+        "A: Replace >25kA or end life",
+        "B: Annual test",
+        "C: MCBO",
+        "D: No monitor"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Smart SPD counter Uoc<1.5kV replace M2.26 file3 BS EN61643 file1. Practical: Critical SCADA. WC 268.",
+      "bsref": "534.4"
+    },
+    {
+      "id": 9,
+      "question": "OV 264V 15% on 230V contactor drop-out? M2.27",
+      "options": [
+        "A: Pick-up 85% drop 70% trip",
+        "B: +10% only",
+        "C: SELV",
+        "D: UV main"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Contactor typ drop-out 70-80%Un=161-184V OV ok pick M2.27 file3. B: Supply. C: No. D: Sep relay. Practical: Storm OV prot. WC 280.",
+      "bsref": "445.1"
+    },
+    {
+      "id": 10,
+      "question": "AFDD vs MCB+ RCD arc fault detect? M2.26",
+      "options": [
+        "A: Series/parallel arc signature 150A peak",
+        "B: Temp only",
+        "C: RF noise",
+        "D: I\u00b2R"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: AFDD AI arc pattern >5A series loose M2.26 file3 BS62606 file1. Practical: Domestic fire prev. WC 290.",
+      "bsref": "421.1.1"
+    }
+  ]
+}

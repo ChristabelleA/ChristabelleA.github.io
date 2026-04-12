@@ -1,0 +1,139 @@
+{
+  "quiz": "M6 Earthing Quiz - Level 3 (Advanced Detailed)",
+  "source": "file69 file77 syllabus",
+  "totalquestions": 10,
+  "date": "2026-04-12",
+  "instructions": "MCQ Choose ABCD. Answers are distributed across different option positions. Explanations are detailed and include why the correct answer is correct and why the other options are incorrect.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Why is the measured value of Zs from a test usually compared with a reduced tabulated value such as 0.8 of the maximum?",
+      "options": [
+        "A: Because the cable length is always doubled in service",
+        "B: Because ambient and conductor operating temperatures can increase resistance at fault time",
+        "C: Because the load current cancels part of the earth fault loop",
+        "D: Because the tester only measures voltage, not impedance"
+      ],
+      "correctindex": 1,
+      "explanation": "The correct answer is B because the measured value can be lower than the fault-time value, since conductor temperature and ambient conditions increase resistance when the circuit is loaded [file:69]. A is not the reason. C is incorrect because load current does not cancel the earth fault loop. D is wrong because the loop tester measures impedance directly, but the comparison still needs allowance for operating conditions [file:69].",
+      "bsref": "M6.2"
+    },
+    {
+      "id": 2,
+      "question": "Which statement best describes the resistance area around an earth rod?",
+      "options": [
+        "A: Resistance keeps increasing forever with distance",
+        "B: It falls to zero at about 2.5 m",
+        "C: It increases up to about 2.5 m from the rod and then changes little",
+        "D: It is only present above ground level"
+      ],
+      "correctindex": 2,
+      "explanation": "The correct answer is C because the source explains that earth electrode resistance increases with distance until about 2.5 m, beyond which no further significant increase is observed [file:69]. A is false because the resistance does not keep increasing indefinitely. B is wrong because it does not fall to zero. D is incorrect because the resistance area is in the surrounding earth, not above ground [file:69].",
+      "bsref": "M6.1"
+    },
+    {
+      "id": 3,
+      "question": "What is the main danger of leaving an earth electrode at ground level in an open installation?",
+      "options": [
+        "A: It prevents the neutral from being earthed",
+        "B: It increases the voltage gradient at the surface where people or animals may stand",
+        "C: It turns the earthing system into TN-C-S",
+        "D: It makes the protective device too small"
+      ],
+      "correctindex": 1,
+      "explanation": "The correct answer is B because a ground-level rod can produce a dangerous surface voltage gradient, especially in the first 2.5 to 3 m around the rod [file:69]. A is unrelated to the issue. C is wrong because system type does not change by burial depth. D is irrelevant to the hazard described [file:69].",
+      "bsref": "M6.1"
+    },
+    {
+      "id": 4,
+      "question": "How does TT earthing differ from TN-S and TN-C-S in the fault return path?",
+      "options": [
+        "A: TT uses a metallic return sheath all the way back to source",
+        "B: TT uses the combined PEN conductor throughout the installation",
+        "C: TT relies on the general mass of earth, while TN systems use a metallic return path",
+        "D: TT does not require an earth electrode"
+      ],
+      "correctindex": 2,
+      "explanation": "The correct answer is C because TT installations have their own earth electrode and use the general mass of earth as the fault return path, whereas TN-S and TN-C-S use a metallic return path from the installation back to the source [file:69][file:77]. A describes TN-S or related arrangements, not TT. B describes TN-C-S. D is false because TT by definition uses an earth electrode [file:69].",
+      "bsref": "M6.4"
+    },
+    {
+      "id": 5,
+      "question": "Why is a line-to-neutral fault not expected to trip an RCD?",
+      "options": [
+        "A: Because it produces equal and opposite currents through the RCD core",
+        "B: Because the RCD sees it as a load and not an out-of-balance earth fault",
+        "C: Because the neutral is never monitored",
+        "D: Because all RCDs only work on three-phase circuits"
+      ],
+      "correctindex": 1,
+      "explanation": "The correct answer is B because the text explains that a line-to-neutral fault appears as a load to the RCD, so it does not create the residual imbalance needed to trip [file:69][file:77]. A is not the stated mechanism. C is wrong because the neutral is central to the RCD sensing principle. D is false because RCDs are used on single-phase and three-phase circuits [file:69].",
+      "bsref": "M6.5"
+    },
+    {
+      "id": 6,
+      "question": "What is the correct relationship between supplementary bonding and disconnection time?",
+      "options": [
+        "A: Supplementary bonding is only required where automatic disconnection times cannot be met or in special locations",
+        "B: Supplementary bonding replaces the need for the main earthing conductor",
+        "C: Supplementary bonding is required on every exposed metal part in every room",
+        "D: Supplementary bonding is only for overcurrent protection"
+      ],
+      "correctindex": 0,
+      "explanation": "The correct answer is A because the text states that supplementary bonding is used when disconnection times cannot be achieved, or in special locations such as bathrooms, swimming pools, and agricultural premises [file:69][file:77]. B is wrong because it does not replace main earthing. C is too broad and not what BS 7671 requires. D is incorrect because bonding is about shock risk, not overcurrent protection [file:69].",
+      "bsref": "M6.6"
+    },
+    {
+      "id": 7,
+      "question": "What is the significance of the resistance requirement R <= 50/Ia for supplementary bonding?",
+      "options": [
+        "A: It limits conductor colour change",
+        "B: It ensures the bonding conductor is small enough to heat quickly",
+        "C: It helps ensure touch voltage is reduced enough for the protective device to operate",
+        "D: It is used to calculate the supply frequency"
+      ],
+      "correctindex": 2,
+      "explanation": "The correct answer is C because the relationship R <= 50/Ia is used to keep the bonding path resistance low enough that the protective device will disconnect before dangerous touch voltages persist [file:69]. A is unrelated. B is the opposite of what is required. D has no connection to the formula [file:69].",
+      "bsref": "M6.6"
+    },
+    {
+      "id": 8,
+      "question": "Why are free-standing metal cabinets, screens, and workbenches usually not bonded as extraneous conductive parts?",
+      "options": [
+        "A: Because they are always insulated from earth",
+        "B: Because they cannot introduce a potential from outside the equipotential zone",
+        "C: Because they replace the main earthing terminal",
+        "D: Because they are class II equipment"
+      ],
+      "correctindex": 1,
+      "explanation": "The correct answer is B because the source says such items do not normally introduce a potential into the equipotential zone and therefore do not qualify as extraneous conductive parts needing bonding [file:69][file:77]. A is too absolute. C is false because they do not replace the earthing terminal. D is incorrect because class II is a construction of electrical equipment, not room furniture or cabinets [file:69].",
+      "bsref": "M6.1"
+    },
+    {
+      "id": 9,
+      "question": "What is the practical purpose of using a 100 mA RCD in TT systems for circuits other than socket outlets?",
+      "options": [
+        "A: To increase the normal load current",
+        "B: To avoid nuisance tripping while still providing protection for non-socket circuits",
+        "C: To replace the need for loop impedance testing",
+        "D: To permit higher supply voltage"
+      ],
+      "correctindex": 1,
+      "explanation": "The correct answer is B because the source notes that in TT systems, a 100 mA RCD can be used for circuits other than socket outlets to reduce nuisance tripping while still providing protection [file:69][file:77]. A is wrong because RCDs do not increase load current. C is incorrect because testing is still required. D is unrelated to RCD function [file:69].",
+      "bsref": "M6.5"
+    },
+    {
+      "id": 10,
+      "question": "Why is it important that all main protective bonding is in place before carrying out a Ze or loop impedance test?",
+      "options": [
+        "A: To make the test voltage higher",
+        "B: To avoid parallel paths and obtain a valid safety-related measurement",
+        "C: To stop the meter from displaying any result",
+        "D: To turn the installation into an IT system"
+      ],
+      "correctindex": 1,
+      "explanation": "The correct answer is B because the text states that Ze is measured with all main protective bonding disconnected for the supply-side test, and that loop-related measurements must be performed in a controlled manner to avoid misleading parallel paths [file:69][file:77]. A is false. C is not the objective. D is unrelated to the testing process. Correct bonding arrangement is essential for meaningful earth fault performance assessment [file:69].",
+      "bsref": "M6.2"
+    }
+  ]
+}

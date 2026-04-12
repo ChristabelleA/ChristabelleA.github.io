@@ -1,0 +1,139 @@
+{
+  "quiz": "M5 Inspection and Testing Quiz - Level 8 (Advanced Detailed)",
+  "source": "10-Week Study Plan file85 Syllabus file3 BS7671 file1file2",
+  "totalquestions": 10,
+  "date": "2026-04-12",
+  "instructions": "MCQ Choose ABCD. Explanations explain WHY correct, calcs, apps, refs.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "A 3-phase distribution board is tested with Zs on phase 1 = 0.85\u03a9, phase 2 = 1.10\u03a9, phase 3 = 0.92\u03a9. The board feeds B16 final circuits. Which statement is most accurate?",
+      "options": [
+        "A: All phases pass because the average Zs is below the limit",
+        "B: The highest measured Zs must be compared with the maximum permitted value for the protective device",
+        "C: Phase 2 is acceptable because 1.10\u03a9 is below 1.15\u03a9",
+        "D: Zs is irrelevant on three-phase boards"
+      ],
+      "correctindex": 1,
+      "explanation": "Why B correct: Each measured Zs must be compared directly against the maximum permitted value for the protective device; the highest reading is the one that matters for compliance M5.8 file3. A averaging can hide a failing phase. C uses the wrong threshold and ignores the exact limit for the device. D is false because Zs is essential on three-phase systems too. Practical: record each phase separately and keep the highest value clear on the test schedule. WC 840.",
+      "bsref": "Table 41.3"
+    },
+    {
+      "id": 2,
+      "question": "A Type B RCD on an EV charging circuit is being verified. Which additional test is required beyond the standard residual-current tests?",
+      "options": [
+        "A: 6mA smooth DC response test",
+        "B: 500V insulation test on the charger internals",
+        "C: Earth electrode resistance test only",
+        "D: Arc-flash endurance test"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Type B devices used on EV circuits need verification for smooth DC residual currents, commonly including a 6mA DC test as part of the acceptance checks M5.8 file3. B is not the specific RCD verification step. C is about earthing systems, not the device type. D is unrelated to standard commissioning. Practical: use the correct EV/RCD tester and document the DC response result. WC 845.",
+      "bsref": "722.531.3"
+    },
+    {
+      "id": 3,
+      "question": "A TT installation has a measured earth electrode resistance of 680\u03a9 and instrument resistance of 20\u03a9, giving ZE = 700\u03a9. A 30mA RCD is fitted. What is the correct conclusion?",
+      "options": [
+        "A: Fail because TT systems must be below 100\u03a9",
+        "B: Pass because ZE is below the 2000\u03a9 criterion for 30mA RCD protection",
+        "C: Fail because 680\u03a9 is above the 500\u03a9 limit for any installation",
+        "D: Pass only if a 100mA RCD is used instead"
+      ],
+      "correctindex": 1,
+      "explanation": "Why B correct: For a 30mA RCD-protected TT system, the total ZE can still comply when it is below the 2000\u03a9 criterion used in the verification table M5.8 file3. A is a common misconception because 100\u03a9 is a practical target, not the absolute rule here. C is not the relevant limit. D is unnecessary for this case and would not improve the conclusion. Practical: still aim for a lower earth resistance if possible because it improves robustness. WC 850.",
+      "bsref": "Table 41.5"
+    },
+    {
+      "id": 4,
+      "question": "A lighting circuit with electronic dimmer modules is being insulation-tested. What is the safest and most appropriate test voltage and approach?",
+      "options": [
+        "A: 1000V DC with all modules connected",
+        "B: 500V DC because higher is more reliable",
+        "C: 250V DC or disconnect sensitive electronics first",
+        "D: No insulation resistance test is ever allowed on lighting circuits"
+      ],
+      "correctindex": 2,
+      "explanation": "Why C correct: Sensitive electronic equipment can be damaged by standard insulation test voltages, so the circuit should either be tested at a reduced voltage where appropriate or the electronics disconnected first M5.8 file3. A and B can damage the dimmer modules. D is incorrect because lighting circuits are still tested, just with care. Practical: isolate the electronics, test in sections, and note the conditions on the certificate. WC 855.",
+      "bsref": "612.3.1"
+    },
+    {
+      "id": 5,
+      "question": "During a periodic inspection, an outgoing submain is found with an undressed cable entry and no proper gland at the distribution board. Which code best fits if no live parts are exposed yet?",
+      "options": [
+        "A: C1 immediate danger",
+        "B: C2 potentially dangerous",
+        "C: C3 improvement recommended",
+        "D: FI because the condition cannot be judged"
+      ],
+      "correctindex": 2,
+      "explanation": "Why C correct: A missing or poor cable entry arrangement usually indicates a workmanship or durability defect that needs improvement, but if no live parts are exposed it is normally a C3 observation rather than an immediate danger M5.8 file3. A and B would usually require a more direct safety risk. D is only used where the inspector cannot make a decision. Practical: install a proper gland or shroud and check mechanical restraint. WC 860.",
+      "bsref": "652.5"
+    },
+    {
+      "id": 6,
+      "question": "A socket circuit on a B20 MCB measures Zs = 1.70\u03a9. The table maximum is 1.92\u03a9. Manufacturer data gives Ia = 135A and the device requires only 115A for 0.4s disconnection. What is the correct assessment?",
+      "options": [
+        "A: Pass because the measured Zs is below the table maximum",
+        "B: Fail because any value above 1.5\u03a9 is unsafe",
+        "C: Fail because manufacturer data is never allowed",
+        "D: Pass only if the circuit is on a TN-S system"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: The measured Zs is lower than the table maximum, and the manufacturer data also indicates sufficient fault current for the required disconnection time M5.8 file3. B uses a non-standard threshold. C is false because manufacturer data can be used when properly sourced. D is irrelevant because the protective condition is satisfied by the measured values. Practical: record both table compliance and the manufacturer check for clarity. WC 865.",
+      "bsref": "Table 41.3"
+    },
+    {
+      "id": 7,
+      "question": "A test certificate is being completed for a new installation. Which item is most important to include with each Zs measurement?",
+      "options": [
+        "A: The colour of the socket front plate",
+        "B: The exact decorative location of the circuit",
+        "C: The protective device type and the maximum permitted Zs",
+        "D: The date the electrician qualified"
+      ],
+      "correctindex": 2,
+      "explanation": "Why C correct: Zs values are only meaningful when paired with the protective device type and the corresponding maximum permitted value, because compliance is judged against that limit M5.8 file3. A and B are not part of the technical comparison. D is not the relevant verification data. Practical: present the measured value, device curve, and pass/fail decision together. WC 870.",
+      "bsref": "612.11"
+    },
+    {
+      "id": 8,
+      "question": "An insulation resistance test on an industrial motor circuit at 1000V DC reads 92M\u03a9 between phases and earth. What is the best interpretation?",
+      "options": [
+        "A: Pass because industrial circuits commonly require 100M\u03a9 or more, so 92M\u03a9 is acceptable",
+        "B: Fail because industrial circuits usually require a much higher threshold and 92M\u03a9 is below it",
+        "C: Pass because anything over 1M\u03a9 is acceptable in all cases",
+        "D: Fail only if the motor is connected to a VSD"
+      ],
+      "correctindex": 1,
+      "explanation": "Why B correct: For many industrial systems the expected insulation resistance threshold is much higher than domestic work, and 92M\u03a9 is below the common 100M\u03a9 reference used for higher-voltage or industrial verification M5.8 file3. A is the opposite of the intended threshold. C uses the domestic limit, which is too low here. D may affect the test method, but it is not the main reason for the verdict. Practical: investigate contamination, moisture, or motor winding condition. WC 875.",
+      "bsref": "612.3.2"
+    },
+    {
+      "id": 9,
+      "question": "A periodic inspection finds a consumer unit with missing circuit schedule and illegible legend strip, but all circuits are operating. What is the most appropriate code?",
+      "options": [
+        "A: C1 because the circuits work",
+        "B: C2 because it is definitely dangerous",
+        "C: C3 because identification and maintenance are impaired",
+        "D: FI because the inspector should not guess"
+      ],
+      "correctindex": 2,
+      "explanation": "Why C correct: Missing or illegible circuit identification is usually a C3 improvement recommendation because it compromises safe operation, fault-finding, and future maintenance, but does not automatically create immediate danger M5.8 file3. A and B overstate the risk. D is not necessary because the defect is visible and assessable. Practical: replace the legend strip and update the schedule immediately. WC 880.",
+      "bsref": "514.9"
+    },
+    {
+      "id": 10,
+      "question": "Why is it important to confirm the correct polarity before performing functional tests on a socket circuit?",
+      "options": [
+        "A: Functional testing is only valid if polarity is correct, because reversed wiring can make the circuit appear normal while remaining unsafe",
+        "B: Polarity affects only three-phase systems",
+        "C: It is not important if the MCB trips correctly",
+        "D: Polarity is checked only on TT systems"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Correct polarity must be established before functional tests because an apparently working circuit can still have dangerous reversed connections, especially at socket outlets and accessories M5.8 file3. B is wrong because polarity matters on single-phase circuits as well. C does not remove the need for polarity verification. D is false because polarity is checked on all relevant installations. Practical: verify line, neutral, and CPC at each point before declaring the circuit safe. WC 885.",
+      "bsref": "612.6"
+    }
+  ]
+}

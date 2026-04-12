@@ -1,0 +1,139 @@
+{
+  "quiz": "M5 Inspection and Testing Quiz - Level 4 (Detailed)",
+  "source": "10-Week Study Plan file85 Syllabus file3 BS7671 file1file2",
+  "totalquestions": 10,
+  "date": "2026-04-12",
+  "instructions": "MCQ Choose ABCD. Explanations explain WHY correct, calcs, apps, refs.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "A B32 socket circuit measures Zs = 1.12\u03a9. Manufacturer data shows B32 k = 115 IA = 230/1.12 = 205A. Max Zs table = 1.92\u03a9. Compliance status?",
+      "options": [
+        "A: PASS Zs < max table value",
+        "B: FAIL IA < k\u00d7IA limit",
+        "C: FAIL exceeds 2.3\u03a9 B16",
+        "D: RCD required regardless"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Measured Zs=1.12\u03a9 < table max 1.92\u03a9 for B32 confirms compliance M5.4 file3. B IA calculation confirms. C wrong curve. D additional. Practical: verify MCB. WC 620.",
+      "bsref": "Table 41.3"
+    },
+    {
+      "id": 2,
+      "question": "Type A 30mA RCD test: I\u0394n 35ms, 5I\u0394n 28ms, ramp 25mA. Domestic socket compliance?",
+      "options": [
+        "A: PASS all <40ms general",
+        "B: FAIL ramp >30mA",
+        "C: AC test only sufficient",
+        "D: Selective Type S needed"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Type A general <40ms all multiples + ramp test PASS M5.4 file3. B within limit. C incomplete. D different application. Practical: record ramp current. WC 625.",
+      "bsref": "612.9.1"
+    },
+    {
+      "id": 3,
+      "question": "TT installation earth electrode test R_E = 450\u03a9, instrument R_i = 25\u03a9, ZE = 475\u03a9. 30mA RCD compliance?",
+      "options": [
+        "A: PASS ZE <2000\u03a9 limit",
+        "B: FAIL R_E >200\u03a9",
+        "C: Needs 100mA selective",
+        "D: R_i correction optional"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Total ZE = R_E + R_i =475\u03a9 <2000\u03a9 30mA RCD Table 41.5 PASS M5.4 file3. B rod target. C alternative. D required. Practical: multiple rods. WC 630.",
+      "bsref": "Table 41.5"
+    },
+    {
+      "id": 4,
+      "question": "Lighting circuit IR test 250V DC L-N 0.8M\u03a9, L-E 1.2M\u03a9, N-E 0.9M\u03a9. Lighting circuit compliance?",
+      "options": [
+        "A: PASS \u22651M\u03a9 lighting 250V",
+        "B: FAIL L-N <1M\u03a9",
+        "C: FAIL 500V required",
+        "D: RCD makes IR irrelevant"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Domestic lighting \u22651M\u03a9 at 250V DC PASS M5.4 file3. B all pass. C industrial. D separate test. Practical: bypass dimmers. WC 635.",
+      "bsref": "612.3.2"
+    },
+    {
+      "id": 5,
+      "question": "Visual inspection finds 2.5mm\u00b2 ring cable terminated at 32A RCBO. Correct EICR code?",
+      "options": [
+        "A: C1 overload hazard",
+        "B: C3 cable undersized ring",
+        "C: C2 coordination fail",
+        "D: FI standard practice"
+      ],
+      "correctindex": 1,
+      "explanation": "Why B correct: 32A exceeds 2.5mm\u00b2 ring capacity C3 M5.4 file3. A borderline. C table. D wrong. Practical: 20A RCBO radial. WC 640.",
+      "bsref": "652.2"
+    },
+    {
+      "id": 6,
+      "question": "Test sequence for TT socket circuit with RCD - correct order after visual/continuity/IR/polarity?",
+      "options": [
+        "A: Zs \u2192 RCD tests \u2192 functional",
+        "B: RCD tests \u2192 Zs \u2192 functional",
+        "C: Functional \u2192 RCD \u2192 Zs",
+        "D: Earth electrode \u2192 Zs \u2192 RCD"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Zs before RCD tests (RCD trips during Zs), then RCD, functional last M5.4 file3. B wrong order. C incomplete. D electrode first TT. Practical: note RCD trips. WC 645.",
+      "bsref": "612.2"
+    },
+    {
+      "id": 7,
+      "question": "B6 lighting MCB Zs=3.8\u03a9 measured. Max Zs table=3.7\u03a9. Manufacturer k=139 IA=230/3.8=60.5A >92A. Compliance verdict?",
+      "options": [
+        "A: FAIL table max exceeded",
+        "B: PASS IA > k\u00d7IA manufacturer",
+        "C: FAIL lighting 3% VD",
+        "D: RCD bypasses Zs"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Measured exceeds table max Zs=3.7\u03a9 FAIL M5.4 file3. B manufacturer may allow but table governs. C different test. D no. Practical: upsize cable. WC 650.",
+      "bsref": "Table 41.2"
+    },
+    {
+      "id": 8,
+      "question": "Why perform earth electrode test separately from main ZE measurement on TT systems?",
+      "options": [
+        "A: R_E determines rod quality, ZE total loop",
+        "B: Electrode test DC only",
+        "C: ZE includes R_i instrument",
+        "D: Same test different names"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: R_E electrode quality, ZE = R_E + R_i total loop M5.4 file3. B AC/DC methods. C correction. D separate. Practical: 4-terminal ramp. WC 655.",
+      "bsref": "612.8"
+    },
+    {
+      "id": 9,
+      "question": "Visual inspection socket backbox flush >25mm plaster depth. Why is this a concern?",
+      "options": [
+        "A: Accessibility for maintenance C3",
+        "B: IP rating reduced",
+        "C: Mechanical damage risk",
+        "D: Colour coding obscured"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Buried accessories not readily accessible C3 M5.4 file3. B minor. C partial. D visible. Practical: shallow chase. WC 660.",
+      "bsref": "652.1"
+    },
+    {
+      "id": 10,
+      "question": "Why use 250V DC not 500V for domestic lighting circuit IR test?",
+      "options": [
+        "A: Protect electronic lighting controls",
+        "B: Higher voltage better accuracy",
+        "C: 500V industrial only",
+        "D: Lighting <1M\u03a9 limit"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: 250V prevents damage to dimmers/LED drivers M5.4 file3. B false. C guidance. D voltage specific. Practical: bypass if possible. WC 665.",
+      "bsref": "612.3.1"
+    }
+  ]
+}

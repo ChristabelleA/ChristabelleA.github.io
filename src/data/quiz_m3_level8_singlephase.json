@@ -1,0 +1,139 @@
+{
+  "quiz": "M3 Health & Safety Quiz - Level 8 (Harder than Level 7) - Single Phase Focus",
+  "source": "10-Week Study Plan file85 Syllabus file3 BS7671 file1file2",
+  "totalquestions": 10,
+  "date": "2026-04-05",
+  "instructions": "MCQ Choose ABCD. Explanations explain WHY correct, calcs, apps, refs.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "230V socket double fault L-E + N-E R=2k\u03a9 each parallel equiv I total? M3.30",
+      "options": [
+        "A: 1k\u03a9 230mA double hazard",
+        "B: 4k\u03a9 57.5mA",
+        "C: 2k\u03a9 115mA",
+        "D: 0\u03a9 SC"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Two 2k\u03a9 par Req=1k\u03a9 I=230mA VF both phases live M3.30 file3. B series. C single. D fuse. Practical: RCD detects L+N imbalance. WC 295.",
+      "bsref": "411.5.1"
+    },
+    {
+      "id": 2,
+      "question": "Consumer RCD log shows 25mA steady +15mA ramp to 40ms trip - diagnosis? M3.30",
+      "options": [
+        "A: Chronic leak + marginal trip - IR test appliances",
+        "B: Healthy",
+        "C: Defective instant",
+        "D: CU overload"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: 25mA base leak + test near threshold slowish M3.30 file3. B risk. C opposite. D MCB. Practical: PIR appliances off sequential. WC 300.",
+      "bsref": "531.3.2"
+    },
+    {
+      "id": 3,
+      "question": "Kitchen socket shock no breathing 2min response success rate? M3.31",
+      "options": [
+        "A: <10% survival no CPR/AED",
+        "B: 90% hospital",
+        "C: 50% paramedic",
+        "D: 100% elec"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: VF no CPR survival <10% min M3.31 file3. B wrong. C better. D false. Practical: Defib 70%\u219290% bystander CPR. WC 310.",
+      "bsref": "514.13"
+    },
+    {
+      "id": 4,
+      "question": "Garage DB 3kA 0.15s single phase arc rating PPE required? M3.32",
+      "options": [
+        "A: Cat1 FR 4cal/cm\u00b2 min",
+        "B: Cotton ok",
+        "C: Cat2 12cal",
+        "D: No calc label"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: E~3.5cal boundary cat1 FR M3.32 file3. B burn risk. C over. D mandate. Practical: Calculate label. WC 320.",
+      "bsref": "421.1.1"
+    },
+    {
+      "id": 5,
+      "question": "Zone 0 shower pump live repair controls hierarchy? M3.29",
+      "options": [
+        "A: SELV eliminate live parts",
+        "B: Ladder IPX7",
+        "C: Gloves wet",
+        "D: Dry zone"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: SELV<50VAC elim shock M3.29 file3. B fall. C cond. D partial. Practical: 12V transformer RCD backup. WC 325.",
+      "bsref": "132.14"
+    },
+    {
+      "id": 6,
+      "question": "Single phase immersion heater elec fire water extinguisher safe? M3.36",
+      "options": [
+        "A: No - cond shock use CO2 after isol",
+        "B: Yes water jet",
+        "C: Foam elec",
+        "D: Powder water"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Live water cond path CO2 safe M3.36 file3. B shock. C cond. D messy. Practical: Cylinder isol valve. WC 330.",
+      "bsref": "561.7"
+    },
+    {
+      "id": 7,
+      "question": "Domestic FCU live voltage drop test PTW competent person? M3.33",
+      "options": [
+        "A: Delegated auth + observer RA method",
+        "B: Self solo",
+        "C: No PTW house",
+        "D: Dead tester only"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Live LV PTW auth witness controls M3.33 file3. B/D contradict. C wrong. Practical: Documented SOP. WC 335.",
+      "bsref": "132.1"
+    },
+    {
+      "id": 8,
+      "question": "Halogen free cable fire Alox toxicity vs PVC HCl benchmark? M3.37",
+      "options": [
+        "A: Lower Alox no acid rain lungs",
+        "B: Higher toxicity",
+        "C: Same CO",
+        "D: No fire"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: LSZH low acid low tox vs PVC M3.37 file3. B wrong. C partial. D ignites. Practical: Hospitals tunnels. WC 340.",
+      "bsref": "523.9"
+    },
+    {
+      "id": 9,
+      "question": "Class 0 gloves 230V after 3month use dielectric 4kV leak 1.2mA? M3.29",
+      "options": [
+        "A: Fail >1mA reject retest",
+        "B: Pass leak",
+        "C: Visual ok",
+        "D: 6month ok"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: >1mA proof fail M3.29 file3 EN60903. B wrong. C insuff. D overdue. Practical: Log cert. WC 345.",
+      "bsref": "514.10"
+    },
+    {
+      "id": 10,
+      "question": "Multiple ladder incidents RA KPI improvement target? M3.29",
+      "options": [
+        "A: Zero tolerance elim sub podium steps",
+        "B: 50% signs",
+        "C: PPE budget",
+        "D: Ignore trend"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Proactive zero harm elim root M3.29 file3. B/C reactive. D repeat. Practical: Safety audit. WC 350.",
+      "bsref": "132.14"
+    }
+  ]
+}

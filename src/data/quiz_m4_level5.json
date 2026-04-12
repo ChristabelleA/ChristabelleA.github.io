@@ -1,0 +1,139 @@
+{
+  "quiz": "M4 Installation Practices Quiz - Level 5 (Harder than Level 4)",
+  "source": "10-Week Study Plan file85 Syllabus file3 BS7671 file1file2",
+  "totalquestions": 10,
+  "date": "2026-04-05",
+  "instructions": "MCQ Choose ABCD. Explanations explain WHY correct, calcs, apps, refs.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "A 20A ring final circuit with 2.5mm\u00b2 cable (Method C, 30\u00b0C, 4 circuits grouped) has design current 18A. Is the installation compliant after derating? M4.8",
+      "options": [
+        "A: Yes, derated Iz=27A \u00d7 0.94Ca \u00d7 0.82Cg = 20.9A >18A",
+        "B: No, grouping derate too much",
+        "C: Yes, no derate needed",
+        "D: No, ring must be 32A"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Iz=27A, Ca30\u00b0C=0.94, Cg4circ=0.82 gives 20.9A > Ib=18A; MCB20A protects M4.8 file3 Tables 4D5/5C/5D. B calculated compliant. C wrong derate. D radial confusion. Practical: RCBO20A A Type. WC 395.",
+      "bsref": "Table 4D5"
+    },
+    {
+      "id": 2,
+      "question": "Steel conduit containing single-core cables carrying AC current requires what special arrangement to avoid circulating currents? M4.6",
+      "options": [
+        "A: All phases + neutral in same conduit",
+        "B: Separate conduit per phase",
+        "C: PVC sleeve insulation",
+        "D: DC only"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Single-core AC in steel conduit cause eddy heating; all cores together cancel flux M4.6 file3 522.8.9 Note 2. B worst. C partial. D no heat. Practical: Non-magnetic conduit or trefoil. WC 400.",
+      "bsref": "522.8.9"
+    },
+    {
+      "id": 3,
+      "question": "Bathroom heated towel rail circuit 2kW (8.7A) 1.5mm\u00b2 Method C. RCD protected. Maximum cable length for 3% VD? M4.8",
+      "options": [
+        "A: 85m (mV=7.3 \u00d78.7\u00d7L/1000=3%\u00d7230)",
+        "B: 45m",
+        "C: 170m",
+        "D: No VD limit"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: VD%=mV\u00d7Ib\u00d7L/1000V =3% limit lighting; L=(30\u00d7230)/(7.3\u00d78.7)=85m M4.8 file3 T4D4. B power limit. C double. D required. Practical: FCU thermostat. WC 405.",
+      "bsref": "525.3"
+    },
+    {
+      "id": 4,
+      "question": "Consumer unit mounted on escape route wall - what condition must be met? M4.7",
+      "options": [
+        "A: Does not protrude >75mm when door open",
+        "B: Fire enclosure mandatory",
+        "C: >2m high only",
+        "D: No access required"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: 513.1 escape route CU door open protrusion \u226475mm M4.7 file3. B not required. C access. D wrong. Practical: Slim profile RCBO. WC 410.",
+      "bsref": "513.1"
+    },
+    {
+      "id": 5,
+      "question": "Three 4mm\u00b2 cables grouped touching on perforated tray Method E derating Cg? M4.8",
+      "options": [
+        "A: 0.81",
+        "B: 0.90",
+        "C: 1.00",
+        "D: 0.71"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Tbl5E Cg=0.81 for 3 multicore cables touching perforated tray M4.8 file3. B 2 cables. C spaced. D 6 cables. Practical: Space or upsize. WC 415.",
+      "bsref": "Table 5E"
+    },
+    {
+      "id": 6,
+      "question": "External PIR light in coastal location - minimum IP rating and additional protection? M4.9",
+      "options": [
+        "A: IP44 + 30mA RCD",
+        "B: IP65 no RCD",
+        "C: IP44 surge only",
+        "D: IP20 sheltered"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: External luminaire IP44 min + RCD additional prot 526.5 M4.9 file3. B no prot. C wrong. D insuff. Practical: SS fixings salt. WC 420.",
+      "bsref": "526.5"
+    },
+    {
+      "id": 7,
+      "question": "PME bonding to 32mm steel water pipe - conductor mechanically protected how? M4.10",
+      "options": [
+        "A: Green/yellow PVC sheath or conduit",
+        "B: Bare copper",
+        "C: 25mm\u00b2 steel",
+        "D: Inside pipe"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: 544.1.2 bonding mechanically protected G/Y M4.10 file3. B damage. C wrong mat. D impossible. Practical: Accessible clamp. WC 425.",
+      "bsref": "544.1.2"
+    },
+    {
+      "id": 8,
+      "question": "Cable through fire door - intumescent seal thickness rating? M4.12",
+      "options": [
+        "A: Maintain door 30min FD30 rating",
+        "B: 25mm thick",
+        "C: IP only",
+        "D: No seal"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: 527.2.2 penetration = wall/door rating intumescent M4.12 file3. B typical. C water. D fail. Practical: Cert putty. WC 430.",
+      "bsref": "527.2.2"
+    },
+    {
+      "id": 9,
+      "question": "Underfloor heating timber floor max conductor temp? M4.13",
+      "options": [
+        "A: 90\u00b0C",
+        "B: 70\u00b0C",
+        "C: 110\u00b0C",
+        "D: 50\u00b0C surface"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: 427.3.2 conductor 90\u00b0C timber ok M4.13 file3. B conservative. C XLPE. D floor. Practical: Spacing calc. WC 435.",
+      "bsref": "427.3.2"
+    },
+    {
+      "id": 10,
+      "question": "As-fitted drawing requirements for extension adding garage circuit? M4.14",
+      "options": [
+        "A: Updated schedules showing new circuit details",
+        "B: No update domestic",
+        "C: Full schematic",
+        "D: Photos only"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: 514.9.2 modifications update schedules M4.14 file3. B EICR fail. C overkill. D supplement. Practical: Laminated A3. WC 440.",
+      "bsref": "514.9.2"
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "quiz": "M6 Earthing Quiz - Level 2 (Detailed)",
+  "source": "file69 file77 syllabus",
+  "totalquestions": 10,
+  "date": "2026-04-12",
+  "instructions": "MCQ Choose ABCD. Answers are distributed across different option positions. Explanations are detailed and include why the correct answer is correct and why the other options are incorrect.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is the normal formula used to estimate earth fault current from loop impedance?",
+      "options": [
+        "A: I = U0 / Zs",
+        "B: I = Zs / U0",
+        "C: I = R1 + R2",
+        "D: I = U0 x Zs"
+      ],
+      "correctindex": 0,
+      "explanation": "The correct answer is A because fault current is calculated as the nominal line voltage to earth divided by the earth fault loop impedance [file:69][file:77]. B reverses the relationship. C is only part of the loop resistance, not the current formula. D multiplies instead of dividing and is incorrect. This calculation is used to decide whether protective devices will disconnect quickly enough [file:69].",
+      "bsref": "M6.2"
+    },
+    {
+      "id": 2,
+      "question": "Why is an earth electrode often installed in a pit below ground level?",
+      "options": [
+        "A: To increase cable colour coding",
+        "B: To prevent ground-level voltage gradients and protect the connection",
+        "C: To make the circuit easier to overload",
+        "D: To replace the need for bonding"
+      ],
+      "correctindex": 1,
+      "explanation": "The correct answer is B because placing the electrode in a pit reduces dangerous surface voltage gradients and helps protect the connection from corrosion and mechanical damage [file:69][file:77]. A and C are unrelated. D is wrong because bonding still has a separate safety function. The text specifically notes the pit arrangement as a way of avoiding voltages at ground level [file:69].",
+      "bsref": "M6.1"
+    },
+    {
+      "id": 3,
+      "question": "In the formula Zs = Ze + R1 + R2, what does R2 represent?",
+      "options": [
+        "A: Resistance of the neutral conductor",
+        "B: Resistance of the earth electrode only",
+        "C: Resistance of the protective conductor",
+        "D: Resistance of the load"
+      ],
+      "correctindex": 2,
+      "explanation": "The correct answer is C because R2 is the resistance of the circuit protective conductor, which is part of the fault loop back to the source [file:69][file:77]. A is wrong because the neutral is not what R2 refers to in this formula. B is only one part of some TT return paths and does not define R2. D is not part of the earth-fault loop calculation. The book explicitly defines the components of Zs this way [file:69].",
+      "bsref": "M6.2"
+    },
+    {
+      "id": 4,
+      "question": "Which disconnection time is associated with a 20 A final circuit on a TN system?",
+      "options": [
+        "A: 5 s",
+        "B: 0.2 s",
+        "C: 1 s",
+        "D: 0.4 s"
+      ],
+      "correctindex": 3,
+      "explanation": "The correct answer is D because final circuits on TN systems up to the usual socket-outlet range are required to disconnect in 0.4 s [file:69][file:77]. A is the distribution-circuit time or for higher-rated circuits, not this case. B and C are TT-system times, not TN final-circuit times. This timing is central to shock-risk protection [file:69].",
+      "bsref": "Table 41.1"
+    },
+    {
+      "id": 5,
+      "question": "What is the correct method for establishing the external loop impedance Ze on an existing installation?",
+      "options": [
+        "A: Measure with a line-to-earth loop tester at the intake position",
+        "B: Read it from the lamp circuit schedule",
+        "C: Estimate it from the socket outlet colour",
+        "D: Use the overload current of the nearest breaker"
+      ],
+      "correctindex": 0,
+      "explanation": "The correct answer is A because Ze is measured at the intake position on the supply side using a line-to-earth loop impedance tester, with the installation bonding arranged as required [file:69][file:77]. B is unrelated. C is meaningless for this purpose. D is not how Ze is determined. The text also notes that all main protective bonding must be in place for the loop test [file:69].",
+      "bsref": "M6.2"
+    },
+    {
+      "id": 6,
+      "question": "Which RCD rating is generally used for additional protection in many final circuits?",
+      "options": [
+        "A: 300 mA",
+        "B: 500 mA",
+        "C: 100 mA",
+        "D: 30 mA"
+      ],
+      "correctindex": 3,
+      "explanation": "The correct answer is D because additional protection is provided by RCDs with a rated residual current not exceeding 30 mA [file:69][file:77]. A, B, and C are used for other applications such as fire risk reduction, temporary supplies, or higher-rated circuits. For shock protection on ordinary final circuits, 30 mA is the expected answer [file:69].",
+      "bsref": "M6.5"
+    },
+    {
+      "id": 7,
+      "question": "What happens in a healthy RCD circuit under normal load?",
+      "options": [
+        "A: Line and neutral currents are unequal and trip the device",
+        "B: The neutral current is ignored completely",
+        "C: The magnetic effects of line and neutral cancel out",
+        "D: The device trips whenever any appliance is switched on"
+      ],
+      "correctindex": 2,
+      "explanation": "The correct answer is C because in normal operation the same current flows out on the line and back on the neutral, so the magnetic effects cancel and the device remains set [file:69][file:77]. A describes a fault condition, not a healthy circuit. B is incorrect because the neutral path is essential to the RCD principle. D is not true because normal switching loads do not trip a healthy RCD [file:69].",
+      "bsref": "M6.5"
+    },
+    {
+      "id": 8,
+      "question": "Why should supplementary bonding conductors be used only when necessary?",
+      "options": [
+        "A: Because they are always forbidden",
+        "B: Because they are only needed where disconnection times cannot be met or in special locations",
+        "C: Because they replace main earthing conductors",
+        "D: Because they are used to increase load current"
+      ],
+      "correctindex": 1,
+      "explanation": "The correct answer is B because supplementary bonding is only required when automatic disconnection cannot meet the required time, or in special locations such as bathrooms and similar environments [file:69][file:77]. A is false because the regulations do allow it. C is wrong because supplementary bonding does not replace main earthing. D is unrelated to its safety purpose. The text stresses that bonding extent depends on the risk and the location [file:69].",
+      "bsref": "415.2"
+    },
+    {
+      "id": 9,
+      "question": "What is the minimum cross-sectional area commonly given for supplementary bonding if it is mechanically protected?",
+      "options": [
+        "A: 2.5 mm2",
+        "B: 1.0 mm2",
+        "C: 4.0 mm2",
+        "D: 10 mm2"
+      ],
+      "correctindex": 0,
+      "explanation": "The correct answer is A because the text states that supplementary bonding conductors are subject to a minimum of 2.5 mm2 if mechanically protected [file:69][file:77]. B is too small. C is a common minimum where mechanical protection is not assured, but it is not the protected minimum. D is far larger than necessary in the general case. The answer depends on whether mechanical protection is provided [file:69].",
+      "bsref": "544.1"
+    },
+    {
+      "id": 10,
+      "question": "What is the main purpose of equipotential bonding in a building?",
+      "options": [
+        "A: To keep exposed and extraneous metalwork at a similar potential",
+        "B: To make all metalwork live",
+        "C: To reduce the number of consumer units",
+        "D: To make the supply voltage higher"
+      ],
+      "correctindex": 0,
+      "explanation": "The correct answer is A because equipotential bonding connects accessible metal parts so they remain at substantially the same potential, reducing touch voltage risk [file:69][file:77]. B is the opposite of the required safety effect. C and D are unrelated to the function of bonding. The source text repeatedly describes bonding as the creation of an equipotential zone [file:69].",
+      "bsref": "M6.1"
+    }
+  ]
+}

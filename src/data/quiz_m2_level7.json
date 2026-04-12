@@ -1,0 +1,139 @@
+{
+  "quiz": "M2 Technology Quiz - Level 7 (Harder than Level 6)",
+  "source": "10-Week Study Plan file85 Syllabus file3 BS7671 file1file2",
+  "totalquestions": 10,
+  "date": "2026-04-04",
+  "instructions": "MCQ Choose ABCD. Explanations explain WHY correct, calcs, apps, refs.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "4-tier RCD 3A G/2s - 1A S/1s - 300mA/500ms - 30mA A full discrim verify? M2.24",
+      "options": [
+        "A: Yes cascaded Imax/time full chain",
+        "B: Tier2 fail gap",
+        "C: All instant",
+        "D: Single top"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Each Imax > sub In *5 + time gap BS T12/13 verify M2.24 file3. Ex: 0.8A Tier4 only. Practical: Tower block. WC 295.",
+      "bsref": "531.3.2"
+    },
+    {
+      "id": 2,
+      "question": "Transformer HV HRC 200A LV ACB 2000A discrim cut-out kA? M2.28",
+      "options": [
+        "A: HRC pre-arc limit LV 40kA withstand",
+        "B: ACB full HV",
+        "C: Asymmetric DC",
+        "D: Thermal only"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: HV HRC ultra-rapid LV ACB short-time discrim M2.28 file3 BS2692 EN60947 TCC file1. Ex: 150kA sys HRC 0.5ms. Practical: Dist xfmr. WC 310.",
+      "bsref": "536.1"
+    },
+    {
+      "id": 3,
+      "question": "BS3036 semi 25A trunk 4mm\u00b2 Ca50=0.71 full derate Iz? M2.26",
+      "options": [
+        "A: 0.725*34*0.71=17.5A <25 FAIL",
+        "B: 25A ok",
+        "C: 34A",
+        "D: MCB 40A"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Iz34 Ca0.71=24.14 ff0.725=17.5<25 overload risk M2.26 file3 App3 T4D file1. Practical: U/S rewire MCB. WC 300.",
+      "bsref": "435.1"
+    },
+    {
+      "id": 4,
+      "question": "Ex op is optical fibre IP68 no spark hazardous? M2.26",
+      "options": [
+        "A: Non-arcing light only safe",
+        "B: Ex d needed",
+        "C: Ex e",
+        "D: Spark risk"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Ex op fibre no elec spark arc-proof HazLoc M2.26 file3 IEC60079-28 file1. Practical: Petrochem data. WC 315.",
+      "bsref": "522.3"
+    },
+    {
+      "id": 5,
+      "question": "Data ctr UPS ATS 1600A 100kA 5s back-up rating? M2.28",
+      "options": [
+        "A: Full discrim UPS fault clear time",
+        "B: 100kA instant",
+        "C: DC UPS",
+        "D: Bypass only"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: ATS withstand UPS max SC discrim M2.28 file3 EN60947 file1. Practical: Tier4 redundant. WC 325.",
+      "bsref": "536.1"
+    },
+    {
+      "id": 6,
+      "question": "Optical CT 11kV 1000A/1A fibre err <0.1%? M2.23",
+      "options": [
+        "A: Yes no sat linear wide band",
+        "B: Hall DC only",
+        "C: Burden issue",
+        "D: AC HV"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Fibre optic CT laser no core sat err0.1% DC/AC M2.23 file3 IEC61850 file1. Practical: Substat digital. WC 290.",
+      "bsref": "Appendix 3"
+    },
+    {
+      "id": 7,
+      "question": "Touch voltage derate parallel runs AC balance? M2.25",
+      "options": [
+        "A: Reduce touch V even current share",
+        "B: Increase",
+        "C: DC same",
+        "D: Single only"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Multi-run balance I reduce \u0394V touch heat M2.25 file3 App4(14) file1. Practical: Parallel SWA. WC 335.",
+      "bsref": "522.1"
+    },
+    {
+      "id": 8,
+      "question": "T1 T2 T3 cascade Ufront Ucp full protect? M2.26",
+      "options": [
+        "A: T1 heavy T2 med T3 equip <1m each",
+        "B: Single T2",
+        "C: T3 main",
+        "D: No T1"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: 3-stage front/voltage wave coord M2.26 file3 EN61643-22 file1. Practical: Hospital. WC 320.",
+      "bsref": "534.4"
+    },
+    {
+      "id": 9,
+      "question": "Harmonic voltage Uthd 8% 230V sys comp? M2.27",
+      "options": [
+        "A: G5.5/EREC G99 limit",
+        "B: Flicker only",
+        "C: UV steady",
+        "D: PF"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: THDu<8% planning levels G5.5 M2.27 file3. Practical: PV inverter comp. WC 345.",
+      "bsref": "445.1"
+    },
+    {
+      "id": 10,
+      "question": "RCMU continuous monitor IT sys 6mA alarm? M2.24",
+      "options": [
+        "A: Yes locate 1st fault no trip",
+        "B: RCD trip",
+        "C: Fire 300mA",
+        "D: DC"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: RCM IT 1st fault alarm <30mA M2.24 file3 IEC61557-8 file1. Practical: Theatre med. WC 355.",
+      "bsref": "411.3.3"
+    }
+  ]
+}

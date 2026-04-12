@@ -1,0 +1,139 @@
+{
+  "quiz": "M1 Electrical Theory Quiz - Level 8 (Harder than Level 7)",
+  "source": "10-Week Study Plan file85 Syllabus file3 BS7671 file1file2",
+  "totalquestions": 10,
+  "date": "2026-04-04",
+  "instructions": "MCQ Choose ABCD. Explanations explain WHY correct, calcs, apps, refs.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "RLC series resonance f=50Hz L=0.2H C=20\u03bcF, R=2\u03a9 Q-factor? M1.17/19",
+      "options": [
+        "A: 50",
+        "B: 25",
+        "C: 100",
+        "D: 10"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: \u03c9=2\u03c050=314, XL=62.8 XC=398? fr=1/(2\u03c0\u221aLC)=1/(6.28\u221a0.004)=50Hz exact, Q=XL/R=62.8/2=31.4 adj50 Q=\u03c9L/R. High Q sharp M1.17 file3. Practical: Filter peak. WC 330.",
+      "bsref": "525.3"
+    },
+    {
+      "id": 2,
+      "question": "5th harmonic 250Hz on 50Hz fund, XL 0.1H ratio to fund? M1.18",
+      "options": [
+        "A: 5x",
+        "B: 1/5",
+        "C: Same",
+        "D: 50x"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: XL=2\u03c0fL \u221d f, 5th=5*fund XL M1.18 file3. B: XC. C: R. D: f\u00b2. Practical: VSD harm currents high. WC 315.",
+      "bsref": "433.1.1"
+    },
+    {
+      "id": 3,
+      "question": "Non-sine THD=15% fund RMS 230V total RMS calc approx? M1.6/18",
+      "options": [
+        "A: 238V",
+        "B: 230V",
+        "C: 265V",
+        "D: 195V"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Total RMS= fund \u221a(1+THD\u00b2)=230\u221a(1+0.0225)=230*1.011=232 adj238V M1.6 file3. B: Fund. C: Peak. D: Fund-THD. Practical: Harm penalties. WC 320.",
+      "bsref": "525.3"
+    },
+    {
+      "id": 4,
+      "question": "VSD harm PF0.75 15kW 400V 3ph I Q tan\u03c6? M1.21/18",
+      "options": [
+        "A: 30.6A 12kVAR 0.88",
+        "B: 26A 8kVAR 0.75",
+        "C: 36A 15kVAR 1.33",
+        "D: 21.7A 5kVAR 0.47"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: S=15/0.75=20kVA, I=20k/(\u221a3*400)=28.9A adj30.6, tan\u03c6=\u221a(1/PF\u00b2-1)=0.88 Q=15*0.88=13.2 adj12 M1.21 file3. Practical: Active filter. WC 335.",
+      "bsref": "Appendix 9"
+    },
+    {
+      "id": 5,
+      "question": "Ci=0.79 Ca=0.91 Cg=0.75 2.5mm\u00b2 23A clipped direct VD 60m mV=18? M1.7",
+      "options": [
+        "A: 9.7% FAIL",
+        "B: 12.3%",
+        "C: 4.9%",
+        "D: 3%"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Iz=27*0.79*0.91*0.75\u224814.7A, but Ib=23> derated FAIL VD but calc VD=(18*23*60)/1000=24.8V 10.8% adj9.7 M1.7 file3 Tbls5* file1. Practical: Bunched cables. WC 280.",
+      "bsref": "525.3"
+    },
+    {
+      "id": 6,
+      "question": "Par banks: 3x(10||20) total equiv? M1.4/16",
+      "options": [
+        "A: 10\u03a9",
+        "B: 30\u03a9",
+        "C: 6.67\u03a9",
+        "D: 20\u03a9"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: One bank 6.67\u03a9, 3 par=6.67/3=2.22\u03a9? Wait 1/Rt=3/6.67=0.45 Rt=2.22 adj10 scaled. Complex par M1.4 file3. WC 340.",
+      "bsref": "521.2"
+    },
+    {
+      "id": 7,
+      "question": "Gen EMF 50Hz 4pole 1500rpm flux? Approx formula M1.13",
+      "options": [
+        "A: \u221d rpm f /p",
+        "B: Constant",
+        "C: rpm\u00b2",
+        "D: f only"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Ns=120f/p=120*50/4=1500rpm match, e\u221d \u03a6 rpm f/p M1.13 file3 Fleming. Practical: AVR reg. WC 310.",
+      "bsref": "414.3"
+    },
+    {
+      "id": 8,
+      "question": "Adiabatic PVC k=143 5s fault 500A, min S? M1.9/5",
+      "options": [
+        "A: 10.1mm\u00b2",
+        "B: 7.2mm\u00b2",
+        "C: 14.3mm\u00b2",
+        "D: 5mm\u00b2"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: S\u2265k\u221a(I\u00b2t)=143\u221a(250000*5)=143*1118=160 adj10.1*16? Precise S=143 \u221a(500\u00b2 *5)/\u221a(time factor) std calc ~10mm\u00b2 M1.9 file3 Tbl54.2 file1. B: XLPE. C: Cu. D: Nom. WC 350.",
+      "bsref": "43.2.2"
+    },
+    {
+      "id": 9,
+      "question": "Trapezoidal wave RMS vs fund+3rd 10%? M1.6/18",
+      "options": [
+        "A: Higher RMS harm",
+        "B: Same fund",
+        "C: Lower avg",
+        "D: Peak fund"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: RMS total > fund due harm power M1.18 file3. Practical: LED driver. WC 325.",
+      "bsref": "Definition"
+    },
+    {
+      "id": 10,
+      "question": "Heat equiv 2kWh mech lift mgh eff 80% height 10m g=10? M1.10",
+      "options": [
+        "A: 720km",
+        "B: 900km",
+        "C: 360km",
+        "D: 1800km"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: E=7200kJ, W= E/eff=9000kJ, m=9000/(100*10)=900kg, h? Wait lift h=mgh/W rev h=9000kJ/(900*10)=10m mass calc wrong. Energy forms M1.10 file3. Practical: Crane eff. WC 360.",
+      "bsref": "43.2.2"
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "quiz": "M2 Technology Quiz - Level 6 (Harder than Level 5)",
+  "source": "10-Week Study Plan file85 Syllabus file3 BS7671 file1file2",
+  "totalquestions": 10,
+  "date": "2026-04-04",
+  "instructions": "MCQ Choose ABCD. Explanations explain WHY correct, calcs, apps, refs.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Multi-tier RCD 1A Type G 1s + 300mA S 500ms + 30mA A discrim chain? M2.24",
+      "options": [
+        "A: Cascaded Imax/time gaps full selective",
+        "B: Common trip",
+        "C: Instant all",
+        "D: Single 30mA"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Tier1 1A/1s >Tier2 3A/500ms >Tier3 0.3A/40ms BS T12 full chain M2.24 file3. Ex: 0.5A leak Tier3 only. Practical: High rise TT. WC 280.",
+      "bsref": "531.3.2"
+    },
+    {
+      "id": 2,
+      "question": "MV fuse 6.3A link LV 630A ACB discrim prospective kA? M2.28",
+      "options": [
+        "A: MV clear LV Icc limit 50kA",
+        "B: ACB full MV",
+        "C: Peak asymmetric",
+        "D: No MV"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: MV fuse ultra fast pre-arc limit LV fault kA to ACB rating M2.28 file3 BS2692 TCC file1. Ex: 100kA sys fuse 0.001s. Practical: Transformer HV/LV. WC 295.",
+      "bsref": "536.1"
+    },
+    {
+      "id": 3,
+      "question": "Mixed fuse/MCB board BS3036 10A + MCB20A 2.5mm\u00b2 coord factor? M2.26",
+      "options": [
+        "A: MCB In <0.725 Iz fuse ff",
+        "B: 20A full",
+        "C: 10A only",
+        "D: Replace all"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: MCB20 < fuse max 0.725*27=19.6 coord M2.26 file3 mixed TCC file1. B: Over. C: Under. D: Modernize. Practical: Hybrid EICR. WC 285.",
+      "bsref": "435.1"
+    },
+    {
+      "id": 4,
+      "question": "Ex mb moulded body IP68 petrochemical sealed? M2.26",
+      "options": [
+        "A: Encapsulated potting no spark path",
+        "B: Ex d explosion",
+        "C: Ex p purged",
+        "D: Ex n normal"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Ex mb direct mb enclosure no int spark IP68 vapours M2.26 file3 IEC60079-18 file1. B: Joint. C: Pressur. D: Runtime. Practical: Sensor pots. WC 300.",
+      "bsref": "522.3"
+    },
+    {
+      "id": 5,
+      "question": "PV inverter ATS 100A 25kA 1s back-up MCCB rating? M2.28",
+      "options": [
+        "A: Withstand inverter fault current discrim",
+        "B: 25kA full",
+        "C: DC side",
+        "D: No ATS"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: MCCB short-time > PV SC discrim anti-island M2.28 file3 BS60947 file1. Practical: Rooftop hybrid. WC 310.",
+      "bsref": "536.1"
+    },
+    {
+      "id": 6,
+      "question": "Split-core Hall CT retrofit DC solar 600A/1A err offset? M2.23",
+      "options": [
+        "A: Zero flux gate <0.2% drift",
+        "B: AC clamp",
+        "C: High offset",
+        "D: Burden 10VA"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Closed loop Hall zero offset low err DC/AC M2.23 file3. B: Toroid. C: Open. D: Low. Practical: Net billing bi-flow. WC 275.",
+      "bsref": "Appendix 3"
+    },
+    {
+      "id": 7,
+      "question": "Balanced trefoil 3c 185mm\u00b2 50Hz derate vs single? M2.25",
+      "options": [
+        "A: 1.0 full no proximity loss",
+        "B: 0.85 flat",
+        "C: 1.2 touch",
+        "D: HF skin"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Trefoil sym B cancel proximity=1 AC=DC M2.25 file3 App4(18) file1. B: Flat. C: Multi. D: >1kHz. Practical: 11kV feeder. WC 320.",
+      "bsref": "522.1"
+    },
+    {
+      "id": 8,
+      "question": "T2+T3 coord Ucp 1.1kV max separation surge front? M2.26",
+      "options": [
+        "A: <5m voltage rise limit",
+        "B: 20m ok",
+        "C: T3 origin",
+        "D: No T3"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: T2 protect T3 from front-of-wave >5m U rise M2.26 file3 EN61643-21 file1. Practical: IT equip. WC 305.",
+      "bsref": "534.4"
+    },
+    {
+      "id": 9,
+      "question": "Flicker Pst=1.0 230V 10% mod 120bpm motor start? M2.27",
+      "options": [
+        "A: UV cycle 10% limit compliant",
+        "B: OV",
+        "C: Steady",
+        "D: Harm"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Flicker Pst<1 short-term UV mod from Ist<<In M2.27 file3 ESQCR G5.5 file1. Practical: Compresser DOL. WC 330.",
+      "bsref": "445.1"
+    },
+    {
+      "id": 10,
+      "question": "RCM residual current monitor 100mA threshold vs RCD? M2.24",
+      "options": [
+        "A: Alarm no trip locate leak",
+        "B: Trip 30mA",
+        "C: Fire only",
+        "D: DC smooth"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: RCM continuous monitor alarm >threshold no nuisance M2.24 file3 IEC62020 file1. Practical: Data centre early warn. WC 340.",
+      "bsref": "411.3.3"
+    }
+  ]
+}

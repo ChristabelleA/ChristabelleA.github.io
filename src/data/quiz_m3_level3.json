@@ -1,0 +1,139 @@
+{
+  "quiz": "M3 Health & Safety Quiz - Level 3 (Harder than Level 2)",
+  "source": "10-Week Study Plan file85 Syllabus file3 BS7671 file1file2",
+  "totalquestions": 10,
+  "date": "2026-04-04",
+  "instructions": "MCQ Choose ABCD. Explanations explain WHY correct, calcs, apps, refs.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Hand-hand path R=1000\u03a9 wet 230V I vs hand-foot 1500\u03a9? M3.30",
+      "options": [
+        "A: 230mA hand-hand >153mA hand-foot both VF",
+        "B: Hand-foot safer lower I",
+        "C: 50mA threshold same",
+        "D: Dry 1k\u03a9 safer"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: I=V/R hand-hand 230mA worst cardiac path, hand-foot 153mA still lethal path fraction M3.30 file3 IEC60479. B wrong shorter path higher risk. C threshold but current matters. D dry higher R lower I. Practical: RCD essential wet work. WC 255.",
+      "bsref": "411.5.1"
+    },
+    {
+      "id": 2,
+      "question": "RCD non-trip 10mA chronic leak domestic action? M3.30",
+      "options": [
+        "A: Investigate insulation fault before nuisance",
+        "B: Ignore <In",
+        "C: Replace RCD",
+        "D: Add upstream"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: 10mA persistent leak indicates insulation degradation fire/shock risk test IR M3.30 file3. B dangerous. C wrong cause. D mask. Practical: PIR log megger faults. WC 260.",
+      "bsref": "531.3.2"
+    },
+    {
+      "id": 3,
+      "question": "Burn degree elec contact 415V 0.2s current path? M3.31",
+      "options": [
+        "A: 2nd/3rd deep tissue no exit visible",
+        "B: 1st superficial",
+        "C: No burn <1s",
+        "D: Exit always"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: High V short t internal burns heart/muscle no skin mark M3.31 file3. B low I. C wrong. D low V. Practical: Sterile dressing hospital check. WC 265.",
+      "bsref": "514.13"
+    },
+    {
+      "id": 4,
+      "question": "Arc flash boundary 480V 20kA 0.2s incident E cal distance? M3.32",
+      "options": [
+        "A: ~1.2m NFPA cat2 boundary",
+        "B: 0m no PPE",
+        "C: 3m cat4",
+        "D: Flash suit always"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Earc=(4.184 V I t ^0.5)/DB\u00b2 approx NFPA tables cat2 1.2m M3.32 file3. B deadly. C higher. D overkill. Practical: Label DB boundary FR PPE. WC 275.",
+      "bsref": "421.1.1"
+    },
+    {
+      "id": 5,
+      "question": "Scaff tower 5m work height safe platform extension? M3.29",
+      "options": [
+        "A: Guardrail toeboard outriggers",
+        "B: Ladder tie only",
+        "C: No guard <6m",
+        "D: Harness platform"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Full edge prot toeboard 150mm outriggers stability M3.29 file3. B access. C wrong. D additional. Practical: Inspect tag weekly. WC 280.",
+      "bsref": "132.14"
+    },
+    {
+      "id": 6,
+      "question": "Fire class E live elec max voltage extinguisher safe? M3.36",
+      "options": [
+        "A: 1000V AC non-conductive CO2",
+        "B: Any water 230V",
+        "C: Foam 1000V",
+        "D: Powder live only"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Class E rated non-cond up 1kV CO2/dry powder M3.36 file3. B shock. C cond. D residue. Practical: Evac first isol if safe. WC 285.",
+      "bsref": "561.7"
+    },
+    {
+      "id": 7,
+      "question": "Permit to work live LV justified by RA? M3.33",
+      "options": [
+        "A: No safer method voltage too high risk",
+        "B: Always OK",
+        "C: Dead only",
+        "D: One hand rule"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: PTW live only if dead impossible AND RA acceptable M3.33 file3 EAWR132. B no. C pref. D insufficient. Practical: Senior auth enhanced PPE. WC 290.",
+      "bsref": "132.1"
+    },
+    {
+      "id": 8,
+      "question": "HCl from PVC 700\u00b0C fire pH effect lung? M3.37",
+      "options": [
+        "A: Corrosive acid gas pH<2 spasm oedema",
+        "B: Basic alkali",
+        "C: Neutral",
+        "D: CO only"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: HCl acidic dissolves lung tissue pulmonary oedema M3.37 file3. B wrong. C no. D additional. Practical: SCBA MICC low smoke. WC 300.",
+      "bsref": "523.9"
+    },
+    {
+      "id": 9,
+      "question": "Arc flash FR clothing ATPV 12cal/cm\u00b2 cat? M3.29",
+      "options": [
+        "A: Cat 2 limited energy",
+        "B: Cat 1",
+        "C: Cat 3 unlimited",
+        "D: Cat 0 cotton"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: NFPA cat2 8-25cal ATPV 12 matches M3.29 file3. B 4cal. C 25+. D no. Practical: Face shield balaclava. WC 305.",
+      "bsref": "514.10"
+    },
+    {
+      "id": 10,
+      "question": "Near miss ladder slip RA control measure hierarchy? M3.29",
+      "options": [
+        "A: Eliminate 3-point contact training inspect",
+        "B: PPE gloves only",
+        "C: Ignore single",
+        "D: Warning sign"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Hierarchy elim/sub/eng/PPE after near-miss review M3.29 file3. B last. C repeat. D eng. Practical: Weekly ladder log. WC 315.",
+      "bsref": "132.14"
+    }
+  ]
+}

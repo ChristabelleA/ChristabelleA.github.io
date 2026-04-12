@@ -1,0 +1,139 @@
+{
+  "quiz": "M2 Technology Quiz - Level 9 (Harder than Level 8)",
+  "source": "10-Week Study Plan file85 Syllabus file3 BS7671 file1file2",
+  "totalquestions": 10,
+  "date": "2026-04-04",
+  "instructions": "MCQ Choose ABCD. Explanations explain WHY correct, calcs, apps, refs.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Complex RCD tree 6-tier factory 10A/10s to 10mA discrim full verify? M2.24",
+      "options": [
+        "A: Yes multi Imax/time/ selectivity tables",
+        "B: Impossible gaps",
+        "C: Top heavy trip",
+        "D: Single 30mA"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Tiered G/S/F/A Imax logarithmic time BS advanced T14 M2.24 file3. Ex: 50mA bottom only. Practical: Process plant. WC 350.",
+      "bsref": "531.3.2"
+    },
+    {
+      "id": 2,
+      "question": "33kV ring HRC LV RMU 4000A discrim pre-energy withstand? M2.28",
+      "options": [
+        "A: HV striker limit LV 100kA 1s",
+        "B: RMU full HV",
+        "C: DC component",
+        "D: No ring"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: MV striker fuse LV RMU short-time discrim M2.28 file3 IEC282 BS EN TCC file1. Ex: 200kA MV 0.05ms. Practical: Urban ring. WC 365.",
+      "bsref": "536.1"
+    },
+    {
+      "id": 3,
+      "question": "BS3036 40A industrial 6mm\u00b2 Ca40=0.63 Cg3=0.8 full Iz derate? M2.26",
+      "options": [
+        "A: 0.725*48*0.63*0.8=17.7A <40 FAIL",
+        "B: 40A ok",
+        "C: 48A",
+        "D: MCB 63A"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Multi derate Iz48 Ca0.63=30.24 Cg0.8=24.2 ff0.725=17.6<40 U/S M2.26 file3 App3 T4* file1. Practical: Factory EICR uprate. WC 355.",
+      "bsref": "435.1"
+    },
+    {
+      "id": 4,
+      "question": "Ex ic energy limited EPL Gb cat2 IP67? M2.26",
+      "options": [
+        "A: EPL<1.6mJ no ignition prob",
+        "B: Ex d flameproof",
+        "C: Ex ia 2fault",
+        "D: Ex m"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Ex ic EPL low energy runtime safe EPL Gb zone1 M2.26 file3 IEC60079-15 file1. Practical: Wireless sensor. WC 370.",
+      "bsref": "522.3"
+    },
+    {
+      "id": 5,
+      "question": "Wind farm ATS 2500A 150kA 20s discrim turbine inverter? M2.28",
+      "options": [
+        "A: Full turbine SC ATS clear time",
+        "B: 150kA full",
+        "C: DC HVDC",
+        "D: No ATS"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: ATS withstand wind SC discrim grid code M2.28 file3. Practical: Offshore. WC 385.",
+      "bsref": "536.1"
+    },
+    {
+      "id": 6,
+      "question": "Digital LPVT 132kV 100V out MU 0.05s err? M2.23",
+      "options": [
+        "A: Yes optic voltage no CT burden",
+        "B: CCVT cap",
+        "C: PT transfo",
+        "D: 1% class"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: LPVT low power voltage trans 0.05s IEC61869 M2.23 file3. Practical: HV sub digital. WC 340.",
+      "bsref": "Appendix 3"
+    },
+    {
+      "id": 7,
+      "question": "3ph unbalanced parallel derate max I run? M2.25",
+      "options": [
+        "A: Derate to mean + derating factor",
+        "B: DC equal",
+        "C: Trefoil balance",
+        "D: Ignore 3ph"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Unbal max I derate all runs to mean + factor M2.25 file3 App4(16) file1. Practical: Phase uneven load. WC 395.",
+      "bsref": "522.1"
+    },
+    {
+      "id": 8,
+      "question": "Surge PDN T1-T2-T3 telecom Uoc<600V N-G? M2.26",
+      "options": [
+        "A: Yes multi-stage NPE balanced",
+        "B: Single T2",
+        "C: T3 telecom only",
+        "D: No N-G"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: PDN cascade telecom protect N-G L-G M2.26 file3 EN61643-21 file1. Practical: 5G tower. WC 360.",
+      "bsref": "534.4"
+    },
+    {
+      "id": 9,
+      "question": "G99 interharm THDu 11th<2% export limit PV>3.68kW? M2.27",
+      "options": [
+        "A: Yes individual harm levels",
+        "B: Pst flicker",
+        "C: Unbal N",
+        "D: DC inj 0.5%"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: G99 THD per harm <8% 11th<2% M2.27 file3. Practical: Large PV comp test. WC 390.",
+      "bsref": "445.1"
+    },
+    {
+      "id": 10,
+      "question": "SRCD switchable 13A socket auto/manual test? M2.24",
+      "options": [
+        "A: Portable socket integrated RCD test",
+        "B: Fixed CU",
+        "C: 5mA med",
+        "D: PRCD only"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: SRCD socket manual/auto test 13A high risk M2.24 file3 BS7288 file1. Practical: Constr extension lead. WC 400.",
+      "bsref": "411.3.3"
+    }
+  ]
+}

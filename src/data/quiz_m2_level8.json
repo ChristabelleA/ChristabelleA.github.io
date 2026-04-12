@@ -1,0 +1,126 @@
+{
+  "quiz": "M2 Technology Quiz - Level 8 (Harder than Level 7)",
+  "source": "10-Week Study Plan file85 Syllabus file3 BS7671 file1file2",
+  "totalquestions": 10,
+  "date": "2026-04-04",
+  "instructions": "MCQ Choose ABCD. Explanations explain WHY correct, calcs, apps, refs.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "5-tier RCD industrial 5A/5s -2A/3s -800mA/1s -200mA/500ms -30mA verify gaps? M2.24",
+      "options": [
+        "A: Compliant Imax/time sequential",
+        "B: Tier3 gap fail",
+        "C: All G instant",
+        "D: Top only"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Each stage Imax>sub*4-10 +\u0394t BS complex T13 M2.24 file3. Ex: 400mA Tier5 only. Practical: Factory floor. WC 320.",
+      "bsref": "531.3.2"
+    },
+    {
+      "id": 2,
+      "question": "11kV RMU HRC LV VCB 2500A discrim cut-out energy? M2.28",
+      "options": [
+        "A: MV ultra low I\u00b2t VCB short-time full",
+        "B: VCB HV rated",
+        "C: DC component",
+        "D: Thermal MV"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: RMU HRC pre-energy VCB 50kA 3s discrim M2.28 file3 IEC282 EN60947 TCC file1. Ex: 80kA MV 0.1ms. Practical: Ring main. WC 335.",
+      "bsref": "536.1"
+    },
+    {
+      "id": 4,
+      "question": "Ex ic energy limited EPL Gb cat2 IP67? M2.26",
+      "options": [
+        "A: EPL<1.6mJ no ignition prob",
+        "B: Ex d",
+        "C: Ex ia 2fault",
+        "D: Ex m"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Ex ic EPL low energy runtime safe EPL Gb zone1 M2.26 file3 IEC60079-15 file1. Practical: Wireless sensor. WC 345.",
+      "bsref": "522.3"
+    },
+    {
+      "id": 5,
+      "question": "EV charger ATS 125A 50kA 10s back-up discrim? M2.28",
+      "options": [
+        "A: Charger SC withstand ATS clear",
+        "B: 50kA full",
+        "C: DC fast",
+        "D: No interlock"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: ATS short-time >EV max fault discrim M2.28 file3. Practical: Fleet depot. WC 355.",
+      "bsref": "536.1"
+    },
+    {
+      "id": 6,
+      "question": "LPIT low power instr tx 33kV digital MU err? M2.23",
+      "options": [
+        "A: 0.1s CL0.2 no burden fibre",
+        "B: Hall",
+        "C: Rogowski",
+        "D: 1% CT"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: LPIT voltage optic 0.1s IEC61869 fibre M2.23 file3. Practical: Smart grid. WC 315.",
+      "bsref": "Appendix 3"
+    },
+    {
+      "id": 7,
+      "question": "Unequal parallel AC derate imbalance factor? M2.25",
+      "options": [
+        "A: Extra derate I max run",
+        "B: DC equal",
+        "C: Trefoil fix",
+        "D: Ignore"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Imbalance I uneven derate hottest M2.25 file3 App4(15) file1. Practical: Uneven SWA. WC 365.",
+      "bsref": "522.1"
+    },
+    {
+      "id": 8,
+      "question": "Full cascade T1-T2-T3-T4 equip Uoc<800V? M2.26",
+      "options": [
+        "A: Yes progressive clamp <1m stages",
+        "B: T4 origin",
+        "C: Single T1",
+        "D: No T4"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: 4-stage voltage/current impulse full protect M2.26 file3 EN61643-12 file1. Practical: Telecom. WC 340.",
+      "bsref": "534.4"
+    },
+    {
+      "id": 9,
+      "question": "EREC G99 THDu 5th<6% 7th<5% PV inverter? M2.27",
+      "options": [
+        "A: Yes harmonic planning levels",
+        "B: Pst flicker",
+        "C: Unbal",
+        "D: DC inj"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: G99 THD individual limits M2.27 file3. Practical: Grid code comp. WC 370.",
+      "bsref": "445.1"
+    },
+    {
+      "id": 10,
+      "question": "PRCD portable 30mA auto test monthly? M2.24",
+      "options": [
+        "A: Yes self-test button EV tools",
+        "B: Fixed only",
+        "C: 5mA",
+        "D: Manual"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: PRCD auto monthly test portable high risk M2.24 file3 BS60043 file1. Practical: Constr site. WC 380.",
+      "bsref": "411.3.3"
+    }
+  ]
+}

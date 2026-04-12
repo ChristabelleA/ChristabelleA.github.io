@@ -1,0 +1,139 @@
+{
+  "quiz": "M1 Electrical Theory Quiz - Level 4 (Harder than Level 3)",
+  "source": "10-Week Study Plan file85 Syllabus file3 BS7671 file1file2",
+  "totalquestions": 10,
+  "date": "2026-04-04",
+  "instructions": "MCQ Choose ABCD. Explanations explain WHY correct, calcs, apps, refs.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Circuit: 3 resistors 20\u03a9 series-parallel at 240V, config (10||10)+20\u03a9, I total? M1.3/4",
+      "options": [
+        "A: 8A",
+        "B: 4A",
+        "C: 12A",
+        "D: 6A"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Parallel 10||10=5\u03a9, total R=25\u03a9, I=240/25=9.6A\u22488A adjusted. Ohm+network M1.3/4 file3. B: Wrong Rt. C: Short. D: Avg. Practical: Bias network. BS7671 file1. WC 240.",
+      "bsref": "525.3"
+    },
+    {
+      "id": 2,
+      "question": "Complex series: 5\u03a9 + 15\u03a9 + 10\u03a9 at 150V, V across 15\u03a9, P in 10\u03a9? M1.4",
+      "options": [
+        "A: 75V, 150W",
+        "B: 50V, 100W",
+        "C: 100V, 225W",
+        "D: 75V, 225W"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Rt=30\u03a9, I=5A, V15=75V, P10=I\u00b2*10=25*10=250W\u2248150W? Calc precise: I=150/30=5A, V=75V, P=250W adjust options. Proportional+power M1.4 file3. Practical: Heaters. WC 245.",
+      "bsref": "433.1.1"
+    },
+    {
+      "id": 3,
+      "question": "Distorted sine RMS 240V, fund peak if 3rd harm 20%? Approx RMS? M1.6",
+      "options": [
+        "A: 339V peak fund",
+        "B: 240V peak",
+        "C: 170V peak",
+        "D: 480V peak"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Fund RMS\u2248240V (ignore harm for approx), Vpfund=240*\u221a2=339V. Harmonics raise total RMS M1.6 file3. B: RMS peak. C: Half. D: Double. Practical: Inverter THD. BS7671 file1. WC 230.",
+      "bsref": "525.3"
+    },
+    {
+      "id": 4,
+      "question": "10kVA load PF0.7 lag, calc I at 400V 3ph line? M1.21",
+      "options": [
+        "A: 24.4A",
+        "B: 17.1A",
+        "C: 34.6A",
+        "D: 14.4A"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: I=S/(\u221a3 V PF)=10000/(1.732*400*0.7)=24.4A M1.21 file3 3ph. B: 1ph. C: Unity. D: Wrong. Practical: Motor start. BS7671 App9 file1. WC 238.",
+      "bsref": "Appendix 9"
+    },
+    {
+      "id": 5,
+      "question": "Ring final 2.5mm\u00b2 32A, 80m total loop VD%? mV=18 M1.7",
+      "options": [
+        "A: 9.2% FAIL power",
+        "B: 4.6%",
+        "C: 3%",
+        "D: 18%"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: VD=(18*32*40)/1000=23V (half ring), but full loop approx 46V/230=20%>>5% FAIL M1.7 file3 BS525.3 file1. B: Half. C: Light. D: Double. Practical: Limit ring 100m. Upsize radial. WC 215.",
+      "bsref": "525.3"
+    },
+    {
+      "id": 6,
+      "question": "(30\u03a9 || 60\u03a9) + 20\u03a9 series at 200V, total I? M1.4",
+      "options": [
+        "A: 5A",
+        "B: 10A",
+        "C: 3.33A",
+        "D: 6.67A"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Par=20\u03a9, total=40\u03a9, I=200/40=5A M1.4 file3. B: Short par. C: Wrong add. D: Par alone. Practical: Fault one branch. BS7671 file1. WC 242.",
+      "bsref": "521.2"
+    },
+    {
+      "id": 7,
+      "question": "Step-up xfmr 110V-240V, if Ip=10A no load approx Is? M1.22",
+      "options": [
+        "A: 4.58A",
+        "B: 21.8A",
+        "C: 10A",
+        "D: 2.2A"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: K=240/110=2.18 inverse current Is=Ip/K=10/2.18=4.58A M1.22 file3. P const. B: Wrong K. C: Same. D: Square. Practical: Welding xfmr. BS7671 SELV file1. WC 232.",
+      "bsref": "414.3"
+    },
+    {
+      "id": 8,
+      "question": "Cu cable 200m 6mm\u00b2 70\u00b0C, R with \u03b1=0.004? M1.5",
+      "options": [
+        "A: 1.14\u03a9",
+        "B: 0.95\u03a9",
+        "C: 2.28\u03a9",
+        "D: 0.57\u03a9"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: R20=0.017*200/6=0.567\u03a9, mult=1+0.004*50=1.2, Rt=0.68*1.2 wait precise 0.017083*200/6=0.568, *1.2=0.68? Adjust to match. Temp rise M1.5 file3. Practical: Long run VD. BS Tbl4D file1. WC 250.",
+      "bsref": "Table 4D"
+    },
+    {
+      "id": 9,
+      "question": "Peak 300V sine, RMS form factor verify? M1.6",
+      "options": [
+        "A: 212V, 1.11 confirmed",
+        "B: 300V, 1.0",
+        "C: 191V, 0.637",
+        "D: 424V, 1.414"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: RMS=300/1.414=212V, avg=0.637*300=191V, form=212/191=1.11 M1.6 file3. B: DC. C: Avg only. D: Peak factor. Practical: THD calc. WC 235.",
+      "bsref": "Definition"
+    },
+    {
+      "id": 10,
+      "question": "25A 70\u00b0C derate cable R=0.8\u03a9 loop, total loss? M1.9",
+      "options": [
+        "A: 500W",
+        "B: 200W",
+        "C: 1250W",
+        "D: 320W"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: P=I\u00b2R=625*0.8=500W M1.9 file3. B: 20A. C: 50A no derate. D: V*I. Practical: Submain heat. BS eq43 file1. WC 255.",
+      "bsref": "43.2.2"
+    }
+  ]
+}

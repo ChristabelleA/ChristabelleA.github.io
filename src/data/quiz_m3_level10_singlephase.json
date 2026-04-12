@@ -1,0 +1,139 @@
+{
+  "quiz": "M3 Health & Safety Quiz - Level 10 (Hardest - Master Level) - Single Phase Focus",
+  "source": "10-Week Study Plan file85 Syllabus file3 BS7671 file1file2",
+  "totalquestions": 10,
+  "date": "2026-04-05",
+  "instructions": "MCQ Choose ABCD. Explanations explain WHY correct, calcs, apps, refs.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "230V domestic touch voltage through wet gloves R=600\u03a9 to earth, current and risk? M3.30",
+      "options": [
+        "A: 383mA extremely dangerous",
+        "B: 38.3mA let-go possible",
+        "C: 6mA safe",
+        "D: 600mA only burn"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: I=V/R=230/600=0.383A=383mA, far above ventricular fibrillation threshold and dangerous M3.30 file3. B is still hazardous and would require a much higher resistance. C is below likely shock perception. D is numerically wrong. Practical: wet gloves reduce protection; use isolation and RCDs, not PPE alone. WC 285.",
+      "bsref": "411.5.1"
+    },
+    {
+      "id": 2,
+      "question": "A 30mA RCD records 29mA leakage, nuisance trips on kettle start. Best explanation? M3.30",
+      "options": [
+        "A: Cumulative leakage plus inrush/EMI causing near-threshold operation",
+        "B: RCD is overloaded by power",
+        "C: It proves the circuit is safe",
+        "D: The meter is always wrong"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Near-threshold residual current combined with appliance EMI filters and switching transients can trigger nuisance trips, indicating the installation should be reviewed M3.30 file3. B confuses current and overload. C is unsafe because a trip does not guarantee good insulation. D is not a proper diagnosis. Practical: isolate appliances one by one and test insulation resistance. WC 280.",
+      "bsref": "531.3.2"
+    },
+    {
+      "id": 3,
+      "question": "A shock victim is unconscious but breathing after a socket fault. What is the best action sequence? M3.31",
+      "options": [
+        "A: Isolate, call emergency services, place in recovery position if safe, monitor",
+        "B: Give water and leave them",
+        "C: Start chest compressions immediately without checking breathing",
+        "D: Move them to the bathroom"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: After making the scene safe, a breathing unconscious casualty should be placed in the recovery position if safe and monitored until help arrives M3.31 file3. B and D are unsafe. C is only for unresponsive, not breathing casualties. Practical: assess burns and watch for delayed deterioration. WC 290.",
+      "bsref": "514.13"
+    },
+    {
+      "id": 4,
+      "question": "Single-phase consumer unit incident energy gives an estimated 6 cal/cm\u00b2 at 450mm. What PPE category is most suitable? M3.32",
+      "options": [
+        "A: Cat 2 arc-rated PPE",
+        "B: Cat 0 cotton clothing",
+        "C: Cat 1 only",
+        "D: No arc PPE required"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: 6 cal/cm\u00b2 exceeds basic workwear and fits within typical Category 2 arc-rated PPE ranges, so face protection and rated clothing are appropriate M3.32 file3. B and C are below the required protection level. D ignores the calculated hazard. Practical: use a label and boundary system before opening energised equipment. WC 300.",
+      "bsref": "421.1.1"
+    },
+    {
+      "id": 5,
+      "question": "A domestic ladder task is planned near an open consumer unit. What is the best control hierarchy action? M3.29",
+      "options": [
+        "A: Eliminate the ladder by using a podium or suitable access platform",
+        "B: Add more warning tape",
+        "C: Use thicker gloves",
+        "D: Ask someone to watch"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: The hierarchy of control prioritises elimination and substitution, so replacing a ladder with a more stable access platform is the safest improvement M3.29 file3. B, C, and D are weaker administrative or PPE controls. Practical: keep tools away from live parts and minimise work at height time. WC 295.",
+      "bsref": "132.14"
+    },
+    {
+      "id": 6,
+      "question": "For a live electrical panel fire, what is the best immediate extinguisher choice if isolation is not yet possible? M3.36",
+      "options": [
+        "A: CO2",
+        "B: Water jet",
+        "C: Foam",
+        "D: Wet chemical"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: CO2 is non-conductive and suitable for live electrical equipment because it leaves no residue and does not conduct current M3.36 file3. Water and foam can conduct electricity, and wet chemical is for cooking oil fires. Practical: only fight the fire if trained and safe to do so; otherwise evacuate. WC 285.",
+      "bsref": "561.7"
+    },
+    {
+      "id": 7,
+      "question": "What is the most important requirement before authorising live work on a domestic circuit? M3.33",
+      "options": [
+        "A: A documented risk assessment proving de-energising is not reasonably practicable",
+        "B: The worker says it is faster live",
+        "C: A verbal okay from a colleague",
+        "D: PPE alone is enough"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Live work is only justifiable when a documented risk assessment shows that de-energising is not reasonably practicable and suitable controls are in place M3.33 file3. B and C are not formal authorisation. D is wrong because PPE is only one control layer. Practical: include method statement, competence, and supervision. WC 300.",
+      "bsref": "132.1"
+    },
+    {
+      "id": 8,
+      "question": "A fire in PVC-insulated cable releases dense smoke. Why is this especially dangerous in a domestic hallway? M3.37",
+      "options": [
+        "A: It can rapidly obscure exits and irritate the lungs with corrosive gases",
+        "B: It only produces heat with no toxic effect",
+        "C: The smoke is harmless if the fire is small",
+        "D: It improves airflow"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Burning PVC can generate dense smoke and corrosive gases such as hydrogen chloride, making evacuation difficult and irritating the respiratory system M3.37 file3. B and C underestimate the hazard. D is false. Practical: get out low, close doors if safe, and call emergency services. WC 290.",
+      "bsref": "523.9"
+    },
+    {
+      "id": 9,
+      "question": "Insulated gloves used on 230V work show no visible damage but fail the dielectric test at 3mA leakage. What should happen? M3.29",
+      "options": [
+        "A: Remove from service and replace",
+        "B: Keep using because they look fine",
+        "C: Retest in 6 months without action",
+        "D: Use them with cotton gloves"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Gloves failing dielectric leakage criteria must be withdrawn from service even if they look acceptable, because dielectric integrity is what matters M3.29 file3. B is unsafe. C delays a known defect. D does not restore insulation. Practical: follow inspection, test, and storage records carefully. WC 295.",
+      "bsref": "514.10"
+    },
+    {
+      "id": 10,
+      "question": "After repeated ladder near misses on domestic jobs, what is the strongest long-term control? M3.29",
+      "options": [
+        "A: Replace ladder use with a stable podium or suitable access platform where possible",
+        "B: Put up extra signs",
+        "C: Buy better gloves",
+        "D: Work faster to reduce exposure"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Repeated near misses indicate a systemic issue, so the hierarchy of control says remove the ladder hazard by using a better access method where practicable M3.29 file3. B and C are weaker controls. D increases risk. Practical: update the risk assessment and record the corrective action. WC 305.",
+      "bsref": "132.14"
+    }
+  ]
+}

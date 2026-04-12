@@ -1,0 +1,139 @@
+{
+  "quiz": "M4 Installation Practices Quiz - Level 3 (Harder than Level 2)",
+  "source": "10-Week Study Plan file85 Syllabus file3 BS7671 file1file2",
+  "totalquestions": 10,
+  "date": "2026-04-05",
+  "instructions": "MCQ Choose ABCD. Explanations explain WHY correct, calcs, apps, refs.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "A 32A radial socket circuit in a detached garage uses 6mm\u00b2 twin & earth cable installed in conduit (Method D) at 25\u00b0C ambient. Calculate the maximum design current Ib permitted. M4.1/8",
+      "options": [
+        "A: 39A (Iz=49A \u00d7 Ca=0.79)",
+        "B: 32A nominal",
+        "C: 50A free air",
+        "D: 27A clipped"
+      ],
+      "correctindex": 1,
+      "explanation": "Why B correct: The design current Ib must not exceed the MCB rating of 32A, even though derated Iz=49A\u00d70.79 Ca=38.7A >32A so compliant M4.1/8 file3. A exceeds protection. C no derate. D wrong method. Practical: RCBO32A Type A. WC 290.",
+      "bsref": "433.1.204"
+    },
+    {
+      "id": 2,
+      "question": "What is the minimum clear space required above a consumer unit for access and heat dissipation? M4.7",
+      "options": [
+        "A: No specific dimension, must be readily accessible",
+        "B: 2000mm minimum",
+        "C: 150mm only",
+        "D: 1000mm ventilation"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: 513.1 requires 'readily accessible' but no specific dimension; practical access \u22642.75m high M4.7 file3. B door height. C too low. D insufficient. Practical: ventilation slots unobstructed. WC 295.",
+      "bsref": "513.1"
+    },
+    {
+      "id": 3,
+      "question": "In a kitchen with a 900mm high worktop, where can an under-worktop socket circuit be installed? M4.4",
+      "options": [
+        "A: Behind worktop, accessible by removal if needed",
+        "B: Inside kitchen cabinet only",
+        "C: On worktop surface",
+        "D: Above 150mm worktop"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Sockets behind fixed worktop permitted if accessible by removal, RCD protected M4.4 file3 513.2. B too restrictive. C trip hazard. D standard. Practical: spur FCU accessible. WC 300.",
+      "bsref": "513.2"
+    },
+    {
+      "id": 4,
+      "question": "For TT earthing, measured ZE=1800\u03a9 with 30mA RCD. Is disconnection time compliant? M4.5",
+      "options": [
+        "A: Yes, within 2000\u03a9 limit",
+        "B: No, must be <1667\u03a9",
+        "C: No RCD time irrelevant",
+        "D: Yes, any ZE OK"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Table 41.5 allows ZE up to 2000\u03a9 for 30mA RCD 0.4s disconnect M4.5 file3. B 100mA. C wrong. D no limit. Practical: Verify RCD trip time. WC 305.",
+      "bsref": "Table 41.5"
+    },
+    {
+      "id": 5,
+      "question": "Three 2.5mm\u00b2 cables touching in free air (Method E). What is the grouping derating factor Cg? M4.8",
+      "options": [
+        "A: 0.85",
+        "B: 1.00",
+        "C: 0.75",
+        "D: 0.90"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Table 5E Cg=0.85 for 3 multicore cables touching Method E M4.8 file3. B spaced. C 6+. D 2 cables. Practical: Space \u22651 diameter. WC 310.",
+      "bsref": "Table 5E"
+    },
+    {
+      "id": 6,
+      "question": "An external garden light fitting requires what minimum protection against the weather? M4.9",
+      "options": [
+        "A: IP44 or higher with appropriate wiring system",
+        "B: IP20 if under cover",
+        "C: IP65 sealed",
+        "D: IPXXD only"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: 526.5 requires IP44 minimum for external luminaires M4.9 file3. B insufficient. C good but minimum IP44. D back access. Practical: SWA or conduit. WC 315.",
+      "bsref": "526.5"
+    },
+    {
+      "id": 7,
+      "question": "Main bonding clamp on 25mm copper water pipe - minimum bonding conductor size? M4.10",
+      "options": [
+        "A: 6mm\u00b2 Cu",
+        "B: 16mm\u00b2 pipe size",
+        "C: 4mm\u00b2",
+        "D: 25mm\u00b2 same"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: 544.1.1 minimum 6mm\u00b2 Cu equivalent regardless of pipe size M4.10 file3. B CPC. C too small. D over. Practical: Accessible clamp. WC 320.",
+      "bsref": "544.1.1"
+    },
+    {
+      "id": 8,
+      "question": "Cable installed through a fire-sealed wall penetration must maintain what property? M4.12",
+      "options": [
+        "A: Fire resistance for the rated period",
+        "B: IP rating only",
+        "C: No special requirement",
+        "D: Mechanical strength only"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: 527.2.1 cable penetrations must maintain fire resistance using intumescent seals M4.12 file3. B separate. C wrong. D partial. Practical: 30/60min rating. WC 325.",
+      "bsref": "527.2.1"
+    },
+    {
+      "id": 9,
+      "question": "What is the maximum floor temperature for a carpeted area with underfloor heating cables? M4.13",
+      "options": [
+        "A: 27\u00b0C",
+        "B: 35\u00b0C",
+        "C: 40\u00b0C",
+        "D: 50\u00b0C"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: 427.3.1 limits floor temperature to 27\u00b0C for carpeted areas to prevent burns M4.13 file3. B higher. C wood. D no carpet. Practical: Thermostat limit. WC 330.",
+      "bsref": "427.3.1"
+    },
+    {
+      "id": 10,
+      "question": "Identification for a single phase circuit: which colour combination is correct for live, neutral, and protective conductor? M4.11",
+      "options": [
+        "A: Brown, blue, green/yellow",
+        "B: Red, black, green",
+        "C: Black, red, bare",
+        "D: All brown"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Harmonised colours BS7671: L=brown, N=blue, E=G/Y M4.11 file3 514.4. B old pre-2004. C mixed. D wrong. Practical: Consistent entire installation. WC 335.",
+      "bsref": "514.4"
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "quiz": "M4 Installation Practices Quiz - Level 8 (Harder than Level 7)",
+  "source": "10-Week Study Plan file85 Syllabus file3 BS7671 file1file2",
+  "totalquestions": 10,
+  "date": "2026-04-05",
+  "instructions": "MCQ Choose ABCD. Explanations explain WHY correct, calcs, apps, refs.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "A 16A final ring circuit uses 2.5mm\u00b2 twin & earth cable run in loft insulation for 800mm (Method 102, Ci=0.5), ambient 42\u00b0C (Ca=0.68), grouped with 3 other loaded circuits (Cg=0.85). Design current Ib=13A. Is the cable compliant after derating calculation?",
+      "options": [
+        "A: No, derated Iz=27\u00d70.5\u00d70.68\u00d70.85=7.8A < 13A - FAIL",
+        "B: Yes, insulation derating ignored for rings",
+        "C: Yes, only ambient derating applies",
+        "D: Yes, grouping doesn't affect rings"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Multi-factor derating gives Iz=27A\u00d70.5Ci\u00d70.68Ca\u00d70.85Cg=7.8A < Ib=13A so cable undersized. Must change method or upsize M4.8 file3 Tables 4D5/5C/5D/523.7. B/C/D wrong - all factors apply. Practical: Use Method 101 or 4mm\u00b2 cable. WC 465.",
+      "bsref": "523.7"
+    },
+    {
+      "id": 2,
+      "question": "Zone 0 electric shower pump installation requires a SELV transformer secondary supply. What is the maximum permitted voltage for the secondary circuit?",
+      "options": [
+        "A: 230V RCD protected",
+        "B: 50V AC PELV",
+        "C: 12V AC SELV maximum",
+        "D: 25V DC only"
+      ],
+      "correctindex": 2,
+      "explanation": "Why C correct: Zone 0 requires SELV \u226412V AC or \u226430V DC ripple-free 701.512.2 M4.4 file3. A zone2. B PELV zone1. D incorrect voltage. Practical: IPX8 transformer enclosure. WC 470.",
+      "bsref": "701.512.2"
+    },
+    {
+      "id": 3,
+      "question": "50m buried supply to outbuilding uses 6mm\u00b2 3-core SWA (Method D, 20\u00b0C ambient, mV/A/m=5.4) with 24A design current. Calculate voltage drop percentage and compliance status.",
+      "options": [
+        "A: VD=6.5V = 2.8% compliant <5%",
+        "B: VD=13V = 5.7% marginal",
+        "C: VD=9.7V = 4.2% compliant",
+        "D: No VD calculation required for outbuildings"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: VD=(5.4\u00d724\u00d750)/1000=6.48V, 6.48/230\u00d7100=2.8%<5% power limit compliant M4.8 file3 Tbl4D4B. B wrong mV. C underestimate. D required. Practical: Excellent design. WC 475.",
+      "bsref": "525.3"
+    },
+    {
+      "id": 4,
+      "question": "Three single-core 70mm\u00b2 cables per phase arranged trefoil formation inside common PVC trunking. What is the correct grouping derating factor Cg?",
+      "options": [
+        "A: Method C surface Cg=0.90",
+        "B: Method E free air Cg=0.85",
+        "C: 1.00 no derate trefoil",
+        "D: Method F trunking Cg=0.80"
+      ],
+      "correctindex": 3,
+      "explanation": "Why D correct: PVC trunking multicore cables use Method F Table 5B Cg=0.80 for trefoil configuration M4.8 file3. A surface. B air. C wrong proximity applies. Practical: Trefoil reduces sheath losses. WC 480.",
+      "bsref": "Table 5B"
+    },
+    {
+      "id": 5,
+      "question": "Consumer unit installed in hallway cupboard. What specific access dimension is required for compliance?",
+      "options": [
+        "A: Any size if accessible",
+        "B: Door minimum 600mm wide with hand access space",
+        "C: Full height door to ceiling",
+        "D: No door required"
+      ],
+      "correctindex": 1,
+      "explanation": "Why B correct: 'Readily accessible' requires practical dimensions like 600mm wide door and hand space around unit 513.1 M4.7 file3. A vague. C excessive. D unprotected. Practical: Clear working space front. WC 485.",
+      "bsref": "513.1"
+    },
+    {
+      "id": 6,
+      "question": "Cable penetration through garage-kitchen party wall separating habitable rooms. What firestopping product rating matches typical domestic requirement?",
+      "options": [
+        "A: IP65 weatherproof",
+        "B: 30min domestic rating",
+        "C: 60min equivalent to wall rating",
+        "D: Flexible conduit grommet"
+      ],
+      "correctindex": 2,
+      "explanation": "Why C correct: Party wall penetrations must match wall fire resistance typically 60min for domestic intumescent seal 527.2.1 M4.12 file3. A water. B low. D no fire rating. Practical: Certified putty/pad system. WC 490.",
+      "bsref": "527.2.1"
+    },
+    {
+      "id": 7,
+      "question": "External metal bollard light fitting Class I construction - correct CPC connection method?",
+      "options": [
+        "A: Plastic earth terminal",
+        "B: Bonding clamp external",
+        "C: Internal terminal connected to metal body",
+        "D: Surface no CPC needed"
+      ],
+      "correctindex": 2,
+      "explanation": "Why C correct: Class I requires CPC connection to exposed metal parts via internal terminal 411.3.1.1 M4.9 file3. A Class II. B supp equipotential. D unsafe. Practical: Earth gland tag. WC 495.",
+      "bsref": "411.3.1.1"
+    },
+    {
+      "id": 8,
+      "question": "Bathroom supplementary equipotential bonding to radiator and basin overflow - minimum conductor size if run unprotected surface?",
+      "options": [
+        "A: 1.5mm\u00b2 CPC size",
+        "B: 6mm\u00b2 main bonding",
+        "C: 2.5mm\u00b2 mechanically protected",
+        "D: 4mm\u00b2 unprotected copper"
+      ],
+      "correctindex": 3,
+      "explanation": "Why D correct: Unprotected supplementary bonding requires 4mm\u00b2 Cu minimum 701.415.2 M4.10 file3. A too small. B main. C protected only. Practical: Neatest shortest route. WC 500.",
+      "bsref": "701.415.2"
+    },
+    {
+      "id": 9,
+      "question": "New garage consumer unit circuit added but existing CU circuit schedule not updated. Expected EICR observation code?",
+      "options": [
+        "A: Satisfactory - colours visible",
+        "B: C1 immediate danger",
+        "C: C2 potentially dangerous",
+        "D: C3 improvement recommended"
+      ],
+      "correctindex": 3,
+      "explanation": "Why D correct: Missing/incomplete documentation warrants C3 recommendation 651.2 M4.14 file3. A incorrect. B/C safety/function. Practical: Update laminated schedule immediately. WC 505.",
+      "bsref": "651.2"
+    },
+    {
+      "id": 10,
+      "question": "TT earthing system with parallel earth rods achieves measured ZE=850\u03a9 protected by 30mA RCD. Compliance status?",
+      "options": [
+        "A: RCD makes ZE irrelevant",
+        "B: Fail - single rod >100\u03a9 only",
+        "C: Fail - total ZE exceeds 2000\u03a9",
+        "D: Compliant - ZE <2000\u03a9 Table 41.5 limit"
+      ],
+      "correctindex": 3,
+      "explanation": "Why D correct: 30mA RCD TT systems comply with ZE \u22642000\u03a9 for 0.4s disconnection Table 41.5 M4.5 file3. A incorrect. B rod target not limit. C 850<2000. Practical: RCD test critical. WC 510.",
+      "bsref": "Table 41.5"
+    }
+  ]
+}

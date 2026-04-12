@@ -1,0 +1,139 @@
+{
+  "quiz": "M6 Earthing Quiz - Level 4 (Advanced Detailed)",
+  "source": "file69 file77 syllabus",
+  "totalquestions": 10,
+  "date": "2026-04-12",
+  "instructions": "MCQ Choose ABCD. Answers are distributed across different option positions. Explanations are detailed and include why the correct answer is correct and why the other options are incorrect.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Why is a PEN conductor only associated with TN-C-S systems and not TT systems?",
+      "options": [
+        "A: Because TT uses a combined neutral and protective conductor throughout",
+        "B: Because PEN means protective earthed neutral, which is a combined function used in TN-C-S",
+        "C: Because TT has no earth electrode",
+        "D: Because PEN is only used for RCD testing"
+      ],
+      "correctindex": 1,
+      "explanation": "The correct answer is B because PEN stands for protective earthed neutral and refers to a combined neutral and protective conductor used in TN-C-S systems, not TT [file:69][file:77]. A is wrong because TT does not use a combined conductor in that way. C is false because TT does use an earth electrode. D is unrelated to the PEN concept [file:69].",
+      "bsref": "M6.4"
+    },
+    {
+      "id": 2,
+      "question": "What is the main reason the source recommends using maximum likely values for Ze when no measurement is possible?",
+      "options": [
+        "A: To avoid using any protective devices",
+        "B: To get the smallest possible cable size",
+        "C: To ensure the design remains safe even if the estimate is pessimistic",
+        "D: To replace the need for fault-loop calculations"
+      ],
+      "correctindex": 2,
+      "explanation": "The correct answer is C because when a building is only at the design stage, a safe maximum likely Ze is used so the installation is designed conservatively and remains compliant even if the estimate is not exact [file:69]. A is wrong because protection is still required. B is the opposite of the effect; pessimistic Ze can make cable sizes larger. D is false because fault-loop calculations are still required [file:69].",
+      "bsref": "M6.2"
+    },
+    {
+      "id": 3,
+      "question": "Which value is stated as the preferred maximum disconnection time for TT final circuits in the source material?",
+      "options": [
+        "A: 5 s",
+        "B: 0.4 s",
+        "C: 1 s",
+        "D: 0.2 s"
+      ],
+      "correctindex": 3,
+      "explanation": "The correct answer is D because the source states that for TT systems the corresponding disconnection times are 0.2 s for final circuits and 1 s for distribution circuits [file:69]. A and B are TN-system times or other circuit categories, not TT final circuits. C is the distribution-circuit time for TT, not the final-circuit time [file:69].",
+      "bsref": "Table 41.1"
+    },
+    {
+      "id": 4,
+      "question": "What is the key purpose of a low-resistance earth return path in a TT, TN-S, or TN-C-S installation?",
+      "options": [
+        "A: To increase the supply frequency",
+        "B: To make the consumer unit heavier",
+        "C: To create a high impedance so fault current stays small",
+        "D: To allow protective devices to operate fast enough under fault conditions"
+      ],
+      "correctindex": 3,
+      "explanation": "The correct answer is D because the source explains that the earth return path must be low resistance so enough fault current flows for the protective device to disconnect quickly [file:69][file:77]. A and B are irrelevant. C is the opposite of the required principle because a high impedance path would reduce fault current and delay disconnection [file:69].",
+      "bsref": "M6.1"
+    },
+    {
+      "id": 5,
+      "question": "Why are 30 mA RCDs commonly used on socket outlet final circuits?",
+      "options": [
+        "A: Because they prevent all overloads",
+        "B: Because they provide additional shock protection for circuits likely to supply portable equipment",
+        "C: Because they replace earthing and bonding",
+        "D: Because they are only for lighting circuits"
+      ],
+      "correctindex": 1,
+      "explanation": "The correct answer is B because 30 mA RCDs are used as additional protection on socket outlets and similar circuits where portable equipment is likely to be used and shock risk is higher [file:69][file:77]. A is wrong because RCDs do not protect against overload. C is incorrect because RCDs complement earthing and bonding; they do not replace them. D is too narrow and not the general reason [file:69].",
+      "bsref": "M6.5"
+    },
+    {
+      "id": 6,
+      "question": "What is the purpose of the test button on an RCD?",
+      "options": [
+        "A: To verify the trip mechanism operates correctly",
+        "B: To calibrate the earth electrode resistance",
+        "C: To measure the load current",
+        "D: To prove the circuit is insulated to IP2X"
+      ],
+      "correctindex": 0,
+      "explanation": "The correct answer is A because the text states that operating the test facility simply indicates the correct functioning of the trip mechanism and should be done quarterly [file:69][file:77]. B is unrelated to an RCD test button. C is not what the test button measures. D confuses RCD testing with enclosure protection [file:69].",
+      "bsref": "M6.5"
+    },
+    {
+      "id": 7,
+      "question": "Why does a line-to-earth fault produce RCD operation, but a line-to-neutral fault usually does not?",
+      "options": [
+        "A: Because line-to-earth creates residual imbalance, while line-to-neutral appears as a load",
+        "B: Because neutral current is never sensed",
+        "C: Because all faults trip any protective device equally",
+        "D: Because RCDs only respond to three-phase systems"
+      ],
+      "correctindex": 0,
+      "explanation": "The correct answer is A because a line-to-earth fault creates an imbalance between line and neutral currents, while a line-to-neutral fault can look like a normal load to the RCD [file:69][file:77]. B is incorrect because the neutral is part of the sensing arrangement. C is false because different protective devices respond to different fault types. D is wrong because RCDs are used on single-phase and three-phase circuits [file:69].",
+      "bsref": "M6.5"
+    },
+    {
+      "id": 8,
+      "question": "What is the correct interpretation of the statement that an installation can be a 'Faraday cage' when correctly bonded?",
+      "options": [
+        "A: It means the installation has no metal parts",
+        "B: It means all exposed metalwork is intentionally made live",
+        "C: It means the bonded metalwork is at substantially equal potential, reducing shock risk",
+        "D: It means the building is exempt from testing"
+      ],
+      "correctindex": 2,
+      "explanation": "The correct answer is C because the source compares correctly bonded installations with a Faraday cage: a conductive enclosure that maintains an equipotential zone so touching different parts does not create a dangerous potential difference [file:69][file:77]. A is false. B is the opposite of the safety aim. D is incorrect because testing remains required [file:69].",
+      "bsref": "M6.1"
+    },
+    {
+      "id": 9,
+      "question": "Which statement best describes why free-standing metal cabinets and workbenches are usually not bonded?",
+      "options": [
+        "A: They are always already part of the earthing electrode",
+        "B: They are too small to matter",
+        "C: They are automatically class II equipment",
+        "D: They do not normally introduce a potential from outside the equipotential zone"
+      ],
+      "correctindex": 3,
+      "explanation": "The correct answer is D because the source says these items do not normally introduce a potential into the equipotential zone and therefore are not regarded as extraneous conductive parts [file:69]. A is false. B is not the criterion used. C is wrong because furniture and cabinets are not class II equipment [file:69].",
+      "bsref": "M6.6"
+    },
+    {
+      "id": 10,
+      "question": "Why is supplementary bonding in bathrooms or similar special locations only used when disconnection times cannot be met or when required by the special location rules?",
+      "options": [
+        "A: Because it is mainly a decorative requirement",
+        "B: Because it is used only to carry working current",
+        "C: Because it is a backup measure to reduce touch voltage where the primary protective measures are insufficient",
+        "D: Because it replaces the main protective bonding conductors"
+      ],
+      "correctindex": 2,
+      "explanation": "The correct answer is C because supplementary bonding is a backup safety measure used where the normal disconnection arrangements are not sufficient or where special-location rules apply [file:69][file:77]. A is false. B is wrong because bonding is not for carrying working current. D is incorrect because it does not replace the main protective bonding conductors [file:69].",
+      "bsref": "M6.6"
+    }
+  ]
+}

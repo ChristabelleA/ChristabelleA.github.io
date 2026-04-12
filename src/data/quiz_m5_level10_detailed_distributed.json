@@ -1,0 +1,139 @@
+{
+  "quiz": "M5 Inspection and Testing Quiz - Level 10 (Master Detailed)",
+  "source": "IET Wiring Regulations file69 syllabus file71 exam guide file70 and prior module patterns file75",
+  "totalquestions": 10,
+  "date": "2026-04-12",
+  "instructions": "MCQ Choose ABCD. Answers are distributed across different option positions. Explanations are detailed and include why the correct answer is correct and why the other options are incorrect.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Before starting detailed design calculations for a new single-phase installation, what should be completed first?",
+      "options": [
+        "A: Select the consumer unit brand",
+        "B: Calculate the design current, load characteristics, and assess the general characteristics of the installation",
+        "C: Choose the cable colour for the line conductor",
+        "D: Carry out the final RCD test"
+      ],
+      "correctindex": 1,
+      "explanation": "The correct answer is B because design must begin with an assessment of the general characteristics and the design current, which then drives cable selection, protective device choice, and voltage-drop checks [file:71][file:69]. A is premature because equipment selection comes after the load is understood. C is a documentation detail, not the start of design. D belongs to verification after installation, not the design stage [file:69].",
+      "bsref": "M5.1, M5.2"
+    },
+    {
+      "id": 2,
+      "question": "A 30 kW, 400 V, three-phase motor has an efficiency of 85% and a power factor of 0.75. What is the approximate design current?",
+      "options": [
+        "A: 34 A",
+        "B: 48 A",
+        "C: 68 A",
+        "D: 92 A"
+      ],
+      "correctindex": 2,
+      "explanation": "The correct answer is C because the design current is found from input power divided by three-phase voltage and power factor, giving approximately 68 A [file:71]. A and B are too low for the stated output power and losses. D is too high and would overstate the load. The worked example in the syllabus uses the same calculation method for three-phase loads [file:71].",
+      "bsref": "M1.3, M5.3"
+    },
+    {
+      "id": 3,
+      "question": "A circuit has a design current of 68 A and will be protected by a BS EN 60898 Type B circuit breaker. Which standard rating is the most appropriate choice?",
+      "options": [
+        "A: 63 A",
+        "B: 80 A",
+        "C: 100 A",
+        "D: 125 A"
+      ],
+      "correctindex": 1,
+      "explanation": "The correct answer is B because the protective device rating must be at least equal to the design current, so the next standard size above 68 A is 80 A [file:71]. A is too small and would not satisfy the design current requirement. C and D are unnecessarily large and would reduce protection coordination. This follows the normal rule that In must be chosen to suit Ib and cable capacity [file:75][file:71].",
+      "bsref": "M5.3, Table 41.3"
+    },
+    {
+      "id": 4,
+      "question": "Five identical multicore cables are installed bunched together in air, and the installation method is method C. Which rating factor is used for grouping?",
+      "options": [
+        "A: Ca",
+        "B: Cf",
+        "C: Ci",
+        "D: Cg"
+      ],
+      "correctindex": 3,
+      "explanation": "The correct answer is D because Cg is the grouping factor used when cables are installed together and mutually heat each other [file:69][file:75]. A is the ambient temperature factor. B is the protective-device factor used with BS 3036 fuses. C is the thermal-insulation factor. In cable sizing, each factor has a specific purpose and grouping is always represented by Cg [file:69].",
+      "bsref": "M5.4"
+    },
+    {
+      "id": 5,
+      "question": "A cable passes horizontally through a thermally insulated stud wall with 100 mm insulation. What de-rating factor is normally applied from the thermal-insulation table used in the syllabus examples?",
+      "options": [
+        "A: 0.78",
+        "B: 0.97",
+        "C: 0.50",
+        "D: 1.00"
+      ],
+      "correctindex": 0,
+      "explanation": "The correct answer is A because the syllabus examples show a thermal-insulation factor of 0.78 for a cable passing horizontally through a 100 mm insulated stud wall [file:71]. B is an ambient-temperature factor and is not the main issue here. C is used where a cable is fully surrounded by thermal insulation for a longer run. D would ignore the thermal effect and could lead to overheating [file:69][file:71].",
+      "bsref": "M5.4, Table 52.2"
+    },
+    {
+      "id": 6,
+      "question": "A circuit is protected by a 15 A BS 3036 fuse and is not subject to any adverse conditions along its run. What tabulated current-carrying capacity should be used for the cable sizing check?",
+      "options": [
+        "A: 15 A",
+        "B: 20.7 A",
+        "C: 25 A",
+        "D: 30 A"
+      ],
+      "correctindex": 1,
+      "explanation": "The correct answer is B because the syllabus example states that a 15 A BS 3036 fuse with no adverse conditions gives a tabulated current-carrying capacity of 20.7 A after applying the fuse factor [file:71]. A is simply the nominal fuse rating, not the corrected cable capacity. C and D are too high for this specific fuse factor example. This is exactly the kind of calculation the design chapter expects you to perform [file:69][file:71].",
+      "bsref": "M5.4"
+    },
+    {
+      "id": 7,
+      "question": "A 25 m length of 4.0 mm2 flat twin and cpc cable carries a 32 A load. The syllabus example gives a voltage-drop value of 8.8 V. Is this acceptable for a power circuit?",
+      "options": [
+        "A: Yes, because it is below the 11.5 V limit for 230 V power circuits",
+        "B: No, because the limit is 6.9 V for all final circuits",
+        "C: No, because voltage drop is not checked on power circuits",
+        "D: Yes, because any value below 12 V is acceptable regardless of circuit type"
+      ],
+      "correctindex": 0,
+      "explanation": "The correct answer is A because the permissible voltage drop for a 230 V power circuit is 5 percent, which is 11.5 V, and 8.8 V is below that limit [file:71]. B mixes up the lighting limit with the power-circuit limit. C is false because voltage drop is part of design verification. D is too loose because the allowable limit depends on circuit type and nominal voltage [file:69][file:71].",
+      "bsref": "525.3"
+    },
+    {
+      "id": 8,
+      "question": "A final circuit has Zs = 0.55 ohms, Ze = 0.30 ohms, and R1 + R2 = 0.25 ohms. What is the total earth fault loop impedance, and what does it indicate?",
+      "options": [
+        "A: 0.25 ohms, showing only the cpc is relevant",
+        "B: 0.30 ohms, showing Ze alone determines fault current",
+        "C: 0.55 ohms, and the circuit must be compared with the tabulated maximum for the protective device",
+        "D: 1.10 ohms, proving the circuit is unsafe without RCDs"
+      ],
+      "correctindex": 2,
+      "explanation": "The correct answer is C because Zs equals Ze + R1 + R2, so 0.30 + 0.25 = 0.55 ohms, and that value must be checked against the maximum permitted loop impedance for the device [file:69][file:75]. A and B are incomplete because neither Ze nor R1 + R2 alone gives the full fault path. D doubles the value incorrectly and adds a conclusion not supported by the data. The loop impedance test is used to confirm disconnection under earth fault conditions [file:69].",
+      "bsref": "M6.2, Table 41.3"
+    },
+    {
+      "id": 9,
+      "question": "During insulation resistance testing on a 400 V circuit, what minimum test voltage and minimum acceptable resistance are normally used?",
+      "options": [
+        "A: 250 V DC and 0.5 M\u03a9",
+        "B: 500 V DC and 1.0 M\u03a9",
+        "C: 1000 V DC and 1.0 M\u03a9",
+        "D: 230 V AC and 2.0 M\u03a9"
+      ],
+      "correctindex": 1,
+      "explanation": "The correct answer is B because the syllabus and reference text state that LV circuits up to 500 V are tested at 500 V DC with a minimum insulation resistance of 1.0 M\u03a9 [file:69][file:71]. A is the SELV and PELV test level, not the general 400 V level. C is used for circuits above 500 V. D uses the wrong test type and the wrong resistance criterion [file:69].",
+      "bsref": "612.3, Table 6.2"
+    },
+    {
+      "id": 10,
+      "question": "What is the main purpose of the RCD test button during functional testing?",
+      "options": [
+        "A: To measure the earth electrode resistance",
+        "B: To prove the protective device can trip mechanically when an artificial imbalance is created",
+        "C: To replace insulation resistance testing",
+        "D: To confirm the supply authority voltage tolerance"
+      ],
+      "correctindex": 1,
+      "explanation": "The correct answer is B because the test button creates an artificial imbalance that should operate the mechanism and trip the device, proving the mechanical tripping action works [file:69]. A is a different test entirely. C is false because the button does not verify insulation integrity. D is unrelated to RCD operation and belongs to supply-quality checks [file:69][file:71].",
+      "bsref": "612.9, M5.6"
+    }
+  ]
+}

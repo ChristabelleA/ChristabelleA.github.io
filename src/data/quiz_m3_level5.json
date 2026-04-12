@@ -1,0 +1,139 @@
+{
+  "quiz": "M3 Health & Safety Quiz - Level 5 (Harder than Level 4)",
+  "source": "10-Week Study Plan file85 Syllabus file3 BS7671 file1file2",
+  "totalquestions": 10,
+  "date": "2026-04-04",
+  "instructions": "MCQ Choose ABCD. Explanations explain WHY correct, calcs, apps, refs.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "A 230V body shock path of 1.5k\u03a9 lasts 0.5s. Calculate current and assess risk. M3.30",
+      "options": [
+        "A: 153mA, very high VF risk",
+        "B: 15.3mA, low risk",
+        "C: 50mA exactly",
+        "D: 230mA safe"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: I=V/R=230/1500=0.153A=153mA, well above fibrillation threshold and dangerous even for short duration M3.30 file3. B would need ~15k\u03a9. C is the common RCD level, not the calculated current. D is both numerically and safety-wise wrong. Practical: wet skin and contact pressure can lower resistance further. WC 260.",
+      "bsref": "411.5.1"
+    },
+    {
+      "id": 2,
+      "question": "A 30mA RCD records 28mA leakage on test but does not trip. What is the best interpretation? M3.30",
+      "options": [
+        "A: The fault is below nominal trip, but the installation should be investigated",
+        "B: The RCD is definitely healthy and nothing else matters",
+        "C: It must trip at 28mA",
+        "D: It means the circuit is overloaded"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: A residual leakage of 28mA is close to the nominal operating value of a 30mA device, so the installation should be checked for insulation deterioration or cumulative leakage M3.30 file3. B is unsafe because near-threshold leakage can worsen. C is wrong because trip is not guaranteed below nominal. D confuses leakage with overload. Practical: start with insulation resistance and appliance unplugging checks. WC 255.",
+      "bsref": "531.3.2"
+    },
+    {
+      "id": 3,
+      "question": "A person receives an electric shock and is breathing normally. What should you do first? M3.31",
+      "options": [
+        "A: Isolate the supply and keep them under observation",
+        "B: Immediately move them to another room",
+        "C: Give water to drink",
+        "D: Leave them alone and continue work"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: The priority is scene safety and supply isolation, then assessment and monitoring for delayed effects because electrical injuries can deteriorate later M3.31 file3. B may worsen injury or expose you to danger. C is not appropriate first aid. D is negligent. Practical: arrange emergency review if there is any loss of consciousness or burns. WC 265.",
+      "bsref": "514.13"
+    },
+    {
+      "id": 4,
+      "question": "Which factor most increases the severity of an electrical burn? M3.31",
+      "options": [
+        "A: Longer duration and higher current path through tissue",
+        "B: Brightness of the arc",
+        "C: Colour of the cable",
+        "D: Presence of earthing only"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Burn severity increases with current magnitude, duration, and the path through the body because more energy is deposited in tissues M3.31 file3. B may indicate arc flash but is not the core burn factor. C is irrelevant. D is only part of the safety system. Practical: quick disconnection reduces both shock and burn severity. WC 250.",
+      "bsref": "514.13"
+    },
+    {
+      "id": 5,
+      "question": "A scaffold board is to be used near overhead lines. What is the primary control? M3.29",
+      "options": [
+        "A: Maintain safe approach distances and isolate if necessary",
+        "B: Wear gloves only",
+        "C: Use metal tools carefully",
+        "D: Work faster to reduce exposure"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: The primary control is to prevent contact or flashover by maintaining safe clearance and isolating the line if possible M3.29 file3. Gloves do not prevent line contact. Metal tools increase risk. Speed is not a control measure. Practical: use a permit, barriers, and a spotter where required. WC 270.",
+      "bsref": "132.14"
+    },
+    {
+      "id": 6,
+      "question": "Which extinguisher is not suitable on a live electrical consumer unit? M3.36",
+      "options": [
+        "A: Water mist if live parts are exposed",
+        "B: CO2",
+        "C: Dry powder",
+        "D: None if isolated first"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Water-based extinguishing on exposed live parts can conduct electricity and create shock risk M3.36 file3. CO2 and dry powder are the common live-electrical options, and if safely isolated first, many extinguishers may be used depending on the fire type. Practical: isolate first if possible, then choose the correct extinguisher. WC 245.",
+      "bsref": "561.7"
+    },
+    {
+      "id": 7,
+      "question": "Why is one-hand rule sometimes recommended during live testing? M3.33",
+      "options": [
+        "A: It reduces the chance of current passing hand-to-hand across the chest",
+        "B: It makes live work safe",
+        "C: It replaces insulated tools",
+        "D: It stops all shock risk"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Keeping one hand away from the circuit can reduce the chance of a chest-crossing current path, which is more dangerous M3.33 file3. B, C, and D are all false because the rule only reduces one specific risk and does not make live work safe. Practical: still use correct PPE, testing equipment, and procedures. WC 260.",
+      "bsref": "132.1"
+    },
+    {
+      "id": 8,
+      "question": "Smoke from burning cable insulation has reduced visibility. What is the best evacuation advice? M3.37",
+      "options": [
+        "A: Stay low and move to fresh air as quickly as it is safe",
+        "B: Walk upright and breathe deeply",
+        "C: Open a window and remain inside",
+        "D: Stop to locate the fault before moving"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Smoke rises, so staying low helps maintain visibility and cleaner air; evacuate safely to fresh air because smoke can be toxic and obscure exits M3.37 file3. B increases exposure. C may not solve the hazard. D delays escape. Practical: if safe, shut off power and use the correct extinguisher only if trained. WC 255.",
+      "bsref": "523.9"
+    },
+    {
+      "id": 9,
+      "question": "Which statement about insulated gloves is most correct? M3.29",
+      "options": [
+        "A: They must be inspected before use and stored properly",
+        "B: They are optional if you are experienced",
+        "C: They remove the need for safe isolation",
+        "D: They are only for high voltage work"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Insulated gloves are safety equipment that must be checked for damage, contamination, and correct rating before use M3.29 file3. B is unsafe. C is false because PPE does not replace isolation. D is wrong because they are also used for LV tasks when needed. Practical: use leather over-gloves and follow the glove class rating. WC 250.",
+      "bsref": "514.10"
+    },
+    {
+      "id": 10,
+      "question": "After a near miss involving a ladder slip, what is the best next action? M3.29",
+      "options": [
+        "A: Record the incident and revise the control measures",
+        "B: Ignore it because nobody was hurt",
+        "C: Keep using the same ladder without checks",
+        "D: Stop all work permanently"
+      ],
+      "correctindex": 0,
+      "explanation": "Why A correct: Near misses should be reported, recorded, and used to improve the risk assessment and control measures M3.29 file3. B and C allow the hazard to persist. D is unnecessary and impractical. Practical: inspect ladder condition, retrain if needed, and document corrective actions. WC 265.",
+      "bsref": "132.14"
+    }
+  ]
+}

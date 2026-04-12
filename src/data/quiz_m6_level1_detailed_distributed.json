@@ -1,0 +1,139 @@
+{
+  "quiz": "M6 Earthing Quiz - Level 1 (Intro Detailed)",
+  "source": "file77 earthing section file69 file71 syllabus",
+  "totalquestions": 10,
+  "date": "2026-04-12",
+  "instructions": "MCQ Choose ABCD. Answers are distributed across different option positions. Explanations are detailed and include why the correct answer is correct and why the other options are incorrect.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is the conventional potential of earth in BS 7671 earthing theory?",
+      "options": [
+        "A: 230 V",
+        "B: 0 V",
+        "C: 50 V",
+        "D: 400 V"
+      ],
+      "correctindex": 1,
+      "explanation": "The correct answer is B because earth is conventionally taken as zero volts in the earthing definitions and theory used in BS 7671 [file:69]. A and D are supply voltages, not the reference potential of earth. C is not the conventional reference value. This zero-volt reference is what makes fault paths and touch-voltage discussions meaningful [file:69][file:77].",
+      "bsref": "M6.1"
+    },
+    {
+      "id": 2,
+      "question": "Which earthing arrangement is the standard method of earthing used in Malta?",
+      "options": [
+        "A: TN-S",
+        "B: TN-C-S",
+        "C: TT",
+        "D: IT"
+      ],
+      "correctindex": 2,
+      "explanation": "The correct answer is C because the syllabus states that TT earthing is the standard method of earthing used in Malta [file:77][file:71]. A and B are common in other systems, but they are not the expected Malta exam answer. D is rare and not the standard domestic arrangement. The earth-electrode approach is central to TT systems [file:69][file:77].",
+      "bsref": "M6.4"
+    },
+    {
+      "id": 3,
+      "question": "What is the main purpose of an earth electrode in a TT system?",
+      "options": [
+        "A: To carry normal load current",
+        "B: To improve cable colour coding",
+        "C: To replace the neutral conductor",
+        "D: To provide a path for fault current to return through earth"
+      ],
+      "correctindex": 3,
+      "explanation": "The correct answer is D because in a TT system the installation has its own electrode and fault current returns through the mass of earth back toward the source [file:69][file:77]. A is wrong because the electrode is not a working current conductor. B has nothing to do with the purpose of the electrode. C is incorrect because the electrode does not replace the neutral [file:77].",
+      "bsref": "M6.4"
+    },
+    {
+      "id": 4,
+      "question": "Why is bonding of extraneous conductive parts necessary?",
+      "options": [
+        "A: To reduce differences in potential and shock risk",
+        "B: To increase the lighting level",
+        "C: To replace the main switch",
+        "D: To make RCD testing unnecessary"
+      ],
+      "correctindex": 0,
+      "explanation": "The correct answer is A because bonding keeps accessible metalwork at a similar potential, which reduces dangerous touch voltage in fault conditions [file:69][file:77]. B and C are unrelated to earthing safety. D is wrong because bonding does not remove the need for protective testing. The aim is equipotential conditions, not power delivery or control replacement [file:69].",
+      "bsref": "M6.1"
+    },
+    {
+      "id": 5,
+      "question": "What does earth fault loop impedance measure?",
+      "options": [
+        "A: The insulation quality of a lamp",
+        "B: The total fault path impedance for an earth fault",
+        "C: The current through the neutral wire only",
+        "D: The resistance of the phase conductor only"
+      ],
+      "correctindex": 1,
+      "explanation": "The correct answer is B because earth fault loop impedance is the impedance of the whole path that fault current would take in an earth fault condition [file:69][file:77]. A is an insulation test concept, not loop impedance. C is only a current description and not the measured quantity. D is too narrow because Zs includes the full loop, not one conductor [file:69].",
+      "bsref": "M6.2"
+    },
+    {
+      "id": 6,
+      "question": "Why must the earthing system be continuous and reliable?",
+      "options": [
+        "A: To reduce cable voltage drop",
+        "B: To eliminate the need for labels",
+        "C: To ensure fault current can flow and protective devices can disconnect",
+        "D: To make the installation decorative"
+      ],
+      "correctindex": 2,
+      "explanation": "The correct answer is C because the earthing path must allow enough fault current to flow so that the protective device operates quickly and safely [file:69][file:77]. A is unrelated to earthing. B is a documentation issue, not an earthing function. D is not an electrical safety requirement. Continuity of the protective path is fundamental to automatic disconnection [file:69].",
+      "bsref": "M6.1"
+    },
+    {
+      "id": 7,
+      "question": "What is one important risk of multiple earth systems in the same premises?",
+      "options": [
+        "A: They always improve discrimination",
+        "B: They can make cable sizes smaller automatically",
+        "C: They remove the need for bonding",
+        "D: They can create dangerous potential differences between systems"
+      ],
+      "correctindex": 3,
+      "explanation": "The correct answer is D because multiple earth arrangements in one premises can create unwanted potential differences and circulating currents if they are not properly coordinated [file:77][file:69]. A is false because discrimination is not automatically improved. B has no basis in earthing rules. C is wrong because bonding remains necessary [file:77].",
+      "bsref": "M6.6"
+    },
+    {
+      "id": 8,
+      "question": "What should be tested when verifying an earthing installation?",
+      "options": [
+        "A: Only the light switches",
+        "B: Continuity, earth electrode resistance, and loop impedance as applicable",
+        "C: Only socket-outlet polarity",
+        "D: Only lamp insulation"
+      ],
+      "correctindex": 1,
+      "explanation": "The correct answer is B because earthing verification includes the measurements needed to prove that the earthing path is intact and capable of disconnecting faults safely [file:77][file:69]. A, C, and D are incomplete and do not verify the earthing system properly. The exact tests depend on the installation type, but continuity, electrode resistance, and loop impedance are core checks [file:69][file:77].",
+      "bsref": "M6.2"
+    },
+    {
+      "id": 9,
+      "question": "Why is earth fault loop impedance important for protection?",
+      "options": [
+        "A: It tells the tariff band",
+        "B: It proves the conductor is green-yellow",
+        "C: It helps confirm disconnection times can be met",
+        "D: It replaces insulation resistance testing"
+      ],
+      "correctindex": 2,
+      "explanation": "The correct answer is C because the loop impedance determines the size of earth fault current and therefore whether the protective device will disconnect within the required time [file:69][file:77]. A and B are unrelated to electrical safety verification. D is wrong because insulation resistance and loop impedance are different tests with different purposes [file:69].",
+      "bsref": "M6.2"
+    },
+    {
+      "id": 10,
+      "question": "What is the purpose of equipotential bonding in a building?",
+      "options": [
+        "A: To make all metalwork live",
+        "B: To keep exposed and extraneous metalwork at a similar potential",
+        "C: To increase load demand",
+        "D: To replace RCD protection"
+      ],
+      "correctindex": 1,
+      "explanation": "The correct answer is B because equipotential bonding connects metal parts together so they rise and fall to a similar potential, reducing shock risk [file:69][file:77]. A is the opposite of what bonding is meant to do. C is unrelated to safety. D is false because bonding and RCDs are complementary protections, not substitutes [file:69].",
+      "bsref": "M6.1"
+    }
+  ]
+}
