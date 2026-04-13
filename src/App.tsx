@@ -55,7 +55,7 @@ for (const path in quizModules) {
 
   ALL_QUIZZES.push({
     id: fileName,
-    name: data.title ? data.title.split(' - ')[0] : (data.quiz ? data.quiz.split(' - ')[0] : fileName.replace(/_/g, ' ')),
+    name: data.title ? data.title: (data.quiz ? data.quiz : fileName.replace(/_/g, ' ')),
     title: data.title || data.quiz || 'Practice Exam',
     instructions: data.instructions || 'Review the questions carefully, submit your response, and check official answers.',
     questions: data.questions || [],
