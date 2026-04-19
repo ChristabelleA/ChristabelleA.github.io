@@ -1,0 +1,139 @@
+{
+  "quiz": "M7-9 Special Locations Quiz - Level 9 (Detailed)",
+  "source": "file69 file71 file77 syllabus",
+  "totalquestions": 10,
+  "date": "2026-04-19",
+  "instructions": "MCQ Choose ABCD. Answers are distributed across different option positions. Explanations are detailed and include why the correct answer is correct and why the other options are incorrect.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "In a medical location group 2 operating theatre, which combination of supply arrangement and socket-outlet treatment is correct for equipment that is life-support or surgical in nature?",
+      "options": [
+        "A: TN final circuits without RCDs and switched socket outlets for easy isolation",
+        "B: IT systems for the life-support/surgical equipment, supplementary equipotential bonding, and un-switched socket outlets with supply indicators",
+        "C: SELV only, with no bonding because the room is medically supervised",
+        "D: A single 300 mA RCD at the origin is enough for all circuits"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source says IT systems shall be used for equipment and systems in group 2 locations intended for life support and surgical applications, supplementary equipotential bonding shall be provided, and socket outlets supplying medical equipment must be un-switched and fitted with a supply indicator [file:69]. A is wrong because ordinary TN arrangements do not address the critical continuity and safety needs. C is incorrect because SELV alone is not the stated solution for all such equipment. D is false because the medical section requires specific arrangements, not a single upstream RCD [file:69][file:71].",
+      "bsref": "M7.10"
+    },
+    {
+      "id": 2,
+      "question": "For a hospital group 1 or group 2 room with a TN system, what is the correct RCD requirement for final circuits up to 63 A, and what is one extra condition for a complete installation verification?",
+      "options": [
+        "A: 100 mA RCDs are mandatory, and polarity is the only extra test needed",
+        "B: 30 mA or less RCDs are required, and the integrity of supplementary bonding must be verified during initial testing",
+        "C: No RCDs are required if the room has standby power",
+        "D: Only socket outlets for cleaning are protected by RCDs"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source states that for TN systems, final circuits up to 63 A shall have protection by 30 mA or less RCDs, and initial verification must include verification of the integrity of supplementary bonding [file:69]. A is wrong because 100 mA is not the stated requirement. C is false because standby supply does not remove the protective requirement. D is too narrow and does not reflect the rule for the final circuits as a whole [file:69][file:71].",
+      "bsref": "M7.10"
+    },
+    {
+      "id": 3,
+      "question": "Which statement is correct for EV charging installations using Mode 2 or Mode 3 charging?",
+      "options": [
+        "A: Mode 2 charging relies on a pilot function in the lead, and Mode 3 uses dedicated EV supply equipment with control and signal pins",
+        "B: Mode 2 and Mode 3 are identical and both use ordinary domestic sockets only",
+        "C: EV charging points outdoors do not need IP44 because charging is intermittent",
+        "D: The pilot function is only for d.c. fast chargers"
+      ],
+      "correct_index": 0,
+      "explanation": "The correct answer is A because the source states that Mode 2 uses a special cable with a connector control box and extra pin at the EV end to ensure current can only flow if earthing is intact, while Mode 3 uses dedicated EV supply equipment with control and signal pins [file:69]. B is wrong because the modes are different in construction and control. C is false because outdoor EV charging equipment should be at least IP44. D is incorrect because the pilot function is part of the charging control arrangements, not only d.c. fast charging [file:69][file:71].",
+      "bsref": "M7.22"
+    },
+    {
+      "id": 4,
+      "question": "What is the correct external and wiring requirement for a fairground or amusement device installation exposed to movement, corrosion and mechanical damage?",
+      "options": [
+        "A: Indoor PVC accessories and 230 V flexible cords are sufficient if the equipment is temporary",
+        "B: Additional protection by 30 mA RCDs is required for lighting, socket outlets up to 32 A and mobile equipment up to 32 A, and equipment should be at least IP44",
+        "C: Only 500 mA RCDs are allowed for all circuits",
+        "D: No RCD is needed if the installation is tested once before opening"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source states that amusement devices, fairgrounds and circuses require 30 mA additional protection for lighting circuits, socket outlet circuits up to 32 A, and mobile equipment supplied by flexible cable up to 32 A, and equipment should be at least IP44 [file:69]. A is wrong because the environment is harsh and needs enhanced protection. C is incorrect because the section requires 30 mA additional protection for the specified circuits. D is false because the installation must be inspected and tested after each assembly on site [file:69][file:71].",
+      "bsref": "M7.40"
+    },
+    {
+      "id": 5,
+      "question": "For operating and maintenance gangways in restricted areas such as switchrooms, what is the correct access rule when the gangway is longer than 10 m?",
+      "options": [
+        "A: It may be accessed from only one end if the door opens wider than 90 degrees",
+        "B: It should be open only to the public during maintenance",
+        "C: It must be accessible from both ends",
+        "D: It must be locked at both ends to stop unauthorized access"
+      ],
+      "correct_index": 2,
+      "explanation": "The correct answer is C because the source says gangways longer than 10 m must be accessible from both ends, and restricted areas must be clearly and visibly marked with access to unauthorized persons not permitted [file:69]. A is wrong because a single-end route is not adequate for longer gangways. B is obviously unsafe. D is incorrect because the objective is safe access and evacuation, not trapping the route [file:69][file:71].",
+      "bsref": "M7.29"
+    },
+    {
+      "id": 6,
+      "question": "What is the correct protection arrangement for onshore units supplying inland navigation vessels when the socket outlet rating exceeds 63 A?",
+      "options": [
+        "A: 30 mA RCD",
+        "B: 100 mA RCD",
+        "C: 300 mA RCD",
+        "D: No RCD is necessary because the vessel is floating"
+      ],
+      "correct_index": 2,
+      "explanation": "The correct answer is C because the source states that for onshore units of electrical shore connections for inland navigation vessels, sockets up to 63 A need RCD protection not exceeding 30 mA, and sockets over 63 A need RCD protection not exceeding 300 mA [file:69]. A and B are too low for the higher-current category. D is false because the marine environment still requires residual current protection [file:69][file:71].",
+      "bsref": "M7.30"
+    },
+    {
+      "id": 7,
+      "question": "Which statement is correct for a marina or caravan-park socket outlet on a floating pontoon or walkway?",
+      "options": [
+        "A: It may be at any height if the circuit has PME",
+        "B: It should normally be at least 1 m above the highest water level, but on floating pontoons and walkways this may be reduced to 300 mm",
+        "C: It must be flush with the deck to avoid trip hazards",
+        "D: It can be omitted if the distribution board is IP65"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source states that marina socket outlets should normally be at least 1 m above the highest water level, but on floating pontoons and walkways the height may be reduced to 300 mm [file:69]. A is wrong because PME does not remove the location rules. C is unsafe in a wet environment. D is incorrect because board enclosure rating does not replace the socket-location requirement [file:69][file:71].",
+      "bsref": "M7.9"
+    },
+    {
+      "id": 8,
+      "question": "What is the correct cable burial depth for underground cables in arable land, and why does the special location demand this?",
+      "options": [
+        "A: 0.5 m, because the ground is soft",
+        "B: 0.6 m, because only heavy vehicles are a risk",
+        "C: 0.75 m, because it is the standard general-purpose depth",
+        "D: 1.0 m, because arable land is subject to deep cultivation and mechanical damage"
+      ],
+      "correct_index": 3,
+      "explanation": "The correct answer is D because the source states that underground cables in arable land should be at least 1.0 m deep, reflecting the risk of cultivation and mechanical damage [file:69]. A, B and C are shallower than the stated requirement. This depth is more demanding than ordinary installations precisely because agricultural equipment can reach far below the surface [file:69][file:71].",
+      "bsref": "M7.5"
+    },
+    {
+      "id": 9,
+      "question": "For extra-low-voltage lighting installations using bare conductors, what is the correct maximum voltage and what extra safety measure is required for the transformer or supply arrangement?",
+      "options": [
+        "A: 25 V a.c. or 60 V d.c., with protection against fire risk from transformers and short circuits",
+        "B: 50 V a.c. or 120 V d.c., with no special fire precautions",
+        "C: 110 V centre-tapped only, with standard socket RCD protection",
+        "D: 230 V a.c., provided the conductors are insulated to Class II"
+      ],
+      "correct_index": 0,
+      "explanation": "The correct answer is A because the source states that for ELV lighting installations with bare conductors, the maximum voltage is 25 V a.c. or 60 V d.c., and protection against fire risk from transformers and from short circuits must be provided [file:69]. B and D are too high and unsafe. C refers to reduced-low-voltage construction-site systems, not bare-conductor ELV lighting [file:69][file:71].",
+      "bsref": "M7.15"
+    },
+    {
+      "id": 10,
+      "question": "In floor and ceiling heating systems, which pairing is correct for external influence protection and thermal limitation?",
+      "options": [
+        "A: IPX1 for ceilings and IPX7 for floors, with floor temperatures limited where skin or footwear may contact the surface and any zone limited to a maximum of 80C",
+        "B: IP20 for both, with no temperature limit because the heating is concealed",
+        "C: IPX4 for both, with 125C allowed anywhere in the system",
+        "D: IPX8 for floors only, because heating always involves water exposure"
+      ],
+      "correct_index": 0,
+      "explanation": "The correct answer is A because the source states that the minimum protection is IPX1 for ceilings and IPX7 for floors, and that where skin or footwear may contact floors the temperature shall be limited, with any zone limited to a maximum of 80C [file:69]. B is wrong because concealed heating still needs temperature control and ingress protection. C is unsafe and not stated. D is incorrect because immersion protection is not the general requirement for heating systems [file:69][file:71].",
+      "bsref": "M7.53"
+    }
+  ]
+}

@@ -14,7 +14,7 @@
         "C: 9200A 1321W",
         "D: 40A 230W"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: I=V/R=230/40=5.75A, P=V*I=230*5.75=1321W (or I\u00b2R=33.06*40=1322W). Combines Ohm+power M1.3 file3. B: Wrong P. C: Wrong I units. D: Wrong both. Practical: 1321W load cable 1.5mm\u00b2 ok. BS7671 Tbl52D file1. WC 225.",
       "bsref": "525.3"
     },
@@ -27,7 +27,7 @@
         "C: 50\u03a9",
         "D: 15\u03a9"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Parallel 20||20=10\u03a9, total=10+10=20\u03a9. Series adds, parallel halves equal Rs M1.4 file3. Ex: I=100/20=5A. B: Wrong parallel. C: All series. D: Half. Practical: Mixed lighting. BS7671 file1. Diagram: 10\u03a9 - parallel branch. WC 232.",
       "bsref": "433.1.1"
     },
@@ -40,7 +40,7 @@
         "C: 115V peak, 325V avg",
         "D: 460V peak, 230V avg"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Vp=230*\u221a2=325V, Vavg=0.637*325\u2248207V M1.6 file3. B: RMS as peak. C: Half RMS. D: 2RMS peak. Practical: Scope readings, rectifier avg. BS7671 AC file1. Diagram: Sine labels. WC 218.",
       "bsref": "525.3"
     },
@@ -53,7 +53,7 @@
         "C: 1380W 2300VAR 1840VA",
         "D: 2300W 1840VAR 1380VA"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: S=230*10=2300VA, P=S*PF=1380W, Q=\u221a(S\u00b2-P\u00b2)=1840VAR M1.21 file3. Triangle hyp S. B/C/D: Wrong assign. Practical: Penalty >0.9PF. Caps add Q lead. BS7671 App9 file1. WC 228.",
       "bsref": "Appendix 9"
     },
@@ -66,7 +66,7 @@
         "C: 6%",
         "D: 25%"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: VD=(11*25*100)/1000=27.5V, %=27.5/230*100=12%>3% FAIL M1.7 file3 BS7671 525.3 file1. B: Limit. C: Half L. D: Wrong mV. Practical: 6mm\u00b2 needed. Flicker motors stall. Tbl52E. WC 210.",
       "bsref": "525.3"
     },
@@ -79,7 +79,7 @@
         "C: 15\u03a9",
         "D: 7.5\u03a9"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: 1/Rt=3/15=0.2, Rt=5\u03a9. 1/n * R equal Rs M1.4 file3. B: Series. C: Single. D: Two. Practical: Load share radials. BS7671 file1. WC 215.",
       "bsref": "521.2"
     },
@@ -92,7 +92,7 @@
         "C: 230:400",
         "D: 1:1.74"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: K=400/230=1.74 Ns/Np? Step-up primary:sec 1.74:1 line-line M1.22 file3. B: Inverse. C: V rec. D: Current. Practical: Dist xfmr. BS7671 file1. WC 220.",
       "bsref": "414.3"
     },
@@ -105,7 +105,7 @@
         "C: 0.72\u03a9",
         "D: 0.18\u03a9"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: R20=0.028*100/10=0.28\u03a9, mult=1+(0.004*50)=1.2, Rt=0.336\u22480.36\u03a9 M1.5 file3. Temp coeff. B: 20\u00b0C. C: Double L. D: Half. Practical: Al VD higher Cu. BS7671 Tbl4D file1. WC 228.",
       "bsref": "Table 4D"
     },
@@ -118,7 +118,7 @@
         "C: 1.414",
         "D: 0.707"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Form=RMS/avg=230/(0.637*325)=1.11 M1.6 file3. B: Approx. C: \u221a2. D: RMS/Vp. Practical: CT scaling. BS7671 file1. WC 222.",
       "bsref": "Definition"
     },
@@ -131,7 +131,7 @@
         "C: 7.65W",
         "D: 510W"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: P=I\u00b2R=225*0.34=76.5W M1.9 file3. B: 20A. C: 5A. D: 30A. Practical: Derate grouping. BS7671 eq43 file1. WC 235.",
       "bsref": "43.2.2"
     }

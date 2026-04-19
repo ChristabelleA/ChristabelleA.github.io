@@ -1,0 +1,139 @@
+{
+  "quiz": "M6 Earthing Quiz - Level 10 (Advanced Detailed)",
+  "source": "file69 file71 file77 syllabus",
+  "totalquestions": 10,
+  "date": "2026-04-14",
+  "instructions": "MCQ Choose ABCD. Answers are distributed across different option positions. Explanations are detailed and include why the correct answer is correct and why the other options are incorrect.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Why is a foundation earth electrode often preferred for new buildings?",
+      "options": [
+        "A: It increases cable current rating",
+        "B: It gives a large contact area with the soil and is less prone to mechanical damage and corrosion when properly installed",
+        "C: It replaces the need for main bonding conductors",
+        "D: It makes the installation automatically TN-S"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source explains that larger soil contact area lowers resistance and that burying the electrode helps protect it from mechanical damage and corrosion; foundation electrodes are recommended for new buildings [file:69]. A is wrong because earthing does not increase cable current rating. C is false because main bonding is still required. D is incorrect because the earthing arrangement depends on the supply and installation, not simply on the electrode type [file:69][file:71].",
+      "bsref": "M6.1"
+    },
+    {
+      "id": 2,
+      "question": "What is the most important reason to protect an earth rod connection from corrosion and mechanical damage?",
+      "options": [
+        "A: To keep the rod hidden from inspection",
+        "B: To preserve the integrity of the earthing path so fault current can still flow safely and reliably",
+        "C: To increase the neutral voltage",
+        "D: To reduce the need for overcurrent devices"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source says the electrode pit protects the earth connection from corrosion and mechanical damage, maintaining a reliable low-resistance fault path [file:69]. A is irrelevant. C is wrong because the neutral voltage is not the purpose. D is false because overcurrent protection remains necessary [file:69][file:77].",
+      "bsref": "M6.1"
+    },
+    {
+      "id": 3,
+      "question": "Which statement best describes the current path in a TT system during an earth fault?",
+      "options": [
+        "A: Fault current returns entirely through the protective conductor back to the source",
+        "B: Fault current returns through the mass of earth and the installation's own earth electrode to the supply source",
+        "C: Fault current cannot flow in TT systems",
+        "D: Fault current always trips an RCD but never an MCB"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source defines TT as having the installation earthed by its own electrode with the return path through the general mass of earth [file:69][file:77]. A is wrong because that describes a metallic return path, not TT. C is false because fault current does flow, though it may be limited. D is incorrect because either type of device may operate depending on the fault and protection arrangement [file:69].",
+      "bsref": "M6.4"
+    },
+    {
+      "id": 4,
+      "question": "Why is supplementary bonding in a bathroom generally about exposed and extraneous conductive parts, not about all metal objects in the room?",
+      "options": [
+        "A: Because only parts that can create a dangerous touch potential difference need bonding",
+        "B: Because any metal object is automatically safe if it is painted",
+        "C: Because bathrooms are exempt from bonding rules",
+        "D: Because RCD protection makes bonding illegal"
+      ],
+      "correct_index": 0,
+      "explanation": "The correct answer is A because the source states that supplementary bonding is needed where simultaneously accessible exposed and extraneous conductive parts exist and normal disconnection times cannot be achieved; the aim is to control touch voltage [file:69]. B is wrong because paint is not the criterion. C is false because bathrooms are one of the classic special locations. D is incorrect because RCDs and bonding are complementary, not mutually exclusive [file:69][file:77].",
+      "bsref": "M6.6"
+    },
+    {
+      "id": 5,
+      "question": "Which condition most strongly indicates that a cable route may need additional mechanical protection in an earthing-related context?",
+      "options": [
+        "A: The circuit is in a room with bright lighting",
+        "B: The cable is installed where it may be exposed to impact, buried shallowly, or run where external influences could damage it",
+        "C: The earthing conductor is green-yellow",
+        "D: The supply voltage is 230 V"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source repeatedly notes that wiring systems and electrodes need protection from mechanical damage, corrosion and external influences, and that the installation method depends on the environment [file:69][file:71]. A is irrelevant. C is only identification, not protection. D is unrelated [file:69].",
+      "bsref": "M6.1"
+    },
+    {
+      "id": 6,
+      "question": "What is the best reason that multiple earth systems in one premises can be hazardous?",
+      "options": [
+        "A: They always reduce loop impedance to zero",
+        "B: They can create unwanted potential differences and circulating currents between otherwise separate systems",
+        "C: They make RCDs trip at exactly 30 mA",
+        "D: They eliminate the need for inspection and testing"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the syllabus explicitly warns about risks of multiple earth systems when services are shared, and the source says they can create dangerous potential differences and circulating currents [file:71][file:77]. A is false because zero impedance is impossible. C is wrong because RCD trip behavior is independent of the number of earth systems. D is incorrect because more complex systems need more verification, not less [file:71][file:77].",
+      "bsref": "M6.6"
+    },
+    {
+      "id": 7,
+      "question": "Why can a line-to-neutral fault fail to operate an RCD even though it is a serious fault?",
+      "options": [
+        "A: Because the RCD detects only open circuits",
+        "B: Because the current through line and neutral remains balanced through the sensing core, so the device sees it as a load rather than a residual fault",
+        "C: Because line-to-neutral faults never carry current",
+        "D: Because RCDs work only on three-phase circuits"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source states that line-to-neutral faults appear as load current, so no out-of-balance residual current is produced and the RCD does not trip [file:69][file:77]. A is wrong because RCDs do not detect open circuits. C is false because line-to-neutral faults can carry very high current. D is incorrect because single-phase RCDs are common [file:69].",
+      "bsref": "M6.5"
+    },
+    {
+      "id": 8,
+      "question": "What is the main purpose of periodic RCD testing by the built-in test button?",
+      "options": [
+        "A: To prove the earth electrode resistance meets the target value",
+        "B: To confirm that the trip mechanism operates correctly under an artificial imbalance",
+        "C: To measure the value of Ze",
+        "D: To test the insulation resistance of the circuit"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source says the test facility simply indicates correct functioning of the trip mechanism and should be operated quarterly [file:69][file:77]. A is wrong because the button does not measure electrode resistance. C is false because Ze is a separate loop test. D is incorrect because insulation resistance requires a dedicated test [file:69].",
+      "bsref": "M9.1"
+    },
+    {
+      "id": 9,
+      "question": "Why are maximum disconnection times shorter for TT final circuits than for TN final circuits?",
+      "options": [
+        "A: Because TT systems are always more powerful",
+        "B: Because fault current in TT systems is usually more limited by earth resistance, so protection has to operate within stricter time constraints to control shock risk",
+        "C: Because TN systems do not need disconnection times",
+        "D: Because TT systems use only RCDs and never fuses or breakers"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source explains that the earth return path in TT is high resistance, limiting fault current, and therefore TT disconnection times are stricter [file:69]. A is irrelevant. C is false because all relevant systems have disconnection requirements. D is incorrect because TT installations may use RCDs with overcurrent devices, not RCDs alone [file:69][file:77].",
+      "bsref": "M6.2"
+    },
+    {
+      "id": 10,
+      "question": "What is the most appropriate documentation practice after testing an earthing installation and making corrections?",
+      "options": [
+        "A: Leave the results verbal only, because earthing is self-evident",
+        "B: Record the tests, keep endorsed drawings and issue maintenance or re-certification recommendations where applicable",
+        "C: Only note the cable colours used",
+        "D: Delete the measurements once the job is complete"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the syllabus requires testing, documentation, endorsed drawings and written recommendations for periodic inspection and re-certification [file:71]. A is wrong because verbal-only records are inadequate. C is incomplete and not safety verification. D is false because the records must be retained for future reference and alterations [file:71][file:77].",
+      "bsref": "M9.1"
+    }
+  ]
+}

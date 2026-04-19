@@ -1,0 +1,139 @@
+{
+  "quiz": "M6 Earthing Quiz - Level 6 (Advanced Detailed)",
+  "source": "file69 file71 file77 syllabus",
+  "totalquestions": 10,
+  "date": "2026-04-13",
+  "instructions": "MCQ Choose ABCD. Answers are distributed across different option positions. Explanations are detailed and include why the correct answer is correct and why the other options are incorrect.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is the main reason the source recommends placing an earth electrode in a pit below ground level?",
+      "options": [
+        "A: To make the neutral conductor shorter",
+        "B: To increase the supply voltage at the rod",
+        "C: To prevent dangerous surface voltage gradients and protect the connection from corrosion and mechanical damage",
+        "D: To allow the rod to carry normal load current"
+      ],
+      "correct_index": 2,
+      "explanation": "The correct answer is C because the text explains that the resistance area around a rod can create dangerous surface voltages and that housing the electrode below ground helps avoid voltage appearing at ground level while also protecting the connection [file:69][file:77]. A is unrelated. B is wrong because the aim is not to increase voltage. D is false because the rod is not intended to carry normal load current [file:69].",
+      "bsref": "M6.1"
+    },
+    {
+      "id": 2,
+      "question": "Why can a 25 V potential difference be dangerous in the resistance area around an earth rod?",
+      "options": [
+        "A: Because it is above the normal 230 V supply",
+        "B: Because it can exist between points a small distance apart on the ground, enough to shock a person or livestock",
+        "C: Because it is only dangerous in an IT system",
+        "D: Because it prevents RCDs from working"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source says most of the rod voltage is dropped in the first few metres around the rod and that a 25 V potential difference across a person's or animal's body can be lethal in the right conditions [file:69]. A is false because 25 V is below the nominal mains voltage, but still dangerous in the right path. C is irrelevant. D is wrong because the rod voltage gradient is a separate hazard from RCD operation [file:69].",
+      "bsref": "M6.1"
+    },
+    {
+      "id": 3,
+      "question": "Which statement best describes the relationship between Ze and Zs in earth fault loop calculations?",
+      "options": [
+        "A: Zs = Ze + R1 + R2",
+        "B: Zs = Ze x R1 x R2",
+        "C: Zs = R1 - R2",
+        "D: Zs = U0 / R1"
+      ],
+      "correct_index": 0,
+      "explanation": "The correct answer is A because the source defines total loop impedance as Zs = Ze + R1 + R2, where Ze is the external loop impedance and R1 and R2 are the conductor resistances within the installation [file:69][file:77]. B is dimensionally and physically wrong. C is not the correct relationship. D is a fault-current equation rearrangement problem, not the definition of Zs [file:69].",
+      "bsref": "M6.2"
+    },
+    {
+      "id": 4,
+      "question": "Why does the source give separate maximum Ze values for TT, TN-S and TN-C-S systems?",
+      "options": [
+        "A: Because all systems use the same earth return path",
+        "B: Because the return path differs, so the supply authority can quote conservative maximum values for each system type",
+        "C: Because Ze is always measured with the installation disconnected from the supply",
+        "D: Because the value is unrelated to fault current"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the text gives different maximum likely values for each earthing system, reflecting the different return paths and practical limits used when exact measurement is not yet possible [file:69]. A is wrong because the return path is not the same in TT and TN systems. C is incorrect because Ze is measured at the intake position and the method depends on the situation. D is false because Ze directly affects fault current [file:69].",
+      "bsref": "M6.2"
+    },
+    {
+      "id": 5,
+      "question": "What is the purpose of the 0.8 rule when comparing measured Zs against tabulated maximum values?",
+      "options": [
+        "A: It compensates for likely increases in resistance due to temperature and testing conditions",
+        "B: It allows the cable size to be halved",
+        "C: It proves the RCD will trip",
+        "D: It is only used for lighting circuits"
+      ],
+      "correct_index": 0,
+      "explanation": "The correct answer is A because the source explains that a measured loop impedance must be lower than the tabulated maximum, with a common rule of thumb being 0.8 of the tabulated value to allow for temperature and operating-condition increases at fault time [file:69]. B is unrelated. C is wrong because the rule is for Zs comparison, not RCD operation. D is false because it applies to loop-impedance checks generally [file:69].",
+      "bsref": "M9.1"
+    },
+    {
+      "id": 6,
+      "question": "Why is it important that all main protective bonding is disconnected when measuring Ze?",
+      "options": [
+        "A: To avoid parallel paths that would make the reading artificially low or misleading",
+        "B: To make the reading equal to the line voltage",
+        "C: To prevent the cpc from overheating",
+        "D: To allow the meter to test insulation resistance instead"
+      ],
+      "correct_index": 0,
+      "explanation": "The correct answer is A because the source states that Ze is measured with main protective bonding disconnected so that parallel paths do not distort the external loop value [file:69]. B is incorrect. C is unrelated to the Ze test. D confuses loop impedance testing with insulation resistance testing [file:69].",
+      "bsref": "M9.1"
+    },
+    {
+      "id": 7,
+      "question": "Which statement best describes supplementary bonding conductor sizing when connected to exposed conductive parts?",
+      "options": [
+        "A: It must always be 1.0 mm2",
+        "B: It must always be larger than the line conductor",
+        "C: It must be the same size as the cpc connected to that exposed conductive part, subject to minimum sizes",
+        "D: It is never allowed in bathrooms"
+      ],
+      "correct_index": 2,
+      "explanation": "The correct answer is C because the source says supplementary bonding conductors connected to exposed conductive parts must be the same size as the associated cpc, subject to minimums such as 2.5 mm2 if protected or 4.0 mm2 if not [file:69]. A is wrong because there is no universal 1.0 mm2 rule. B is not required. D is false because bathrooms are one of the classic places where supplementary bonding may be relevant [file:69].",
+      "bsref": "M6.6"
+    },
+    {
+      "id": 8,
+      "question": "What is the main reason free-standing metal cabinets and workbenches are usually not classed as extraneous conductive parts?",
+      "options": [
+        "A: Because they are always insulated from touch",
+        "B: Because they do not normally introduce a potential from outside the installation's equipotential zone",
+        "C: Because they are automatically bonded by the supply authority",
+        "D: Because they are only found in industrial sites"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source says these items do not normally introduce an external potential into the equipotential zone, so they are not treated as extraneous conductive parts requiring bonding [file:69][file:77]. A is too absolute. C is wrong. D is false because such items can exist anywhere [file:69].",
+      "bsref": "M6.6"
+    },
+    {
+      "id": 9,
+      "question": "Why is a low-resistance fault path essential even where an RCD is installed?",
+      "options": [
+        "A: Because the RCD needs high fault current to operate by overcurrent",
+        "B: Because earthing and fault path integrity still limit touch voltage and support automatic disconnection, while the RCD provides additional protection",
+        "C: Because an RCD can only work with a PME supply",
+        "D: Because the fault path only matters in TT systems"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the text presents earthing and bonding as the base protection against touch voltage and automatic disconnection, while the RCD is additional protection and does not replace the need for a sound fault path [file:69][file:77]. A is wrong because RCDs operate on residual imbalance, not overcurrent. C is false. D is incorrect because fault-path integrity matters in TT, TN-S and TN-C-S systems [file:69].",
+      "bsref": "M6.1"
+    },
+    {
+      "id": 10,
+      "question": "Which option best explains why regular testing and documentation are required for an earthing installation?",
+      "options": [
+        "A: To prove the paint finish on the consumer unit is correct",
+        "B: To verify that continuity, electrode resistance and loop impedance remain suitable for safe fault protection and compliance",
+        "C: To replace the need for visual inspection",
+        "D: To allow the installation to be operated without bonding"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source shows that earthing verification includes continuity, earth electrode resistance and loop impedance testing so that fault protection remains effective and the installation stays compliant [file:69][file:77]. A is irrelevant. C is wrong because visual inspection is still part of the process. D is false because bonding remains necessary [file:69].",
+      "bsref": "M9.1"
+    }
+  ]
+}

@@ -14,7 +14,7 @@
         "C: Smooth DC EV",
         "D: High freq >1kHz"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Type A detects AC + pulsating DC from single phase Class I/II appliances like washers/PFC/EV M2.24 file3 BS531.2.4 file1. Trips 30mA 40ms. B: Type AC basic. C: Type B EV battery. D: Type F. Practical: Malta sockets Type A 411.3.3 test ramp. Nuisance Type AC on LED/PSU? Upgrade A. Diagram: Toroid + DC bias. WC 235.",
       "bsref": "531.2.4"
     },
@@ -27,7 +27,7 @@
         "C: 500mA fire",
         "D: No upstream needed"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Upstream 100mA/300mA selective time/Imax >30mA final clears first M2.24 file3 BS536.1 file1. Ex: 40mA fault final trips 25ms upstream 500ms. B: Nuisance. C: Agri. D: TT single. Practical: CU split RCD 30/100mA. Test selectivity. Diagram: TCC downstream first. WC 225.",
       "bsref": "411.3.3"
     },
@@ -40,7 +40,7 @@
         "C: 0.4s EF",
         "D: Never coord"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Thermal bimetal 1.13-1.45In ~10-60s curve C/B M2.26 file3 BS EN60898 file1. Ex: 24A lighting 30s trip. B: >5In. C: RCD. D: Iz<In. Practical: Coord 2.5mm\u00b2 Iz=27A. Diagram: TCC B curve. WC 220.",
       "bsref": "433.1.1"
     },
@@ -53,7 +53,7 @@
         "C: 60A magnetic",
         "D: 20A derate"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Fusing I2t coord 1.45In=46A >Iz safe pre-arc M2.26 file3 BS435.1 file1. Rewire 0.725Iz. Ex: 40A 30s ok. B: Nom. C: MCB. D: BS3036. Practical: Submain fuse. Let I\u00b2t low. WC 228.",
       "bsref": "435.1"
     },
@@ -66,7 +66,7 @@
         "C: IP20 indoor",
         "D: No IK needed"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: IP6X dust/IPX6 jet, IK10 5J hammer coastal corrosion M2.26 file3 BS522.3 IK08 min file1. B: Garage. C: Dry. D: Vandal. Practical: Seafront GRP box. Ex: Salt spray test. Table52C. WC 215.",
       "bsref": "522.3"
     },
@@ -79,7 +79,7 @@
         "C: Upstream only",
         "D: RCD backup"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Upstream k\u00b2S >> down let I\u00b2t discrim up to 10kA M2.28 file3 BS536.1 tables file1. Ex: 25kA fault 40A trips 0.1s 160A 1s. B: Total. C: No. D: Leak. Practical: MCCB/MCB cascade. WC 232.",
       "bsref": "536.1"
     },
@@ -92,7 +92,7 @@
         "C: Whole current no CT",
         "D: kVAR only"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Burden low VA/Vs=2/(5\u00b2 R)=0.08\u03a9 <CL1 limit err<1% M2.23 file3. B: High. C: <100A. D: Reactive. Practical: Enemalta CT tamper seal. Ex: 400/500=80% read. WC 218.",
       "bsref": "Appendix 3"
     },
@@ -105,7 +105,7 @@
         "C: Cu corrode",
         "D: PVC best"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: \u03c1Al/\u03c1Cu=1.68 Al needs 1.6x S same VD M2.25 file3 BS522.1 file1. B: No. C: Galvanic if mix. D: Insul. Practical: SWA Al cheap heavy. WC 240.",
       "bsref": "522.1"
     },
@@ -118,7 +118,7 @@
         "C: MCB replace",
         "D: After RCD"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Type1 50kA/10ms Type2 20kA/\u03bcs coord main protect sub M2.26 file3 BS534.4 file1. Ex: Storm 25kA clamped 1.5kV. B: Partial. C: No. D: Nuisance. Practical: Malta lightning map. WC 225.",
       "bsref": "534.4"
     },
@@ -131,7 +131,7 @@
         "C: 200-240V",
         "D: SELV 50V"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Nominal 230V \u00b110% BandI -14% UV 207V +6% OV 253V M2.27 file3 ESQCR file1. B: Wrong %. C: Old. D: ELV. Practical: UV relay motors. Ex: 253V insulation ok. WC 230.",
       "bsref": "445.1"
     }

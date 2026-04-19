@@ -14,7 +14,7 @@
         "C: No, IA < 200A conventional",
         "D: Table always governs"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Manufacturer k\u00d7conventional IA=136\u00d7100A=136A measured IA=139A >136A so meets 0.4s even if table exceeded M5.5 file3. B table conservative. C wrong IA. D manufacturer data permitted. Practical: verify k value source. WC 675.",
       "bsref": "Table 41.3"
     },
@@ -27,7 +27,7 @@
         "C: AC ramp only required",
         "D: Type S time delay needed"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: General Type A <40ms all multiples + ramp sensitivity PASS M5.5 file3. B within limits. C incomplete. D selective. Practical: test both buttons. WC 680.",
       "bsref": "612.9.1"
     },
@@ -40,7 +40,7 @@
         "C: RCD nuisance likely",
         "D: ZE perfect no leakage"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: ZE=310\u03a9 <2000\u03a9 compliant but 5mA standing indicates potential fault M5.5 file3. B rod target. C possible. D ignore leak. Practical: trace leakage. WC 685.",
       "bsref": "Table 41.5"
     },
@@ -53,7 +53,7 @@
         "C: Retest 500V industrial",
         "D: Dimmer requires 2M\u03a9"
       ],
-      "correctindex": 1,
+      "correct_index": 1,
       "explanation": "Why B correct: Domestic lighting \u22651M\u03a9 at 250V DC all combinations PASS M5.5 file3. A all pass. C wrong voltage. D no. Practical: document conditions. WC 690.",
       "bsref": "612.3.2"
     },
@@ -66,7 +66,7 @@
         "C: C3 inappropriate device",
         "D: FI standard practice"
       ],
-      "correctindex": 1,
+      "correct_index": 1,
       "explanation": "Why B correct: 13A fuse cannot protect shower circuit C2 M5.5 file3. A borderline. C partial. D wrong. Practical: 16A DP switch. WC 695.",
       "bsref": "652.2"
     },
@@ -79,7 +79,7 @@
         "C: RCD test first isolates",
         "D: Functional before Zs"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Zs test energised trips RCD - test before RCD function M5.5 file3. B wrong. C opposite. D last. Practical: note RCD operation. WC 700.",
       "bsref": "612.2"
     },
@@ -92,7 +92,7 @@
         "C: FAIL conventional 100A only",
         "D: RCD bypasses calculation"
       ],
-      "correctindex": 1,
+      "correct_index": 1,
       "explanation": "Why B correct: Manufacturer data IA=124A > k\u00d7conventional 115A PASS even table exceeded M5.5 file3. A table conservative. C ignores manufacturer. D no. Practical: document k source. WC 705.",
       "bsref": "Table 41.3"
     },
@@ -105,7 +105,7 @@
         "C: Clamp TT systems only",
         "D: Same accuracy always"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Clamp convenient single rod, 4-terminal accurate complex systems M5.5 file3. B AC/DC both. C TN possible. D 4-term superior. Practical: verify method. WC 710.",
       "bsref": "612.8"
     },
@@ -118,7 +118,7 @@
         "C: C2 potential hazard",
         "D: Code 4 not inspected"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Exposed live parts immediate risk C1 M5.5 file3. B downplay. C borderline. D visible. Practical: fit cover immediately. WC 715.",
       "bsref": "652.2"
     },
@@ -131,7 +131,7 @@
         "C: Only commercial needs judgement",
         "D: Client signature substitutes"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Test results require interpretation against standards for compliance statement M5.5 file3. B incomplete record. C all installations. D verification only. Practical: complete certificate. WC 720.",
       "bsref": "612.13"
     }

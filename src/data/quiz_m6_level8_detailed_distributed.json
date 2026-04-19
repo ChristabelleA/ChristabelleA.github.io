@@ -1,0 +1,139 @@
+{
+  "quiz": "M6 Earthing Quiz - Level 8 (Advanced Detailed)",
+  "source": "file69 file71 file77 syllabus",
+  "totalquestions": 10,
+  "date": "2026-04-13",
+  "instructions": "MCQ Choose ABCD. Answers are distributed across different option positions. Explanations are detailed and include why the correct answer is correct and why the other options are incorrect.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Why is a common earth point important in a multi-consumer facility where services are shared?",
+      "options": [
+        "A: It lets every circuit use its own independent fault path so discrimination is automatic",
+        "B: It prevents dangerous potential differences and reduces the risk of circulating currents between different installations",
+        "C: It removes the need for bonding to metallic pipework",
+        "D: It makes the supply transformer unnecessary"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the syllabus states that multi-consumer facilities need one common earth point, and the source warns that multiple earth systems in the same premises can create dangerous potential differences and circulating currents [file:71][file:77]. A is wrong because separate paths do not guarantee discrimination. C is false because bonding is still required. D is unrelated to earthing and distribution [file:71].",
+      "bsref": "M6.6"
+    },
+    {
+      "id": 2,
+      "question": "What is the main earthing concern when lightning protection is linked to the electrical earthing system?",
+      "options": [
+        "A: The lighting circuit must be re-rated for surge current",
+        "B: The earthing system must be connected in a way that coordinates different earthing purposes without creating dangerous differences in potential",
+        "C: The circuit protective conductor should be omitted",
+        "D: The earth electrode should always be removed"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source states that electrical earthing may be used in conjunction with lightning-protection earthing, so the connection must be coordinated carefully to avoid hazardous potential differences while serving different earthing functions [file:71][file:77]. A is unrelated and too narrow. C is wrong because CPCs remain essential. D is false because the electrode is part of the protection system [file:71].",
+      "bsref": "M6.7"
+    },
+    {
+      "id": 3,
+      "question": "Which statement best explains why supplementary bonding may be required in bathrooms or swimming pools?",
+      "options": [
+        "A: Because all such locations always have a TN-C-S supply",
+        "B: Because simultaneously accessible exposed and extraneous conductive parts may exist and the disconnection time may not be achievable in the normal manner",
+        "C: Because it replaces the RCD requirement completely",
+        "D: Because metal fixtures are not allowed in these areas"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source says supplementary bonding is used in special locations such as bathrooms, swimming pools and agricultural premises, especially where required disconnection times cannot be met and simultaneously accessible conductive parts exist [file:69]. A is wrong because bonding is not tied to one earthing arrangement. C is false because it does not replace RCD protection. D is incorrect because metal fixtures may be present; the issue is safe potential control [file:69].",
+      "bsref": "M6.6"
+    },
+    {
+      "id": 4,
+      "question": "What does the resistance limit R <= 50/Ia for supplementary bonding mean in practice?",
+      "options": [
+        "A: The bonding conductor must always be shorter than 50 m",
+        "B: The bonding path must have low enough resistance that the protective device can operate quickly enough under fault conditions",
+        "C: The conductor must be made from silver",
+        "D: The value applies only to lighting circuits"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the text states that when supplementary bonding is necessary, the conductor resistance should satisfy R <= 50/Ia, which ensures enough fault current can flow for the protection to disconnect in time [file:69]. A is a length rule that does not appear in the source. C is wrong because material is not the point. D is false because the rule is about fault protection in the relevant accessible locations, not lighting circuits [file:69].",
+      "bsref": "M6.6"
+    },
+    {
+      "id": 5,
+      "question": "Why is a low-resistance path still needed even when the installation uses RCD additional protection?",
+      "options": [
+        "A: Because the RCD only works if the earth electrode resistance is zero",
+        "B: Because earthing and bonding control touch voltage and support fault clearance, while the RCD provides additional shock protection",
+        "C: Because the RCD carries normal load current through earth",
+        "D: Because the RCD removes the need to test continuity"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source treats earthing and bonding as the main safety path and RCDs as additional protection, not as a substitute for a sound fault path [file:69][file:77]. A is wrong because zero electrode resistance is not required. C is false because an RCD does not carry normal load current through earth. D is incorrect because continuity and loop testing remain necessary [file:69].",
+      "bsref": "M6.2"
+    },
+    {
+      "id": 6,
+      "question": "What is the most accurate reason a line-to-earth fault is more dangerous than a line-to-neutral fault from an earthing point of view?",
+      "options": [
+        "A: Line-to-earth faults always have lower fault current",
+        "B: A line-to-earth fault creates a shock-risk path through exposed metalwork or earth, while line-to-neutral faults usually do not involve the same touch-voltage hazard",
+        "C: Line-to-neutral faults never trip overcurrent devices",
+        "D: Line-to-earth faults only occur in TT systems"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source explains that an earth fault is a line-to-earth short and that the earthing system exists to clear this kind of fault and limit shock risk [file:69][file:77]. A is not generally true. C is false because overcurrent devices may trip on either fault type. D is wrong because line-to-earth faults can occur in TT, TN-S and TN-C-S systems [file:69].",
+      "bsref": "M6.3"
+    },
+    {
+      "id": 7,
+      "question": "Why is continuity testing of CPCs important before energizing a new installation?",
+      "options": [
+        "A: It confirms the earth fault path is intact so fault current can flow to operate protective devices",
+        "B: It measures the insulation resistance of the cable sheath",
+        "C: It proves the RCD sensitivity is 100 mA",
+        "D: It removes the need for a main switch"
+      ],
+      "correct_index": 0,
+      "explanation": "The correct answer is A because the source identifies continuity as part of earthing verification and explains that the earthing system must provide a reliable fault path for automatic disconnection [file:69][file:77]. B is wrong because insulation resistance is a different test. C is unrelated. D is false because isolation and switching are still required [file:69].",
+      "bsref": "M9.1"
+    },
+    {
+      "id": 8,
+      "question": "What is the main hazard of leaving an earth rod installed at ground level without a pit?",
+      "options": [
+        "A: The rod may become too conductive to work",
+        "B: Dangerous voltage may appear at the surface around the electrode, exposing people or livestock to shock",
+        "C: The neutral voltage will increase permanently",
+        "D: The cable size must be doubled automatically"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source says most of the voltage is dropped close to the electrode and that a pit below ground level helps prevent voltages appearing at ground level [file:69][file:77]. A is wrong because the rod does not become too conductive to function; the issue is the surface gradient. C is unrelated. D is false because cable size is not automatically changed by the electrode location [file:69].",
+      "bsref": "M6.1"
+    },
+    {
+      "id": 9,
+      "question": "What is the best reason to treat free-standing metal cabinets and workbenches differently from pipes and structural steelwork?",
+      "options": [
+        "A: They are usually extraneous conductive parts that always need main bonding",
+        "B: They normally do not introduce a potential from outside the installation into the equipotential zone",
+        "C: They are only relevant in domestic installations",
+        "D: They must be connected to the earth electrode instead of the MET"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source says such items are not usually considered extraneous conductive parts since they do not introduce an external potential into the zone [file:69]. A is wrong because they are not normally part of the service bonding set. C is false because this principle is general. D is incorrect because it does not follow that they must be connected separately to the earth electrode [file:69].",
+      "bsref": "M6.6"
+    },
+    {
+      "id": 10,
+      "question": "What should be done when a documented risk assessment is used to omit 30 mA additional RCD protection in non-domestic premises?",
+      "options": [
+        "A: The installation can be left untested",
+        "B: The risk assessment must justify the omission, and other protection measures and verification still apply",
+        "C: The earth electrode may be removed",
+        "D: The bonding conductors may be reduced below minimum sizes"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source says that outside domestic premises, 30 mA additional protection may be omitted only if supported by a documented risk assessment, which does not remove the need for the rest of the protective measures or testing [file:69]. A is wrong because verification remains necessary. C is false because earthing is still required. D is incorrect because conductor sizing rules still apply [file:69].",
+      "bsref": "M6.5"
+    }
+  ]
+}

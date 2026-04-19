@@ -14,7 +14,7 @@
         "C: Method D direct soil",
         "D: Method E free air"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Method C is cables clipped direct to surface, standard domestic installation M4.1 file3 T4A1. B incorrect. C soil. D conduit. E spaced. Practical: 6242Y green/yellow. WC 220.",
       "bsref": "522.8.10"
     },
@@ -27,7 +27,7 @@
         "C: 16A lighting",
         "D: 6A fuse"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: 2.5mm\u00b2 Iz=27A MCB20A coord ring/radial M4.2 file3 Tbl4D5. B overload risk. C lighting. D legacy. Practical: RCBO20A. WC 225.",
       "bsref": "433.1.204"
     },
@@ -40,7 +40,7 @@
         "C: 150mm bends",
         "D: 1200mm max"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: M4.3 file3 BS7671 522.8.5 spacing prevents sag heat. B steeper. C tight. D too far. Practical: Plastic clip 25mm edge. WC 230.",
       "bsref": "522.8.5"
     },
@@ -53,7 +53,7 @@
         "C: 400V zone1",
         "D: No limit"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Zone0 bathtub SELV only M4.4 file3 701.411. B zone2. C zone1. D wrong. Practical: Shaver IPX4 zone1. WC 235.",
       "bsref": "701.411.3.3"
     },
@@ -66,7 +66,7 @@
         "C: No earth",
         "D: TT fuse"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Malta TT rod RCD30mA ZE200\u03a9 max M4.5 file3 541.4. B supply. C unsafe. D wrong. Practical: 16mm rod 2.4m. WC 240.",
       "bsref": "541.4"
     },
@@ -79,7 +79,7 @@
         "C: Sharp 90\u00b0",
         "D: 10x"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Min bend 6x OD insulation integrity M4.6 file3 522.8.2. B insulation stress. C damage. D multi-core. Practical: Clip position. WC 245.",
       "bsref": "522.8.2"
     },
@@ -92,7 +92,7 @@
         "C: Under stairs accessible",
         "D: Loft inaccessible"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: CU readily accessible <2.5m not bathroom M4.7 file3 513.1. B zone0. C EICR issue. D no. Practical: Metal enclosure RCBO. WC 250.",
       "bsref": "513.1"
     },
@@ -105,7 +105,7 @@
         "C: 1.15",
         "D: 0.71"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Tbl5C 35\u00b0C Ca=0.94 M4.8 file3. B 30\u00b0C. C cool. D hot. Practical: Loft roof. WC 255.",
       "bsref": "Table 5C"
     },
@@ -118,7 +118,7 @@
         "C: IP66 submersible",
         "D: IPXXD finger"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: External socket IP44 RCD M4.9 file3 526.4. B no. C over. D back. Practical: Weatherproof SW. WC 260.",
       "bsref": "526.4"
     },
@@ -131,7 +131,7 @@
         "C: No PME",
         "D: Separate earth"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: PME bonding 6mm\u00b2 min MET M4.10 file3 521.10. B rod. C TT. D no. Practical: Clamp accessible. WC 265.",
       "bsref": "521.10.3"
     }

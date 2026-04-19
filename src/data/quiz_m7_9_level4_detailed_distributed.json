@@ -1,0 +1,139 @@
+{
+  "quiz": "M7-9 Special Locations Quiz - Level 4 (Detailed)",
+  "source": "file69 file71 file77 syllabus",
+  "totalquestions": 10,
+  "date": "2026-04-17",
+  "instructions": "MCQ Choose ABCD. Answers are distributed across different option positions. Explanations are detailed and include why the correct answer is correct and why the other options are incorrect.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "A bathroom shower area has no tray. What is the correct interpretation of zone 0 for that location?",
+      "options": [
+        "A: Zone 0 is the entire bathroom up to ceiling height",
+        "B: Zone 0 is the area 100 mm above the floor within 600 mm of the fixed water outlet, or 1200 mm for the extended zone",
+        "C: Zone 0 begins only after 2.25 m above the floor",
+        "D: Zone 0 is only the metal pipework inside the wall"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source defines zone 0 for a shower area without a tray as the space 100 mm above the floor within 600 mm of the fixed water outlet, with an extended zone reaching 1200 mm [file:69]. A is too broad and would make the whole room zone 0, which is wrong. C is actually the upper limit associated with zone 1 and zone 2, not zone 0. D is unrelated to the zoning definition [file:69][file:77].",
+      "bsref": "M7.1"
+    },
+    {
+      "id": 2,
+      "question": "What is the most accurate statement about supplementary equipotential bonding in bathroom locations when all circuits are RCD protected?",
+      "options": [
+        "A: Supplementary bonding is always mandatory in every bathroom regardless of the rest of the installation",
+        "B: Supplementary bonding may be omitted if all extraneous conductive parts are bonded and all circuits are RCD protected",
+        "C: Supplementary bonding replaces the need for earthing conductors",
+        "D: Supplementary bonding is only needed in dry rooms"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source explains that bathroom supplementary bonding may be omitted when the installation has protective earthing and automatic disconnection, all extraneous conductive parts are connected to protective bonding, and all circuits are RCD protected [file:69]. A is too absolute. C is false because bonding does not replace earthing conductors. D is the opposite of the rule, since bonding is used where shock risk is elevated [file:69].",
+      "bsref": "M7.1"
+    },
+    {
+      "id": 3,
+      "question": "For swimming pools, what is the correct interpretation of zone 1 and its permitted equipment?",
+      "options": [
+        "A: Zone 1 allows ordinary socket outlets if they are inside an IP44 enclosure",
+        "B: Zone 1 extends 2 m horizontally from zone 0 and 2.5 m above it, and generally only SELV or specially permitted equipment may be used",
+        "C: Zone 1 is the area below the pool floor only",
+        "D: Zone 1 has no protection requirements if an RCD is fitted"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source states that pool zone 1 extends 2.0 m horizontally from zone 0 and 2.5 m vertically above it, and that only SELV or specially permitted equipment is allowed there [file:69]. A is wrong because ordinary socket outlets are not generally allowed there. C is incorrect because zone 1 is around and above the pool, not under the floor. D is false because zoning restrictions still apply even when RCDs are used [file:69][file:77].",
+      "bsref": "M7.2"
+    },
+    {
+      "id": 4,
+      "question": "Which enclosure protection is required for equipment in swimming pool zone 0?",
+      "options": [
+        "A: IPX4",
+        "B: IPX5",
+        "C: IPX8",
+        "D: IP2X"
+      ],
+      "correct_index": 2,
+      "explanation": "The correct answer is C because the source specifies that zone 0 in swimming pools requires IPX8, reflecting immersion protection [file:69]. A and B are not sufficient for immersion. D only describes finger protection and is irrelevant to water exposure [file:69].",
+      "bsref": "M7.2"
+    },
+    {
+      "id": 5,
+      "question": "In a sauna, why must zone 3 wiring and accessories be selected with high temperature endurance in mind?",
+      "options": [
+        "A: Because zone 3 is colder than zone 1",
+        "B: Because the temperature around the heater can be high enough to damage ordinary insulation and accessories",
+        "C: Because the sauna requires no moisture resistance",
+        "D: Because the only danger is mechanical impact"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source states that sauna zone 3 equipment must tolerate much higher temperatures, and cable sheaths may need to withstand about 175C [file:69]. A is incorrect because the issue is heat, not cold. C is incomplete because sauna installations may also be exposed to cleaning moisture. D is wrong because the dominant hazard is thermal, not impact [file:69][file:77].",
+      "bsref": "M7.3"
+    },
+    {
+      "id": 6,
+      "question": "What is the correct protective arrangement for socket outlets in a marina located on a floating pontoon?",
+      "options": [
+        "A: They may be placed anywhere above the waterline with no RCD",
+        "B: They should be at least 300 mm above the highest water level where the pontoon is floating, and be appropriately protected",
+        "C: They must be below the pontoon deck to avoid weather exposure",
+        "D: They are exempt because boats have their own earthing"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source says marina socket outlets should normally be installed not less than 1 m above the highest water level, but floating pontoons and walkways may reduce that to 300 mm [file:69]. A is unsafe. C is wrong because below-deck placement would increase water risk. D is false because shore supply installation rules still apply [file:69][file:77].",
+      "bsref": "M7.9"
+    },
+    {
+      "id": 7,
+      "question": "At a construction site, what is the correct approach for socket outlet circuits up to 32 A?",
+      "options": [
+        "A: They should be protected only by a fuse at the origin",
+        "B: They should use reduced low voltage, SELV/PELV, electrical separation, or ADS with additional 30 mA RCD protection",
+        "C: They should be left unprotected to allow portable tools to start",
+        "D: They must always be fed by a 500 mA RCD"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source lists the permitted protections for construction-site socket outlet circuits up to 32 A: reduced low voltage, SELV/PELV, electrical separation, or ADS with 30 mA RCD additional protection [file:69]. A is incomplete and not enough on its own. C is unsafe. D is too high for this category and does not match the required additional protection [file:69].",
+      "bsref": "M7.4"
+    },
+    {
+      "id": 8,
+      "question": "What is the correct requirement for socket outlets on an exhibition stand supply board?",
+      "options": [
+        "A: The origin of the supply should use a time-delayed RCD not exceeding 300 mA, while final socket outlets up to 32 A need 30 mA additional protection",
+        "B: The origin must have no RCD if the stand is indoors",
+        "C: All circuits should be protected only by 100 mA RCDs",
+        "D: Socket outlets on the stand may omit earthing if the enclosure is metallic"
+      ],
+      "correct_index": 0,
+      "explanation": "The correct answer is A because the source states that the supply cable to a stand or unit should be protected at the origin by a time-delayed RCD not exceeding 300 mA, and all socket outlet circuits not exceeding 32 A require 30 mA RCD protection [file:69]. B is wrong because indoor use does not remove the need for protection. C is too weak for final sockets and does not match the section. D is false because metallic enclosure does not replace earthing [file:69].",
+      "bsref": "M7.11"
+    },
+    {
+      "id": 9,
+      "question": "In a medical location group 2, what is the best description of the IT-system requirement?",
+      "options": [
+        "A: IT systems are used for life-support and surgical applications, and socket outlets supplying medical equipment must be unswitched and fitted with a supply indicator",
+        "B: IT systems are only for lighting circuits",
+        "C: IT systems are forbidden because they are too complex",
+        "D: Group 2 locations do not need supplementary equipotential bonding"
+      ],
+      "correct_index": 0,
+      "explanation": "The correct answer is A because the source states that IT systems shall be used for equipment and systems in group 2 intended for life support and surgical applications, and that socket outlets supplying medical equipment must be unswitched and fitted with a supply indicator [file:69]. B is too narrow. C is the opposite of the stated requirement. D is wrong because supplementary equipotential bonding is required in groups 1 and 2 [file:69].",
+      "bsref": "M7.10"
+    },
+    {
+      "id": 10,
+      "question": "What is the key requirement for electric vehicle charging equipment outdoors?",
+      "options": [
+        "A: It may be unsealed because the charger is only used occasionally",
+        "B: It should be at least IP44 rated and the mode/pilot arrangements must ensure safe connection and earthing integrity",
+        "C: It only needs protection from overload, not shock",
+        "D: It can share a normal socket circuit without any special measures"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source states that outdoor EV charging point equipment should be at least IP44 rated, and the charging modes use pilot control functions to ensure the earthing is intact before energization [file:69]. A is unsafe. C is wrong because shock protection is central to EV charging. D is false because EV charging has dedicated requirements and cannot simply be treated as an ordinary socket load [file:69][file:71].",
+      "bsref": "M7.22"
+    }
+  ]
+}

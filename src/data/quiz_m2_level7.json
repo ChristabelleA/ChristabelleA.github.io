@@ -14,7 +14,7 @@
         "C: All instant",
         "D: Single top"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Each Imax > sub In *5 + time gap BS T12/13 verify M2.24 file3. Ex: 0.8A Tier4 only. Practical: Tower block. WC 295.",
       "bsref": "531.3.2"
     },
@@ -27,7 +27,7 @@
         "C: Asymmetric DC",
         "D: Thermal only"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: HV HRC ultra-rapid LV ACB short-time discrim M2.28 file3 BS2692 EN60947 TCC file1. Ex: 150kA sys HRC 0.5ms. Practical: Dist xfmr. WC 310.",
       "bsref": "536.1"
     },
@@ -40,7 +40,7 @@
         "C: 34A",
         "D: MCB 40A"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Iz34 Ca0.71=24.14 ff0.725=17.5<25 overload risk M2.26 file3 App3 T4D file1. Practical: U/S rewire MCB. WC 300.",
       "bsref": "435.1"
     },
@@ -53,7 +53,7 @@
         "C: Ex e",
         "D: Spark risk"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Ex op fibre no elec spark arc-proof HazLoc M2.26 file3 IEC60079-28 file1. Practical: Petrochem data. WC 315.",
       "bsref": "522.3"
     },
@@ -66,7 +66,7 @@
         "C: DC UPS",
         "D: Bypass only"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: ATS withstand UPS max SC discrim M2.28 file3 EN60947 file1. Practical: Tier4 redundant. WC 325.",
       "bsref": "536.1"
     },
@@ -79,7 +79,7 @@
         "C: Burden issue",
         "D: AC HV"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Fibre optic CT laser no core sat err0.1% DC/AC M2.23 file3 IEC61850 file1. Practical: Substat digital. WC 290.",
       "bsref": "Appendix 3"
     },
@@ -92,7 +92,7 @@
         "C: DC same",
         "D: Single only"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Multi-run balance I reduce \u0394V touch heat M2.25 file3 App4(14) file1. Practical: Parallel SWA. WC 335.",
       "bsref": "522.1"
     },
@@ -105,7 +105,7 @@
         "C: T3 main",
         "D: No T1"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: 3-stage front/voltage wave coord M2.26 file3 EN61643-22 file1. Practical: Hospital. WC 320.",
       "bsref": "534.4"
     },
@@ -118,7 +118,7 @@
         "C: UV steady",
         "D: PF"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: THDu<8% planning levels G5.5 M2.27 file3. Practical: PV inverter comp. WC 345.",
       "bsref": "445.1"
     },
@@ -131,7 +131,7 @@
         "C: Fire 300mA",
         "D: DC"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: RCM IT 1st fault alarm <30mA M2.24 file3 IEC61557-8 file1. Practical: Theatre med. WC 355.",
       "bsref": "411.3.3"
     }

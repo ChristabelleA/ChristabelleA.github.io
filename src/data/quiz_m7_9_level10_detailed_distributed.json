@@ -1,0 +1,139 @@
+{
+  "quiz": "M7-9 Special Locations Quiz - Level 10 (Detailed)",
+  "source": "file69 file71 file77 syllabus",
+  "totalquestions": 10,
+  "date": "2026-04-19",
+  "instructions": "MCQ Choose ABCD. Answers are distributed across different option positions. Explanations are detailed and include why the correct answer is correct and why the other options are incorrect.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "In a medical location group 2 room, which combination is correct for life-support or surgical equipment and why is it used instead of an ordinary TN arrangement?",
+      "options": [
+        "A: IT system with supplementary equipotential bonding and un-switched medical socket outlets with supply indicators",
+        "B: Ordinary TN final circuits with 100 mA RCDs and switched sockets",
+        "C: SELV only for every item of equipment in the room",
+        "D: No special arrangement is needed if the room has standby generators"
+      ],
+      "correct_index": 0,
+      "explanation": "The correct answer is A because the source states that IT systems shall be used for equipment and systems in group 2 locations intended for life support and surgical applications, supplementary equipotential bonding shall be provided, and socket outlets supplying medical equipment must be un-switched and fitted with a supply indicator [file:69]. B is wrong because the standard TN approach does not meet those special requirements. C is too restrictive and not what the section prescribes. D is false because standby generation does not replace the specific protection and bonding requirements for medical group 2 locations [file:69][file:71].",
+      "bsref": "M7.10"
+    },
+    {
+      "id": 2,
+      "question": "Which statement is correct for construction-site supplies above 32 A and what additional site practice should be followed at the intake board?",
+      "options": [
+        "A: A 30 mA RCD is mandatory, and the intake board must be permanently locked away from all users",
+        "B: No RCD is needed if the cable is armoured, and the board can be left open for easy access",
+        "C: A 500 mA RCD is required, and the assembly should have a lockable isolator with overcurrent and fault protection devices",
+        "D: 100 mA RCDs are required, and the intake board only needs a main switch"
+      ],
+      "correct_index": 2,
+      "explanation": "The correct answer is C because the source states that for socket outlet circuits rated above 32 A on construction sites, a 500 mA RCD is required, and the Assembly for Construction Sites should comprise a lockable isolator together with overcurrent devices, fault protective devices and socket outlets where required [file:69]. A is incorrect because 30 mA is not the stated requirement for this current range. B is wrong because armour does not remove the residual-current protection requirement. D is incomplete because the section requires more than a main switch [file:69][file:71].",
+      "bsref": "M7.4"
+    },
+    {
+      "id": 3,
+      "question": "For an exhibition stand, what is the correct supply arrangement for socket outlets and how should the stand\u2019s metalwork be treated?",
+      "options": [
+        "A: Ordinary domestic sockets with a single RCD at the origin, no bonding required",
+        "B: BS EN 60309-2 IP44 socket outlets mounted between 0.5 m and 1.5 m above ground, individually protected by overcurrent devices and 30 mA RCDs, with accessible metalwork bonded to the unit earthing point",
+        "C: Socket outlets may be floor-mounted if they are labelled",
+        "D: Only a 300 mA time-delayed RCD is required for all stand circuits"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source states that socket outlets at exhibitions and stands should be to BS EN 60309-2, IP44, mounted between 0.5 m and 1.5 m above ground, and protected individually by overcurrent devices and 30 mA RCDs, with accessible metallic structural parts connected by a protective bonding conductor to the unit earthing point [file:69]. A is wrong because temporary stands need the higher specified protection. C is incorrect because the height and protection rules are specific. D is not enough for the final circuits identified in the section [file:69][file:71].",
+      "bsref": "M7.11"
+    },
+    {
+      "id": 4,
+      "question": "In a marina or caravan park, what is the correct arrangement for socket-outlet height and the special earth requirement where a PME terminal is present?",
+      "options": [
+        "A: Sockets must always be at deck level, and PME is prohibited everywhere",
+        "B: Sockets should normally be at least 1 m above the highest water level, reduced to 300 mm on floating pontoons/walkways, and where PME is used each socket\u2019s protective conductor should be connected to an earth rod",
+        "C: Socket height is irrelevant if the enclosure is IP65",
+        "D: PME means the socket can be left unearthed because the supply is already earthed"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source says marina socket outlets should normally be at least 1 m above the highest water level, but on floating pontoons and walkways this height may be reduced to 300 mm, and if the supply has a PME terminal the protective conductor of each socket needs to be connected to an earth rod [file:69]. A and D are incorrect because the location still needs the height and earthing measures. C is wrong because enclosure rating does not replace the position and earthing requirements [file:69][file:71].",
+      "bsref": "M7.9"
+    },
+    {
+      "id": 5,
+      "question": "Which statement is correct for agricultural and horticultural locations regarding cable burial depth and supplementary bonding?",
+      "options": [
+        "A: Underground cables in arable land should be at least 1.0 m deep, and supplementary bonding should connect exposed and extraneous conductive parts accessible to livestock",
+        "B: 0.3 m depth is enough because farm work is mostly manual, and bonding is optional",
+        "C: 0.6 m depth is required in arable land, and bonding is only needed for lighting",
+        "D: Cables may be laid on the surface if they are armoured"
+      ],
+      "correct_index": 0,
+      "explanation": "The correct answer is A because the source states that underground cables should be mechanically protected and at least 0.6 m deep generally, and 1.0 m deep in arable land, while wherever livestock is housed supplementary bonding must connect all exposed and extraneous conductive parts that can be touched by livestock [file:69]. B and D are unsafe because they do not provide adequate protection. C is wrong because arable land needs 1.0 m, not 0.6 m, and bonding is not limited to lighting [file:69][file:71].",
+      "bsref": "M7.5"
+    },
+    {
+      "id": 6,
+      "question": "For electric vehicle charging in Mode 3, what is the correct characteristic of the supply equipment and what rating should outdoor EV charging point equipment have?",
+      "options": [
+        "A: Mode 3 uses a normal socket with a portable adaptor, and outdoors only needs IP20",
+        "B: Mode 3 uses dedicated EV supply equipment with control and signal pins, and outdoor equipment should be at least IP44",
+        "C: Mode 3 is the same as Mode 1 but with a larger plug, and no RCD is needed",
+        "D: Mode 3 only applies to d.c. fast charging stations"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source states that Mode 3 requires dedicated EV supply equipment incorporating the pilot control function, with connectors/plugs having control and signal pins, and that EV charging point equipment outdoors should be at least IP44 rated [file:69]. A is wrong because Mode 3 is not a normal socket-and-adaptor arrangement. C is incorrect because EV charging requires the defined control and protective arrangement. D is false because Mode 3 is an a.c. charging mode, not just d.c. fast charging [file:69][file:71].",
+      "bsref": "M7.22"
+    },
+    {
+      "id": 7,
+      "question": "For operating and maintenance gangways in restricted electrical areas, what is the correct access rule for gangways longer than 10 m and why is it important?",
+      "options": [
+        "A: They may be accessible from one end only if emergency lighting is installed",
+        "B: They must be accessible from both ends because the route must permit safe working access and evacuation",
+        "C: They must always be blocked off from both ends to stop unauthorised entry",
+        "D: Access from both ends is only required when the gangway is outdoors"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source says gangways longer than 10 m must be accessible from both ends, and restricted areas must be clearly and visibly marked with access to unauthorized persons not permitted [file:69]. A is wrong because a single-end route is insufficient for longer gangways. C would prevent safe maintenance and evacuation. D is incorrect because the rule is about gangway length and restricted-area safety, not whether the route is indoors or outdoors [file:69][file:71].",
+      "bsref": "M7.29"
+    },
+    {
+      "id": 8,
+      "question": "What is the correct protection arrangement for an onshore electrical shore connection to inland navigation vessels above 63 A?",
+      "options": [
+        "A: 30 mA RCD",
+        "B: 100 mA RCD",
+        "C: 300 mA RCD",
+        "D: No residual-current protection because the vessel is isolated from the grid"
+      ],
+      "correct_index": 2,
+      "explanation": "The correct answer is C because the source states that onshore units for inland navigation vessels need RCD protection not exceeding 30 mA for sockets up to 63 A and not exceeding 300 mA for sockets over 63 A [file:69]. A and B are too low for the higher-current category. D is wrong because the shore connection still requires residual-current protection regardless of the vessel being afloat [file:69][file:71].",
+      "bsref": "M7.30"
+    },
+    {
+      "id": 9,
+      "question": "For floor and ceiling heating systems, which pairing correctly states the required external influence rating and thermal safety limit?",
+      "options": [
+        "A: IPX1 for ceilings and IPX7 for floors, with temperature where skin or footwear may contact floors limited and any heating zone limited to a maximum of 80C",
+        "B: IP20 for both, because the heating elements are concealed",
+        "C: IPX4 for both, with no stated thermal limit",
+        "D: IPX8 for floors only, because heating systems are wet locations"
+      ],
+      "correct_index": 0,
+      "explanation": "The correct answer is A because the source states that floor and ceiling heating systems require a minimum of IPX1 for ceilings and IPX7 for floors, and that where skin or footwear may contact floors the temperature should be limited, with any zone limited to a maximum of 80C [file:69]. B is wrong because concealment does not remove the safety requirements. C is incomplete because the temperature limit is part of the special-location rule. D is incorrect because immersion protection is not the relevant condition here [file:69][file:71].",
+      "bsref": "M7.53"
+    },
+    {
+      "id": 10,
+      "question": "In a medical location group 1 or group 2 installation on a TN system, what is the correct RCD requirement for final circuits up to 63 A and what verification is required at initial inspection?",
+      "options": [
+        "A: 100 mA RCDs are required, and only polarity needs to be checked",
+        "B: 30 mA or less RCDs are required, and the integrity of supplementary equipotential bonding must be verified",
+        "C: No RCDs are required if the supply is backed up by a generator",
+        "D: Only socket outlets supplied by medical equipment need additional protection"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source states that for TN systems in group 1 and 2 medical locations, final circuits up to 63 A shall have protection by 30 mA or less RCDs, and initial verification must include verification of the integrity of the supplementary bonding [file:69]. A is wrong because 100 mA is not the stated protection level. C is false because backup generation does not cancel the requirement. D is too narrow because the rule applies to the final circuits in those groups [file:69][file:71].",
+      "bsref": "M7.10"
+    }
+  ]
+}

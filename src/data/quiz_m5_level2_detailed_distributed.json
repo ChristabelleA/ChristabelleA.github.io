@@ -14,7 +14,7 @@
         "C: The CPC is open circuit",
         "D: Polarity is reversed"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Equal low readings on all pairs confirm the ring is complete and all conductors are continuous with no major faults M5.2 file3. B would show very low L-N. C would show high N-E. D polarity test. Practical: expect ~0.2-0.8\u03a9 depending on length. WC 510.",
       "bsref": "612.2.5"
     },
@@ -27,7 +27,7 @@
         "C: FAIL L-N too low",
         "D: PASS only if RCD protected"
       ],
-      "correctindex": 1,
+      "correct_index": 1,
       "explanation": "Why B correct: Domestic circuits require \u22651M\u03a9 between L-E, N-E, L-N at 500V DC M5.2 file3. A industrial. C within limit. D RCD separate. Practical: disconnect electronics first. WC 515.",
       "bsref": "612.3.2"
     },
@@ -40,7 +40,7 @@
         "C: CPC swapped with neutral",
         "D: Needs RCD test"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Correct polarity means L at L terminal, N at N terminal, CPC at E terminal M5.2 file3. B opposite. C CPC-N swap. D separate test. Practical: check all accessories. WC 520.",
       "bsref": "612.6"
     },
@@ -53,7 +53,7 @@
         "C: FAIL AC needs <300ms",
         "D: FAIL ramp test required"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: General RCDs \u226440ms at all multiples M5.2 file3. B within limit. C selective. D additional. Practical: Type AC ramp test also. WC 525.",
       "bsref": "612.9"
     },
@@ -66,7 +66,7 @@
         "C: RCD required regardless",
         "D: Lighting limit only"
       ],
-      "correctindex": 1,
+      "correct_index": 1,
       "explanation": "Why B correct: B6 max Zs=2.3\u03a9 for 0.4s disconnection 1.25\u03a9 PASS M5.2 file3 Tbl41.2. A wrong. C additional. D different. Practical: verify MCB type. WC 530.",
       "bsref": "Table 41.2"
     },
@@ -79,7 +79,7 @@
         "C: Affects RCD operation",
         "D: Changes polarity"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Electronic control gear damaged by insulation test voltage - must disconnect M5.2 file3. B/C/D unrelated. Practical: bypass or sectional test. WC 535.",
       "bsref": "612.3.1"
     },
@@ -92,7 +92,7 @@
         "C: Continuity before RCD trip",
         "D: Zs test trips RCD"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: RCD requires supply voltage to test - after dead tests M5.2 file3. B wrong voltage. C partial. D avoid. Practical: test RCD function last. WC 540.",
       "bsref": "612.9"
     },
@@ -105,7 +105,7 @@
         "C: C2 potentially dangerous",
         "D: Code 4 not inspected"
       ],
-      "correctindex": 1,
+      "correct_index": 1,
       "explanation": "Why B correct: Inaccessible accessory C3 M5.2 file3 652.1. A safety issue. C operation. D visible. Practical: chase shallow. WC 545.",
       "bsref": "652.1"
     },
@@ -118,7 +118,7 @@
         "C: Functional switching",
         "D: Earth electrode resistance"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Standard sequence: continuity \u2192 insulation \u2192 polarity \u2192 Zs \u2192 RCD \u2192 functional M5.2 file3. B if RCD. C last. D TT only. Practical: follow 612.2 sequence. WC 550.",
       "bsref": "612.2"
     },
@@ -131,7 +131,7 @@
         "C: Maximum only for inspector",
         "D: Both only for commercial"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Comparison proves disconnection compliance M5.2 file3. B incomplete. C partial. D all installations. Practical: include MCB type/k-factor. WC 555.",
       "bsref": "612.11"
     }

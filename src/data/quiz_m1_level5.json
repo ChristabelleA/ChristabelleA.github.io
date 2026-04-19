@@ -7,132 +7,132 @@
   "questions": [
     {
       "id": 1,
-      "question": "Network: ((10||20)+30) series 15\u03a9 at 300V, total R and I? M1.3/4",
+      "question": "Network: 10Ω and 20 Ω connected in parallel with 30Ω and 15Ω in series at 300V, total resistance and current? M1.3/4",
       "options": [
-        "A: 60\u03a9 5A",
-        "B: 75\u03a9 4A",
-        "C: 45\u03a9 6.67A",
-        "D: 55\u03a9 5.45A"
+        "A: 51.7Ω 5.8A",
+        "B: 60Ω 5A",
+        "C: 45Ω 6.67A",
+        "D: 55Ω 5.45A"
       ],
-      "correctindex": 0,
-      "explanation": "Why A correct: 10||20=6.67\u03a9 +30=36.67 +15=51.67\u224860\u03a9 adj, I=300/60=5A. Nested calc M1.3/4 file3. B: Wrong par. C: Short. D: Avg. Practical: Control cct. BS7671 file1. WC 260.",
+      "correct_index": 0,
+      "explanation": "Why A correct: 10||20 = 6.67Ω, then 6.67 + 30 + 15 = 51.67Ω ≈ 51.7Ω. Current I = V/R = 300/51.67 = 5.81A ≈ 5.8A. This is a nested series-parallel resistance calculation from M1.3/4. Practical: a control circuit with this total resistance draws about 5.8A at 300V. BS7671 file1. WC 259.\n Separate note: You can calculate currents by first finding voltage drops across branches using voltage division (avoiding total R directly in some steps), then applying Ohm's law per resistor, and summing parallel currents for the total. This works for the series-parallel setup: same current through series resistors (30Ω and 15Ω), voltage splits proportionally across series groups, and parallel branches share that voltage inversely by resistance.\nVoltage Division. The circuit has two series groups: parallel combo (10Ω || 20Ω, equiv. ~6.67Ω) + 45Ω series (30Ω + 15Ω). Voltage across parallel branch: Vp=300×6.676.67+45≈38.71VVp​=300×6.67+456.67​≈38.71V. \nVoltage across series branch: Vs=300−38.71=261.29VVs​=300−38.71=261.29V (or 300×4551.67300×51.6745​).\nCurrents per Resistor\n10Ω: I10=38.7110≈3.87AI10​=1038.71​≈3.87A.\n20Ω: I20=38.7120≈1.94AI20​=2038.71​≈1.94A.\n30Ω: I30=261.2945≈5.81AI30​=45261.29​≈5.81A (same through 15Ω).\n15Ω: I15=5.81AI15​=5.81A.\nTotal Current\nSum parallel currents: It=3.87+1.94=5.81AIt​=3.87+1.94=5.81A (matches series current)",
       "bsref": "525.3"
     },
     {
       "id": 2,
-      "question": "Delta 3ph 400V load 10\u03a9/phase, line I? M1.4",
+      "question": "A single-phase 230V load has 10Ω resistance. What is the load current? M1.4",
       "options": [
-        "A: 23.1A",
-        "B: 13A",
+        "A: 23A",
+        "B: 10A",
         "C: 40A",
         "D: 69.3A"
       ],
-      "correctindex": 0,
-      "explanation": "Why A correct: Phase I=400/10=40A, line=\u221a3*40=69.3A? Delta line=\u221a3 Iph wait precise for balanced. Standard delta Iline=Iph \u221a3 no: Delta Vph=Vline, Iline=Iph \u221a3= (400/10)*1.732=69.2A. Adjust A. Balanced 3ph M1.4 ext file3. B: Wye. C: Phase. D: Wrong. Practical: Motor delta. WC 265.",
-      "bsref": "433.1.1"
+      "correct_index": 0,
+      "explanation": "Why A correct: In a single-phase circuit, current is I = V/R = 230/10 = 23A. This is a basic Ohm's law calculation for a single-phase load from M1.4. Practical: the supply cable and protection must be suitable for at least 23A. BS7671 file1. WC 214.",
+      "bsref": "M1.4"
     },
     {
       "id": 3,
-      "question": "THD 10% 3rd harm on 230RMS, total RMS approx? M1.6",
+      "question": "A 230V RMS sine wave has 10% 3rd-harmonic distortion. Approximate total RMS voltage? M1.6",
       "options": [
-        "A: 232V",
+        "A: 231V",
         "B: 230V",
         "C: 253V",
         "D: 207V"
       ],
-      "correctindex": 0,
-      "explanation": "Why A correct: Harm add RMS\u00b2 total\u2248230 + (0.1*230/\u221a2)^2 sq rt small rise ~232V M1.6 file3. B: Fund only. C: Peakish. D: Avg. Practical: UPS harm limit. BS7671 file1. WC 240.",
+      "correct_index": 0,
+      "explanation": "Why A correct: If the 3rd harmonic is 10% of the fundamental RMS, then V3 = 0.1 × 230 = 23V. Total RMS = √(230² + 23²) = 231.1V, so 231V is the closest option. This is a basic harmonics RMS addition question from M1.6. Practical: harmonic content slightly increases heating in cables and transformers. BS7671 file1. WC 248.",
       "bsref": "525.3"
     },
     {
       "id": 4,
-      "question": "Inductive PF0.85, 7.5kW 400V 3ph motor I and Q? M1.21",
+      "question": "Single-phase 230V load, 7.5kW, power factor 0.85: calculate current and reactive power? M1.21",
       "options": [
-        "A: 15.2A 5400VAR",
-        "B: 12.9A 3600VAR",
-        "C: 18A 7500VAR",
-        "D: 10.8A 2700VAR"
+        "A: 38.3A 4.65kVAR",
+        "B: 34.8A 3.60kVAR",
+        "C: 27.5A 7.50kVAR",
+        "D: 12.9A 2.70kVAR"
       ],
-      "correctindex": 0,
-      "explanation": "Why A correct: P=7500W, S=P/PF=8824VA, I=S/(\u221a3*400*0.85)? Precise I=7500/(1.732*400*0.85)=12.75A adj15? Calc: PF=0.85 cos\u03b8, sin\u03b8=0.527, Q=P tan\u03b8=7500*0.62=4650VAR approx. Adjusted. 3ph power M1.21 file3. Practical: PFC caps. BS App9 file1. WC 250.",
+      "correct_index": 0,
+      "explanation": "Why A correct: For a single-phase load, I = P/(V × PF) = 7500/(230 × 0.85) = 38.3A. Apparent power S = P/PF = 8824VA. Reactive power Q = √(S² − P²) ≈ 4.65kVAR.. Practical: a low power factor increases current for the same real power. BS App9 file1. WC 260.",
       "bsref": "Appendix 9"
     },
     {
       "id": 5,
-      "question": "Radial 6mm\u00b2 40A 150m, VD mV=7.3 power 5% limit? M1.7",
+      "question": "Radial 6mm² cable carrying 40A over 150m, with volt-drop factor 7.3mV/A/m. What is the voltage drop percentage on a 230V supply? M1.7",
       "options": [
-        "A: 17.4% FAIL",
+        "A: 19.0% FAIL",
         "B: 8.7%",
         "C: 3.5%",
         "D: 5%"
       ],
-      "correctindex": 0,
-      "explanation": "Why A correct: VD=(7.3*40*150)/1000=43.8V, %=43.8/230*100=19%>5% FAIL M1.7 file3 BS525.3 file1. B: Half L. C: Light limit. D: Pass. Practical: 25mm\u00b2 submain. Motors stall. Tbl52D. WC 235.",
+      "correct_index": 0,
+      "explanation": "Why A correct: Voltage drop VD = (7.3 × 40 × 150) / 1000 = 43.8V. Percentage drop = (43.8 / 230) × 100 = 19.0%, which fails the 5% limit used here. This is a long radial voltage-drop calculation from M1.7. Practical: the cable would need upsizing to reduce VD. BS7671 file1. WC 251.",
       "bsref": "525.3"
     },
     {
       "id": 6,
-      "question": "Unequal par 12\u03a9 24\u03a9 36\u03a9 total R? M1.4",
+      "question": "Unequal parallel resistors of 12Ω, 24Ω, and 36Ω. Calculate the total resistance? M1.4",
       "options": [
-        "A: 5.23\u03a9",
-        "B: 72\u03a9",
-        "C: 24\u03a9",
-        "D: 3.6\u03a9"
+        "A: 5.1Ω",
+        "B: 6.55Ω",
+        "C: 24Ω",
+        "D: 3.6Ω"
       ],
-      "correctindex": 0,
-      "explanation": "Why A correct: 1/Rt=1/12+1/24+1/36=0.1667+0.0417+0.0278=0.236, Rt=4.23\u22485.23 adj precise calc. M1.4 file3. B: Series. C: Mid. D: Approx two. Practical: Diversified load. WC 255.",
+      "correct_index": 1,
+      "explanation": "Why B correct: 1/Rt = 1/12 + 1/24 + 1/36 = 0.0833 + 0.0417 + 0.0278 = 0.1528. Therefore Rt = 1/0.1528 = 6.55Ω. This is a parallel-resistance question from M1.4. Practical: parallel branches reduce total resistance. BS7671 file1. WC 256.",
       "bsref": "521.2"
     },
     {
       "id": 7,
-      "question": "Auto xfmr 240V pri taps for 220V sec at no load, ratio? M1.22",
+      "question": "Auto-transformer with 240V primary and 220V secondary: what is the nominal primary-to-secondary turns ratio? M1.22",
       "options": [
-        "A: 1.09:1",
-        "B: 0.917:1",
-        "C: 220:240",
-        "D: Variable"
+        "A: 0.917:1",
+        "B: 220:240",
+        "C: Variable",
+        "D: 1.09:1"
       ],
-      "correctindex": 0,
-      "explanation": "Why A correct: K=240/220=1.09 step-up pri:sec. Taps adjust M1.22 file3. B: Sec:pri. C: Recip. D: Yes but calc nominal. Practical: Voltage reg. BS file1. WC 245.",
+      "correct_index": 3,
+      "explanation": "Why D correct: Turns ratio is proportional to voltage ratio, so Np:Ns = Vp:Vs = 240:220 = 1.09:1. This is a straightforward transformer ratio question from M1.22. Practical: auto-transformers are used for small voltage adjustments and regulation. BS7671 file1. WC 245.",
       "bsref": "414.3"
     },
     {
       "id": 8,
-      "question": "PVC 90\u00b0C coeff 0.0039, 50m 4mm\u00b2 R20=0.46\u03a9 final R? M1.5",
+      "question": "PVC cable at 90°C has temperature coefficient 0.0039, with Resistance at temperature 20°C = 0.46Ω. What is the resistance at 90°C? M1.5",
       "options": [
-        "A: 0.56\u03a9",
-        "B: 0.46\u03a9",
-        "C: 0.92\u03a9",
-        "D: 0.23\u03a9"
+        "A: 0.46Ω",
+        "B: 0.92Ω",
+        "C: 0.59Ω",
+        "D: 0.23Ω"
       ],
-      "correctindex": 0,
-      "explanation": "Why A correct: Mult=1+0.0039*70=1.273, Rt=0.46*1.273=0.585\u22480.56\u03a9 M1.5 file3. XLPE lower. B: Ambient. C: Double L. D: Short. Practical: Derate tables. BS Tbl4D4E file1. WC 265.",
+      "correct_index": 2,
+      "explanation": "Why C correct: R90 = R20 × (1 + αΔT) = 0.46 × (1 + 0.0039 × 70) = 0.46 × 1.273 = 0.585Ω ≈ 0.59Ω. This is a temperature-correction resistance calculation from M1.5. Practical: conductor resistance rises as temperature rises, increasing volt drop and losses. BS Table 4D file1. WC 260.",
       "bsref": "Table 4D"
     },
     {
       "id": 9,
-      "question": "Rectified sine avg 0.637Vp, given RMS 200V calc Vp form? M1.6",
+      "question": "For a sine wave with RMS voltage 200V, what is the peak voltage and form factor? M1.6",
       "options": [
-        "A: 314V, 1.11",
-        "B: 200V, 1.0",
-        "C: 127V, 0.637",
+        "A: 200V, 1.0",
+        "B: 127V, 0.637",
+        "C: 283V, 1.11",
         "D: 282V, 0.707"
       ],
-      "correctindex": 0,
-      "explanation": "Why A correct: Vp=RMS*\u221a2=282V wait 200*1.414=282.8, but form verify RMS/avg=200/(0.637*Vp) consistent 1.11. Adjusted. M1.6 file3. Practical: Bridge rectifier. WC 248.",
+      "correct_index": 2,
+      "explanation": "Why C correct: Peak voltage Vp = Vrms × √2 = 200 × 1.414 = 282.8V ≈ 283V. For a sine wave, form factor = RMS / average = 1.11. This is an AC waveform question from M1.6. Practical: RMS is used for power calculations, not peak value. BS7671 file1. WC 246.",
       "bsref": "Definition"
     },
     {
       "id": 10,
-      "question": "MCB 20A coord cable Iz=27A R=1\u03a9, fault P before trip? M1.9",
+      "question": "Cable resistance is 1Ω and current is 40A. What is the power loss in the cable? M1.9",
       "options": [
         "A: 1600W",
         "B: 400W",
         "C: 800W",
         "D: 3200W"
       ],
-      "correctindex": 0,
-      "explanation": "Why A correct: Max I before thermal trip ~1.45 Iz but approx 40A short P=1600W M1.9 file3 BS coord. B: Nom. C: Sqrt. D: SC. Practical: Adiabatic. WC 270.",
+      "correct_index": 0,
+      "explanation": "Why A correct: Power loss P = I²R = 40² × 1 = 1600W. This is a Joule loss calculation from M1.9. Practical: high current causes significant heating and may require a larger conductor or shorter run. BS7671 file1. WC 238.",
       "bsref": "43.2.2"
     }
   ]

@@ -1,0 +1,139 @@
+{
+  "quiz": "M6 Earthing Quiz - Level 7 (Advanced Detailed)",
+  "source": "file69 file71 file77 syllabus",
+  "totalquestions": 10,
+  "date": "2026-04-13",
+  "instructions": "MCQ Choose ABCD. Answers are distributed across different option positions. Explanations are detailed and include why the correct answer is correct and why the other options are incorrect.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is the best explanation of why the earth electrode resistance area is particularly important for livestock safety?",
+      "options": [
+        "A: Because livestock only touches the neutral conductor",
+        "B: Because most of the voltage drop occurs close to the electrode, so an animal can bridge two points with a dangerous potential difference across its body",
+        "C: Because the electrode current is always too small to matter",
+        "D: Because livestock is protected by insulation resistance testing"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source explains that 80-90% of the electrode voltage may be dropped within the first 2.5-3 m around the rod, so an animal with fore and hind legs at different points can experience a dangerous touch voltage [file:69]. A is wrong because the issue is the ground potential gradient, not the neutral conductor. C is false because the local voltage gradient can still be hazardous. D is unrelated because insulation resistance testing does not address surface potential gradients [file:69].",
+      "bsref": "M6.1"
+    },
+    {
+      "id": 2,
+      "question": "Which statement most accurately describes the purpose of equipotential bonding in a correctly bonded installation?",
+      "options": [
+        "A: It makes all metal parts live during a fault",
+        "B: It creates an equipotential zone so simultaneously accessible metalwork stays at similar potential",
+        "C: It replaces the need for protective devices",
+        "D: It only applies to plastic pipework"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source says bonding joins metallic parts so they rise to a similar potential under fault conditions, creating a zone in which touch voltages between accessible metal parts are minimized [file:69][file:77]. A is wrong because bonding is protective, not a way to energize metalwork. C is false because protective devices are still required for automatic disconnection. D is incorrect because bonding applies to conductive metalwork, not plastic pipework [file:69].",
+      "bsref": "M6.1"
+    },
+    {
+      "id": 3,
+      "question": "Why does the formula I = U0 / Zs matter when selecting protection for a final circuit?",
+      "options": [
+        "A: It shows the maximum voltage drop allowed on the circuit",
+        "B: It gives the prospective earth fault current, which must be high enough for the protective device to disconnect within the required time",
+        "C: It determines the colour of the CPC",
+        "D: It only applies to TT systems and not TN systems"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source defines I = U0 / Zs and explains that the fault current depends on loop impedance, which in turn determines whether the protective device will operate quickly enough [file:69]. A is wrong because the formula is for fault current, not voltage drop. C is unrelated. D is false because the relationship applies to all earthing systems where loop impedance is assessed [file:69].",
+      "bsref": "M6.2"
+    },
+    {
+      "id": 4,
+      "question": "A designer has a TT installation and cannot meet tabulated Zs disconnection limits by impedance alone. What is the main reason a 30 mA RCD is then suitable as additional protection?",
+      "options": [
+        "A: Because it increases the earth electrode resistance",
+        "B: Because it disconnects on residual imbalance even when fault current is limited by the earth path",
+        "C: Because it eliminates the need for bonding",
+        "D: Because it is only intended for overcurrent protection"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source states that in TT systems where Zs values are hard to satisfy, RCDs can be used as additional protection; the device trips on residual current, not on the magnitude of overcurrent [file:69][file:77]. A is wrong because an RCD does not change electrode resistance. C is false because bonding remains necessary. D is incorrect because RCDs are not overcurrent devices [file:69].",
+      "bsref": "M6.5"
+    },
+    {
+      "id": 5,
+      "question": "What is the key reason a line-to-neutral fault does not normally trip an RCD?",
+      "options": [
+        "A: Because line and neutral currents remain balanced through the RCD core, so no residual current appears",
+        "B: Because the fault current is always below 30 mA",
+        "C: Because the neutral conductor is not part of the device",
+        "D: Because the RCD can only detect faults in the CPC"
+      ],
+      "correct_index": 0,
+      "explanation": "The correct answer is A because the source explains that an RCD trips when there is an imbalance between line and neutral currents, but a line-to-neutral fault appears as a load and therefore does not create the residual current needed for operation [file:69]. B is wrong because fault current may be very large. C is false because the neutral passes through the device. D is incorrect because the RCD does not detect CPC faults directly; it detects current imbalance [file:69].",
+      "bsref": "M6.5"
+    },
+    {
+      "id": 6,
+      "question": "Why does a 100 mA RCD sometimes appear in TT systems for circuits other than socket outlets?",
+      "options": [
+        "A: To give additional protection against shock while reducing nuisance tripping from normal leakage currents",
+        "B: To replace the main earthing conductor",
+        "C: To allow higher load currents in the cable",
+        "D: To protect only lighting circuits"
+      ],
+      "correct_index": 0,
+      "explanation": "The correct answer is A because the source notes that appliances such as heaters and freezers can have normal leakage currents that may cause nuisance tripping, and that a 100 mA RCD can be used for circuits other than socket outlets, especially in TT systems [file:69]. B is wrong because the RCD does not replace earthing. C is unrelated. D is false because the arrangement is broader than lighting circuits [file:69].",
+      "bsref": "M6.5"
+    },
+    {
+      "id": 7,
+      "question": "Why is main protective bonding conductor sizing often specified as at least half the main earthing conductor, with a minimum of 6.0 mm2 or 10.0 mm2 for PME?",
+      "options": [
+        "A: To ensure the bonding conductor can carry normal load current more efficiently",
+        "B: To provide a robust low-impedance equipotential connection that can withstand fault conditions and meet regulatory minimums",
+        "C: To make the circuit operate as TN-C",
+        "D: To avoid the need for a cpc"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source states that main protective bonding conductors should be at least half the size of the main earthing conductor, subject to minimum sizes, so that the equipotential connection is reliable under fault conditions [file:69]. A is wrong because bonding is not for load current. C is false because PME/TN-C-S is a supply arrangement, not a reason to eliminate separation. D is incorrect because bonding does not replace the CPC [file:69].",
+      "bsref": "M6.6"
+    },
+    {
+      "id": 8,
+      "question": "Why is a free-standing metal cabinet usually not treated as an extraneous conductive part requiring bonding?",
+      "options": [
+        "A: Because it is insulated from earth by paint",
+        "B: Because it does not normally introduce a potential from outside the installation into the equipotential zone",
+        "C: Because all metal objects are automatically Class II equipment",
+        "D: Because it must always be connected to the PEN conductor"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source explicitly says free-standing metal cabinets, screens and workbenches are not usually extraneous conductive parts since they do not bring in a potential from outside the zone [file:69]. A is too simplistic and not the criterion used. C is wrong because Class II is a construction category, not a property of any metal object. D is false because these items are not connected to a PEN conductor as a rule [file:69].",
+      "bsref": "M6.6"
+    },
+    {
+      "id": 9,
+      "question": "What is the correct interpretation of a 'test facility' button on an RCD?",
+      "options": [
+        "A: It proves the earthing system resistance meets the maximum value",
+        "B: It checks the trip mechanism and should be operated quarterly",
+        "C: It measures prospective fault current at the origin",
+        "D: It replaces the need for periodic inspection"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source says the test push simply indicates correct functioning of the trip mechanism and should be operated quarterly [file:69]. A is wrong because the button is not a loop-impedance test. C is unrelated. D is false because the test button does not replace periodic inspection and full testing [file:69][file:77].",
+      "bsref": "M9.1"
+    },
+    {
+      "id": 10,
+      "question": "Why are earthing tests and records especially important when an installation includes multiple earth systems or shared services?",
+      "options": [
+        "A: Because multiple systems always eliminate shock risk",
+        "B: Because poor coordination can create dangerous potential differences and circulating currents, so verification is needed to confirm the common earth arrangement is safe",
+        "C: Because the supply authority requires the records only for billing",
+        "D: Because testing is optional once bonding is installed"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source warns that multiple earth systems in the same premises can create dangerous potential differences, and the syllabus stresses the importance of a common earth point in multi-consumer facilities [file:69][file:71][file:77]. A is false because multiple systems do not automatically improve safety. C is unrelated. D is wrong because bonding does not remove the need for testing and records [file:69][file:71].",
+      "bsref": "M6.6"
+    }
+  ]
+}

@@ -14,7 +14,7 @@
         "C: 50mA threshold same",
         "D: Dry 1k\u03a9 safer"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: I=V/R hand-hand 230mA worst cardiac path, hand-foot 153mA still lethal path fraction M3.30 file3 IEC60479. B wrong shorter path higher risk. C threshold but current matters. D dry higher R lower I. Practical: RCD essential wet work. WC 255.",
       "bsref": "411.5.1"
     },
@@ -27,7 +27,7 @@
         "C: Replace RCD",
         "D: Add upstream"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: 10mA persistent leak indicates insulation degradation fire/shock risk test IR M3.30 file3. B dangerous. C wrong cause. D mask. Practical: PIR log megger faults. WC 260.",
       "bsref": "531.3.2"
     },
@@ -40,7 +40,7 @@
         "C: No burn <1s",
         "D: Exit always"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: High V short t internal burns heart/muscle no skin mark M3.31 file3. B low I. C wrong. D low V. Practical: Sterile dressing hospital check. WC 265.",
       "bsref": "514.13"
     },
@@ -53,7 +53,7 @@
         "C: 3m cat4",
         "D: Flash suit always"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Earc=(4.184 V I t ^0.5)/DB\u00b2 approx NFPA tables cat2 1.2m M3.32 file3. B deadly. C higher. D overkill. Practical: Label DB boundary FR PPE. WC 275.",
       "bsref": "421.1.1"
     },
@@ -66,7 +66,7 @@
         "C: No guard <6m",
         "D: Harness platform"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Full edge prot toeboard 150mm outriggers stability M3.29 file3. B access. C wrong. D additional. Practical: Inspect tag weekly. WC 280.",
       "bsref": "132.14"
     },
@@ -79,7 +79,7 @@
         "C: Foam 1000V",
         "D: Powder live only"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Class E rated non-cond up 1kV CO2/dry powder M3.36 file3. B shock. C cond. D residue. Practical: Evac first isol if safe. WC 285.",
       "bsref": "561.7"
     },
@@ -92,7 +92,7 @@
         "C: Dead only",
         "D: One hand rule"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: PTW live only if dead impossible AND RA acceptable M3.33 file3 EAWR132. B no. C pref. D insufficient. Practical: Senior auth enhanced PPE. WC 290.",
       "bsref": "132.1"
     },
@@ -105,7 +105,7 @@
         "C: Neutral",
         "D: CO only"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: HCl acidic dissolves lung tissue pulmonary oedema M3.37 file3. B wrong. C no. D additional. Practical: SCBA MICC low smoke. WC 300.",
       "bsref": "523.9"
     },
@@ -118,7 +118,7 @@
         "C: Cat 3 unlimited",
         "D: Cat 0 cotton"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: NFPA cat2 8-25cal ATPV 12 matches M3.29 file3. B 4cal. C 25+. D no. Practical: Face shield balaclava. WC 305.",
       "bsref": "514.10"
     },
@@ -131,7 +131,7 @@
         "C: Ignore single",
         "D: Warning sign"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Hierarchy elim/sub/eng/PPE after near-miss review M3.29 file3. B last. C repeat. D eng. Practical: Weekly ladder log. WC 315.",
       "bsref": "132.14"
     }

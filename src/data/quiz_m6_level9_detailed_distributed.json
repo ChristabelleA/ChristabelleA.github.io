@@ -1,0 +1,139 @@
+{
+  "quiz": "M6 Earthing Quiz - Level 9 (Advanced Detailed)",
+  "source": "file69 file71 file77 syllabus",
+  "totalquestions": 10,
+  "date": "2026-04-14",
+  "instructions": "MCQ Choose ABCD. Answers are distributed across different option positions. Explanations are detailed and include why the correct answer is correct and why the other options are incorrect.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Which test sequence is the best starting point for verifying a new earthing installation before commissioning?",
+      "options": [
+        "A: Earth fault loop impedance first, then polarity, then insulation resistance",
+        "B: Continuity of protective conductors first, followed by other relevant tests such as ring final continuity, insulation resistance, polarity, earth electrode resistance, loop impedance and RCD tests",
+        "C: Functional testing only, because it proves all safety requirements",
+        "D: Prospective fault current only, because it covers the whole installation"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source gives a preferred Part 6 sequence beginning with continuity of protective conductors, then ring final continuity, insulation resistance, polarity, earth electrode resistance, earth fault loop impedance, additional protection, prospective fault current, phase sequence, functional testing and voltage drop where relevant [file:69]. A is wrong because loop impedance is not the first test in the sequence. C is false because functional testing alone is insufficient. D is incorrect because PFC is only one part of verification [file:69][file:71].",
+      "bsref": "M9.1"
+    },
+    {
+      "id": 2,
+      "question": "Why should main protective bonding be disconnected when measuring Ze?",
+      "options": [
+        "A: To make the installation look neater",
+        "B: To avoid parallel earth paths that would distort the external loop impedance reading",
+        "C: To allow the test instrument to measure insulation resistance instead",
+        "D: To increase the reading so the installation looks safer"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source states that Ze is measured at the intake side with all main protective bonding disconnected specifically to prevent parallel paths from giving a misleading reading [file:69]. A is irrelevant. C is wrong because Ze testing is not insulation resistance testing. D is false because the goal is accuracy, not inflating the reading [file:69][file:77].",
+      "bsref": "M9.1"
+    },
+    {
+      "id": 3,
+      "question": "What is the most accurate interpretation of a measured Zs value that exceeds the tabulated maximum?",
+      "options": [
+        "A: The circuit is definitely safe because measured values are always lower in operation",
+        "B: The circuit may not disconnect quickly enough under fault conditions and needs investigation or corrective action",
+        "C: The cable insulation resistance must automatically be acceptable",
+        "D: The result is only meaningful for lighting circuits"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source explains that Zs must not exceed the appropriate tabulated maximum, otherwise disconnection time may not be met and shock risk rises [file:69][file:71]. A is wrong because operating resistance usually rises with temperature, making the fault condition worse, not better. C is unrelated. D is false because Zs matters for all relevant circuits, not only lighting [file:69].",
+      "bsref": "M6.2"
+    },
+    {
+      "id": 4,
+      "question": "Why is a rule of thumb using 0.8 of the tabulated Zs value sometimes accepted for measured results?",
+      "options": [
+        "A: To compensate for temperature rise and other fault-time factors that can make the actual loop impedance higher during a fault",
+        "B: To avoid needing a test instrument",
+        "C: To turn a TN system into a TT system",
+        "D: To increase the current-carrying capacity of the protective conductor"
+      ],
+      "correct_index": 0,
+      "explanation": "The correct answer is A because the source says measured values are not directly comparable with tabulated maxima without allowance for temperature and other operating conditions, so using 0.8 is a practical margin [file:69]. B is wrong because testing is still required. C is false because the factor does not change the earthing system type. D is unrelated because conductor capacity is not increased by the factor [file:69][file:77].",
+      "bsref": "M9.1"
+    },
+    {
+      "id": 5,
+      "question": "Which statement best describes a loop impedance tester performing a Zs test?",
+      "options": [
+        "A: It places a temporary line-to-earth fault for a short time to assess the fault path",
+        "B: It measures only the resistance of the line conductor",
+        "C: It checks only the neutral continuity",
+        "D: It tests the color identification of conductors"
+      ],
+      "correct_index": 0,
+      "explanation": "The correct answer is A because the source says the loop impedance test effectively places a line-earth fault on the installation, allowing the instrument to assess whether the fault path is low enough for protective disconnection [file:69]. B and C are too narrow and miss the full fault loop. D is unrelated [file:69][file:71].",
+      "bsref": "M9.1"
+    },
+    {
+      "id": 6,
+      "question": "Why can an RCD cause trouble during a loop impedance test?",
+      "options": [
+        "A: Because the test current is too small to affect it",
+        "B: Because the test intentionally creates an earth-fault current that can trip the RCD",
+        "C: Because an RCD only responds to overvoltage",
+        "D: Because the RCD needs a three-phase supply to function"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source states that a loop impedance test creates a high earth fault current for a short time, which may trip an RCD, preventing a reading from being taken [file:69]. A is wrong because the test current is deliberately high. C is false because RCDs respond to residual current, not overvoltage. D is incorrect because single-phase RCDs are common and work normally [file:69].",
+      "bsref": "M9.1"
+    },
+    {
+      "id": 7,
+      "question": "What is the key purpose of the prospective fault current test at the origin of an installation?",
+      "options": [
+        "A: To find the longest cable run",
+        "B: To confirm the supply and protective devices can withstand the maximum current that could flow under a fault",
+        "C: To prove the insulation resistance exceeds 1 M only",
+        "D: To check the color of the earthing conductor"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source says PFC must be determined at the origin, by enquiry, calculation or measurement, so the protective gear can be selected with adequate breaking capacity [file:69]. A is irrelevant. C is insulation testing, not PFC. D is unrelated [file:69][file:71].",
+      "bsref": "M9.1"
+    },
+    {
+      "id": 8,
+      "question": "Why is an insulation resistance test performed on an isolated installation with many loads disconnected?",
+      "options": [
+        "A: To ensure the cable length is exactly correct",
+        "B: To prevent misleading readings and to avoid damage to equipment such as lamps, dimmers, timers and electronics",
+        "C: To measure the earth electrode resistance directly",
+        "D: To confirm that the supply authority voltage is 230 V"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source explains that before insulation testing, items likely to distort the reading or be damaged by the test must be disconnected, and the installation should be isolated from supply [file:69]. A is wrong because the test does not verify cable length. C is a different test entirely. D is unrelated [file:69].",
+      "bsref": "M9.1"
+    },
+    {
+      "id": 9,
+      "question": "Which statement is correct about RCD test-button operation?",
+      "options": [
+        "A: It verifies the full earth fault loop impedance",
+        "B: It creates an artificial imbalance to check the tripping mechanism and should be operated quarterly",
+        "C: It measures insulation resistance between phase and neutral",
+        "D: It proves the device will trip at any fault current above 10 A"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source says the built-in test button produces an artificial out-of-balance condition and that the test facility should be operated quarterly; it only checks the tripping mechanism [file:69]. A is wrong because it does not measure loop impedance. C is false because it is not an insulation test. D is incorrect because RCDs respond to residual current, not a generic 10 A threshold [file:69][file:77].",
+      "bsref": "M6.5"
+    },
+    {
+      "id": 10,
+      "question": "What is the best reason to split an installation into smaller sections during testing?",
+      "options": [
+        "A: To make the certificates look longer",
+        "B: To reduce disruption and get more reliable results, especially where parallel paths or large cable networks make whole-system readings misleading",
+        "C: To avoid testing the protective conductors",
+        "D: To change a TT system into a TN system"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source explains that large installations may need to be broken down into smaller sections during testing to avoid pessimistically low or misleading values and to minimize disruption [file:69]. A is irrelevant. C is wrong because protective conductors still must be tested. D is false because testing does not alter the earthing system type [file:69][file:71].",
+      "bsref": "M9.1"
+    }
+  ]
+}

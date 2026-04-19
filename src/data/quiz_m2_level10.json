@@ -14,7 +14,7 @@
         "C: Only 30mA valid",
         "D: Instant trip all"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Full coordination requires increasing residual current thresholds and intentional time delays so downstream trips first; BS 7671 selectivity principles and manufacturer time-current tables support this arrangement M2.24 file3. Practical example: a 120 mA fault should trip the 100 mA/30 mA stage, not the 1 A upstream device. The other answers are wrong because they ignore discrimination, overstate limits, or assume instant operation. Selectivity is critical in large TT systems. WC 420.",
       "bsref": "531.3.2"
     },
@@ -27,7 +27,7 @@
         "C: Fuse only, no breaker coordination",
         "D: No discrimination possible at this size"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: In large substations, protection is coordinated in stages so upstream MV devices clear high-energy faults while LV breakers withstand the fault for a specified short-time period; this is standard back-up/discrimination practice M2.28 file3. Practical example: an LV bus fault may be limited by the feeder transformer/ MV protection chain. The other options are wrong because the LV breaker is not expected to clear every upstream fault, fuses are not the only option, and discrimination is very much possible. WC 415.",
       "bsref": "536.1"
     },
@@ -40,7 +40,7 @@
         "C: Only voltage drop matters, not rating factors",
         "D: Thermal insulation increases current-carrying capacity"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Ambient, grouping, and insulation all reduce cable current-carrying capacity, so a 6 mm\u00b2 cable that is acceptable on a table may become undersized after rating factors are applied M2.26 file3. Practical example: a cable with tabulated Iz 41 A could drop below 32 A once all factors are multiplied together. The other options are wrong because size alone is not enough, rating factors are essential, and insulation reduces heat dissipation. WC 405.",
       "bsref": "522.1"
     },
@@ -53,7 +53,7 @@
         "C: Ex e increased safety only",
         "D: Standard indoor wiring accessories"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Zone 0 requires equipment that remains safe even with two faults in the appropriate Ex ia arrangement, or equivalent certified intrinsic safety barriers/isolators, because the energy is kept below ignition levels M2.26 file3. Practical example: level transmitters in a solvent tank. The other choices are wrong because Ex d contains an explosion, Ex e is not the normal choice for Zone 0 protection, and standard accessories are not certified for hazardous atmospheres. WC 430.",
       "bsref": "522.3"
     },
@@ -66,7 +66,7 @@
         "C: It is only a thermal overload device",
         "D: It cannot be used in discrimination systems"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Short-time withstand rating indicates the breaker can endure a high fault current for the specified period, enabling selective coordination with downstream devices M2.28 file3. Practical example: a downstream feeder breaker should clear first while the incomer waits. The other answers are wrong because trip pickup and withstand rating are different things, ACBs are not just overload devices, and discrimination is one of their common applications. WC 400.",
       "bsref": "536.1"
     },
@@ -79,7 +79,7 @@
         "C: It has no need for protection relays",
         "D: It eliminates the need for any measuring device"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: LPVT/LPIT devices are compact, digital-friendly, and can reduce burden while improving integration with protection and monitoring systems M2.23 file3. Practical example: modern digital substations use sampled values over communication networks. The other answers are wrong because LPVTs are not DC devices, they do not remove the need for protection, and they do not eliminate measurement. WC 390.",
       "bsref": "Appendix 3"
     },
@@ -92,7 +92,7 @@
         "C: It only helps DC circuits",
         "D: It removes the need for any derating factor"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Trefoil formation keeps the magnetic fields balanced and close together, reducing external field effects and proximity losses M2.25 file3. Practical example: long feeder runs where cable heating and induced effects matter. The other answers are wrong because trefoil is an AC concept, it does not increase resistance intentionally, and derating may still be required depending on installation conditions. WC 395.",
       "bsref": "522.1"
     },
@@ -105,7 +105,7 @@
         "C: To stop normal load current",
         "D: To increase the supply voltage during faults"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Multi-stage SPD coordination lets the first device absorb the bulk of the surge while later devices refine the clamping so the final electronics see a much lower residual overvoltage M2.26 file3. Practical example: a telecom shelter with exposed outdoor lines. The other options are wrong because SPDs do not replace earthing, they do not interrupt normal current, and they do not raise voltage. WC 410.",
       "bsref": "534.4"
     },
@@ -118,7 +118,7 @@
         "C: To eliminate the need for protective devices",
         "D: To allow any harmonic content as long as power is exported"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Harmonic limits protect the network and connected equipment by limiting voltage distortion, heating, and nuisance operation of protection and control gear M2.27 file3. Practical example: large rooftop PV systems on weak feeders. The other options are wrong because the inverter remains AC-connected, protections are still required, and export does not justify unlimited distortion. WC 405.",
       "bsref": "445.1"
     },
@@ -131,7 +131,7 @@
         "C: It is used for smooth DC fault detection only",
         "D: It can be ignored once installed"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: An SRCD is a socket RCD device, typically used to provide local residual-current protection with a test function for verification M2.24 file3. Practical example: portable outdoor tools on a temporary supply. The other answers are wrong because it is not a fuse, it is not specific to smooth DC detection, and it still needs testing and maintenance. WC 380.",
       "bsref": "411.3.3"
     }

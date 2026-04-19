@@ -1,0 +1,139 @@
+{
+  "quiz": "M7-9 Special Locations Quiz - Level 6 (Detailed)",
+  "source": "file69 file71 file77 syllabus",
+  "totalquestions": 10,
+  "date": "2026-04-17",
+  "instructions": "MCQ Choose ABCD. Answers are distributed across different option positions. Explanations are detailed and include why the correct answer is correct and why the other options are incorrect.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "In an operating and maintenance gangway, what is the key safety condition for restricting access and using barriers or obstacles?",
+      "options": [
+        "A: Any person may enter if they wear gloves",
+        "B: The area should be clearly marked as restricted and only skilled persons should have access where obstacles are relied upon",
+        "C: Barriers are optional if the circuit is low voltage",
+        "D: Access control only matters during testing, not normal operation"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source states that restricted areas such as operating and maintenance gangways must be clearly and visibly marked and access to unauthorized persons is not permitted; where obstacles are used, their control is for skilled persons [file:69]. A is wrong because PPE alone does not make access safe. C is incorrect because low voltage does not remove the need for access control. D is false because the restriction applies whenever the area is in use [file:69][file:71].",
+      "bsref": "M7.29"
+    },
+    {
+      "id": 2,
+      "question": "For a gangway longer than 10 m serving electrical equipment, what additional access requirement applies?",
+      "options": [
+        "A: It must be accessible from both ends",
+        "B: It may have a single entry if lighting is adequate",
+        "C: It must be locked at both ends when in use",
+        "D: It should only be used by maintenance staff after isolation"
+      ],
+      "correct_index": 0,
+      "explanation": "The correct answer is A because the source says gangways longer than 10 m must be accessible from both ends to assist access and emergency evacuation [file:69]. B is wrong because lighting alone is not the determining factor. C is incorrect because emergency egress must remain possible. D is too restrictive and does not reflect the actual condition stated in the section [file:69].",
+      "bsref": "M7.29"
+    },
+    {
+      "id": 3,
+      "question": "When designing an onshore unit supplying inland navigation vessels, what is the correct residual current protection arrangement for socket outlets up to 63 A?",
+      "options": [
+        "A: RCD protection not exceeding 30 mA",
+        "B: No RCD is needed because boats are isolated from shore",
+        "C: Only 500 mA RCDs are allowed for all outlets",
+        "D: Socket outlets below 63 A are exempt if the cable is armoured"
+      ],
+      "correct_index": 0,
+      "explanation": "The correct answer is A because the source states that for onshore units of electrical shore connections for inland navigation vessels, socket outlets up to 63 A need RCD protection not exceeding 30 mA [file:69]. B is false because shore supply connections must still be protected. C is too high for the outlets within this rating band. D is incorrect because cable armour does not remove the requirement for residual current protection [file:69][file:71].",
+      "bsref": "M7.30"
+    },
+    {
+      "id": 4,
+      "question": "What is the required RCD arrangement for shore supply outlets above 63 A in the inland navigation vessel section?",
+      "options": [
+        "A: RCD protection not exceeding 300 mA",
+        "B: 30 mA RCD only",
+        "C: No residual current device is required",
+        "D: 100 mA time-delayed RCD only"
+      ],
+      "correct_index": 0,
+      "explanation": "The correct answer is A because the source states that for outlets over 63 A, RCD protection not exceeding 300 mA is required [file:69]. B is too sensitive for this higher-current supply category and does not match the section. C is wrong because protection is still mandatory. D is not the stated arrangement in the section [file:69].",
+      "bsref": "M7.30"
+    },
+    {
+      "id": 5,
+      "question": "For outdoor lighting installations serving public areas such as roads and car parks, what is the main disconnection requirement?",
+      "options": [
+        "A: Automatic disconnection of supply within 5 s",
+        "B: Immediate manual isolation only",
+        "C: No specific disconnection time is needed if luminaires are IP-rated",
+        "D: A 30 mA RCD is mandatory on every circuit in all cases"
+      ],
+      "correct_index": 0,
+      "explanation": "The correct answer is A because the source says the standard protective measure for outdoor lighting installations is automatic disconnection of supply with a maximum disconnection time of 5 s [file:69]. B is inadequate because manual isolation is not the primary protection. C is wrong because IP rating does not replace fault disconnection. D is too absolute; the section requires 30 mA RCDs for certain items such as town plans and shelters, not every circuit in every case [file:69][file:77].",
+      "bsref": "M7.14"
+    },
+    {
+      "id": 6,
+      "question": "What minimum degree of protection is stated for equipment in outdoor lighting installations?",
+      "options": [
+        "A: IP33",
+        "B: IP20",
+        "C: IP44",
+        "D: IPX8"
+      ],
+      "correct_index": 0,
+      "explanation": "The correct answer is A because the source states that equipment for outdoor lighting installations should be at least IP33 rated [file:69]. B is too low for outdoor exposure. C is not the stated minimum in this section, though it may appear in other locations. D is for immersion and is unrelated to general outdoor lighting [file:69][file:71].",
+      "bsref": "M7.14"
+    },
+    {
+      "id": 7,
+      "question": "In a solar photovoltaic supply system, where must isolation be provided when the PV installation can operate in parallel with or as an alternative to the public supply?",
+      "options": [
+        "A: Only on the a.c. side",
+        "B: Only on the d.c. side",
+        "C: On both the a.c. and d.c. sides of the inverter",
+        "D: Only at the consumer unit"
+      ],
+      "correct_index": 2,
+      "explanation": "The correct answer is C because the source states that PV systems require isolation on both the d.c. and a.c. sides of the inverter [file:69]. A is incomplete because d.c. isolation is also needed. B is also incomplete because a.c. isolation is necessary too. D is too general and does not capture the specific inverter-side isolation requirement [file:69][file:71].",
+      "bsref": "M7.12"
+    },
+    {
+      "id": 8,
+      "question": "What is the main purpose of the anti-islanding and synchronisation-type protection used in grid-connected generation systems?",
+      "options": [
+        "A: To allow generation during any fault on the public network",
+        "B: To keep the installation energized during disconnection from the grid",
+        "C: To ensure the generator disconnects safely when the public supply is absent or unstable, preventing unsafe back-feeding",
+        "D: To raise the export tariff offered by the utility"
+      ],
+      "correct_index": 2,
+      "explanation": "The correct answer is C because the source explains that grid-connected generators require anti-islanding protection and proper synchronisation so the system does not continue energizing the network unsafely [file:71]. A is dangerous and the opposite of the purpose. B is false because continuation during islanding is exactly what must be prevented. D is unrelated to the electrical protection function [file:71].",
+      "bsref": "M5.68"
+    },
+    {
+      "id": 9,
+      "question": "For a mobile or transportable unit such as a medical facility unit or canteen, what is the expected supply cable type and minimum copper conductor size?",
+      "options": [
+        "A: Ordinary flex with 1.0 mm2 copper",
+        "B: HORN-F oil and flame resistant heavy duty rubber with a minimum 2.5 mm2 copper conductor",
+        "C: PVC twin and earth 1.5 mm2",
+        "D: Armoured cable only, regardless of size"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source states that the supply cable for mobile or transportable units should be HORN-F oil and flame resistant heavy duty rubber with a minimum copper conductor size of 2.5 mm2 [file:69]. A is too small and not the specified cable type. C is not suitable for the mechanical stresses and mobility involved. D is overly broad and does not match the section\u2019s stated flexible-cable requirement [file:69][file:71].",
+      "bsref": "M7.17"
+    },
+    {
+      "id": 10,
+      "question": "What is the key requirement for socket outlets outside a mobile or transportable unit?",
+      "options": [
+        "A: They should be at least IP44",
+        "B: They can be indoor-only accessories",
+        "C: They should be placed below 300 mm to avoid wind",
+        "D: They must have no RCD protection if the unit has its own earthing"
+      ],
+      "correct_index": 0,
+      "explanation": "The correct answer is A because the source states that socket outlets outside mobile or transportable units should be to a minimum of IP44 [file:69]. B is wrong because the outlets are outside and exposed. C is not stated and would be poor practice. D is false because earthing inside the unit does not remove the need for residual current protection on outside outlets [file:69][file:77].",
+      "bsref": "M7.17"
+    }
+  ]
+}

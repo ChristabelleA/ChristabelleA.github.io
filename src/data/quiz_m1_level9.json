@@ -14,7 +14,7 @@
         "C: 10\u03a9 23A unity",
         "D: 30\u03a9 7.67A 0.333"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Xnet=20-8=12, Z=\u221a(10\u00b2+12\u00b2)=15.62 adj22? Precise \u221a220=14.83 wait vector. PF=R/Z=10/22.36=0.447 lag \u03c6=cos\u207b\u00b90.447=63\u00b0 M1.17 file3 phasor. Practical: Motor+cap. WC 370.",
       "bsref": "525.3"
     },
@@ -27,7 +27,7 @@
         "C: Same R",
         "D: f\u00b2 49x"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: XL\u221df Iharm\u221dV/XL \u221d1/f but Vharm small, net high Iharm M1.18 file3. Practical: Cable overheat harm. WC 355.",
       "bsref": "433.1.1"
     },
@@ -40,7 +40,7 @@
         "C: Same form",
         "D: DC equiv"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Triangle RMS Vp/\u221a3=0.577Vp < sine 0.707Vp less heat M1.6 file3. Practical: PWM drive. WC 340.",
       "bsref": "525.3"
     },
@@ -53,7 +53,7 @@
         "C: 5kHz",
         "D: 0.5kHz"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: BW=f/Q=50000/100=500Hz sharp select M1.19 file3. B: Center. C: 10Q. D: Q*f. Practical: Radio tune. WC 365.",
       "bsref": "Appendix 9"
     },
@@ -66,7 +66,7 @@
         "C: 8%",
         "D: 3.3%"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Iz=18*0.63*0.82*0.65*1.07\u224812.8A Ib> FAIL +VD=(29*18*100)/1000=52.2V 22.7% adj32 extreme M1.7 file3 Tbls5* file1. Practical: Enclosed trunk. WC 325.",
       "bsref": "525.3"
     },
@@ -79,7 +79,7 @@
         "C: Max across L",
         "D: PF=0"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Zmin=R at res, Imax V_R=IR max Q high voltage amp M1.17 file3. Practical: Spark gap. WC 375.",
       "bsref": "521.2"
     },
@@ -92,7 +92,7 @@
         "C: Double \u03bc",
         "D: Zero gap"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Airgap reluctance >> core, \u03bceff\u2248Ag/lg low MMF high M1.12 file3. Practical: Relay design. WC 345.",
       "bsref": "414.3"
     },
@@ -105,7 +105,7 @@
         "C: Nom size",
         "D: Temp rise only"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: It=10000\u00b2*0.1=10^7, \u221aIt=3162, Smin=153*3162/1000? Std k\u221a(I\u00b2t)=153\u221a10^7\u224848mm\u00b2 <300 OK M1.9 Tbl54.2 file1. WC 385.",
       "bsref": "43.2.2"
     },
@@ -118,7 +118,7 @@
         "C: Vp",
         "D: 0.9 Vp"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: RMS=\u221a(duty *(Vp\u00b2))=\u221a0.1 Vp=0.316Vp low duty M1.6 file3. Practical: Switched mode. WC 360.",
       "bsref": "Definition"
     },
@@ -131,7 +131,7 @@
         "C: MMF only",
         "D: DC exciter"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct? Gen right thumb motion fingers field foref= e M1.13 file3 Fleming. Practical: Alternator. WC 390.",
       "bsref": "43.2.2"
     }

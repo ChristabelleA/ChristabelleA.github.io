@@ -14,7 +14,7 @@
         "C: 3.5k\u03a9 66mA",
         "D: 0\u03a9 SC"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Par R=1/(1/500+1/3000)=460\u03a9 total I=500mA RCD sees In=30mA L-N imbalance M3.30 file3. B ignore E. C series. D MCB. Practical: Mixed fault RCD+OC. WC 310.",
       "bsref": "411.5.1"
     },
@@ -27,7 +27,7 @@
         "C: Normal",
         "D: Load PF"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: High Ze poor loop + leak = RCD trip margin M3.30 file3. B test. C risk. D wrong. Practical: PIR Ze log. WC 315.",
       "bsref": "531.3.2"
     },
@@ -40,7 +40,7 @@
         "C: 5% no CPR",
         "D: 80% defib alone"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: VF CPR 25% AED 50% bystander M3.31 file3. B wrong. C low. D insuff. Practical: Chain survival. WC 325.",
       "bsref": "514.13"
     },
@@ -53,7 +53,7 @@
         "C: Cat2 suit",
         "D: Calculate unnecessary"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: E~4cal cat1 M3.32 file3. B risk. C over. D mandate. Practical: Software label. WC 335.",
       "bsref": "421.1.1"
     },
@@ -66,7 +66,7 @@
         "C: Wet gloves",
         "D: Torch only"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: SELV elim live M3.29 file3. B fall wet. C cond fail. D partial. Practical: 24V LED. WC 340.",
       "bsref": "132.14"
     },
@@ -79,7 +79,7 @@
         "C: Foam cond",
         "D: Wet chem PVC"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: CO2 non-cond oil blanket M3.36 file3. B spread. C shock. D kitchen. Practical: Remote isol. WC 345.",
       "bsref": "561.7"
     },
@@ -92,7 +92,7 @@
         "C: No revoke domestic",
         "D: Verbal cancel"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: PTW time/person specific revoke M3.33 file3. B no. C wrong. D informal. Practical: Signed handover. WC 350.",
       "bsref": "132.1"
     },
@@ -105,7 +105,7 @@
         "C: Same CO",
         "D: No ignite"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: XLPE 230\u00b0C AIT low smoke tox M3.37 file3. B PVC 200\u00b0C. C partial. D ignites. Practical: Commercial. WC 355.",
       "bsref": "523.9"
     },
@@ -118,7 +118,7 @@
         "C: Reject leak",
         "D: 1year ok"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: No visible defect + leak acceptable M3.29 file3 EN60903. B if damage. C <1mA pass. D overdue. Practical: Daily inspect. WC 360.",
       "bsref": "514.10"
     },
@@ -131,7 +131,7 @@
         "C: PPE issue",
         "D: Training module"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Trend zero tolerance elim M3.29 file3. B insufficient. C/D reactive. Practical: Safety KPI dashboard. WC 365.",
       "bsref": "132.14"
     }

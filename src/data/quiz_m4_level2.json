@@ -14,7 +14,7 @@
         "C: No, Method A only",
         "D: No, 20A max"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Table 4D5A shows 4mm\u00b2 Method C Iz=36A, so 32A MCB is coordinated for a radial socket circuit up to ~7.4kW M4.1/2 file3. B is typical ring size. C is unenclosed. D is 2.5mm\u00b2 limit. Practical: label as radial, RCD/RCBO protected. WC 235.",
       "bsref": "433.1.204"
     },
@@ -27,7 +27,7 @@
         "C: 800mm",
         "D: 300mm vertical only"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: BS7671 522.8.5 Table 4A2 specifies 600mm horizontal spacing for cables \u226410mm diameter to prevent excessive sag and overheating M4.3 file3. B is vertical. C too far. D incorrect orientation. Practical: use insulated clips 25mm from edge, check for damage. WC 240.",
       "bsref": "522.8.5"
     },
@@ -40,7 +40,7 @@
         "C: Zone 1 (above bath)",
         "D: Zone 3 (>3m radius)"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Zone 2 permits socket-outlets with IPX4 and 30mA RCD protection, measured from the edge of Zone 1 M4.4 file3 701.410.3.4. B/C SELV only. D not defined. Practical: shaver socket Zone 2 IPX4 SELV option. WC 245.",
       "bsref": "701.410.3.4"
     },
@@ -53,7 +53,7 @@
         "C: 500\u03a9",
         "D: No limit with RCD"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Table 41.5 specifies maximum ZE=2000\u03a9 for 30mA RCD to achieve disconnection within 0.4s in TT systems M4.5 file3 411.5.4. B 100mA. C TN. D wrong - limit exists. Practical: earth rod typically achieves <200\u03a9. WC 250.",
       "bsref": "Table 41.5"
     },
@@ -66,7 +66,7 @@
         "C: No limit in conduit",
         "D: 8 \u00d7 for armoured"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: 522.8.2 specifies minimum 6 \u00d7 cable diameter for non-armoured PVC cables to avoid insulation damage M4.6 file3. B too tight. C wrong. D armoured. Practical: use drawstring, lubricant, avoid kinks. WC 255.",
       "bsref": "522.8.2"
     },
@@ -79,7 +79,7 @@
         "C: Yes, but only metal enclosure",
         "D: Only if fire-rated enclosure"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: 513.1 permits CU under stairs if readily accessible (\u22642.75m high) and does not impede escape; no fire enclosure required M4.7 file3. B too strict. C/D not mandated. Practical: check door swing, ventilation. WC 260.",
       "bsref": "513.1"
     },
@@ -92,7 +92,7 @@
         "C: 0.87 \u00d7 0.90 = 0.78",
         "D: 0.94 \u00d7 1.0 = 0.94"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Table 5C Ca=0.71 (40\u00b0C), Table 5D Cg=0.75 (6 circuits) gives combined derating 0.53 M4.8 file3. Others wrong temps/groups. Practical: upsize cable or reduce grouping. WC 265.",
       "bsref": "Table 5C/5D"
     },
@@ -105,7 +105,7 @@
         "C: IP66 fully submersible",
         "D: IPXXD back accessible only"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: 526.5 requires IP44 minimum for outdoor socket-outlets, plus 30mA RCD for additional protection M4.9 file3. B indoor. C overkill. D insufficient. Practical: weatherproof SWA or armoured. WC 270.",
       "bsref": "526.5"
     },
@@ -118,7 +118,7 @@
         "C: 4mm\u00b2",
         "D: No bonding required"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: 544.1.1 requires main bonding \u22656mm\u00b2 Cu or equivalent cross-section to PME main earthing terminal M4.10 file3. B CPC size. C too small. D wrong PME. Practical: green/yellow clamp. WC 275.",
       "bsref": "544.1.1"
     },
@@ -131,7 +131,7 @@
         "C: Red live only",
         "D: No marking needed"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: 514.3.1 specifies harmonic colours: L=brown, N=blue, E=G/Y throughout M4.11 file3. B old. C pre-2004. D wrong. Practical: Consistent entire install. WC 280.",
       "bsref": "514.3.1"
     }

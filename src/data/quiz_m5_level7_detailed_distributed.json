@@ -14,7 +14,7 @@
         "C: Motor no Zs required",
         "D: Phase-earth only"
       ],
-      "correctindex": 1,
+      "correct_index": 1,
       "explanation": "Why B correct: 3-phase calculation Uo=230V/k/Zs gives IA meeting 5s for motor circuits PASS M5.7 file3. A conservative. C required. D both. Practical: balance phases. WC 785.",
       "bsref": "Table 41.3"
     },
@@ -27,7 +27,7 @@
         "C: 100mA high frequency",
         "D: Standard Type A sufficient"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: EV RCDs test DC + pulsating DC residuals M5.7 file3. B Type B. C specialist. D insufficient. Practical: EV dedicated tester. WC 790.",
       "bsref": "722.531.2"
     },
@@ -40,7 +40,7 @@
         "C: Acceptable no action",
         "D: RCD 100mA upgrade"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: ZE<2000\u03a9 compliant, leak indicates fault M5.7 file3. B method difference. C ignore leak. D unnecessary. Practical: leak trace. WC 795.",
       "bsref": "Table 41.5"
     },
@@ -53,7 +53,7 @@
         "C: 500V only control",
         "D: Transformers exempt"
       ],
-      "correctindex": 1,
+      "correct_index": 1,
       "explanation": "Why B correct: Industrial \u2265100M\u03a9 at 1000V PASS M5.7 file3. A all pass. C lower voltage. D required. Practical: isolate sections. WC 800.",
       "bsref": "612.3.2"
     },
@@ -66,7 +66,7 @@
         "C: C3 design calculation issue",
         "D: FI if RCD present"
       ],
-      "correctindex": 2,
+      "correct_index": 2,
       "explanation": "Why C correct: Derated cable cannot carry Ib C3 M5.7 file3. A borderline. B table. D additional. Practical: upsize. WC 805.",
       "bsref": "652.4"
     },
@@ -79,7 +79,7 @@
         "C: Skip R_E if ZE good",
         "D: Clamp all first"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Test individual electrodes + total loop M5.7 file3. B incomplete. C no. D convenient start. Practical: map system. WC 810.",
       "bsref": "612.8"
     },
@@ -92,7 +92,7 @@
         "C: Lighting no IA check",
         "D: RCBO RCD bypass"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: IA=82A <92A required FAIL despite table M5.7 file3. B partial. C required. D no. Practical: both criteria. WC 815.",
       "bsref": "Table 41.2"
     },
@@ -105,7 +105,7 @@
         "C: FAIL contamination",
         "D: 500V retest"
       ],
-      "correctindex": 2,
+      "correct_index": 2,
       "explanation": "Why C correct: <100M\u03a9 indicates contamination FAIL M5.7 file3. A possible. B strict limit. D wrong voltage. Practical: clean investigate. WC 820.",
       "bsref": "612.3"
     },
@@ -118,7 +118,7 @@
         "C: C2 operation risk",
         "D: Not required commercial"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Warning labels C3 M5.7 file3. B over. C partial. D mandatory. Practical: standard labels. WC 825.",
       "bsref": "514.11"
     },
@@ -131,7 +131,7 @@
         "C: Calibration certificate",
         "D: Optional guidance"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: GS38 fused test leads + 30V indication safety M5.7 file3. B partial. C separate. D mandatory. Practical: inspect leads. WC 830.",
       "bsref": "516"
     }

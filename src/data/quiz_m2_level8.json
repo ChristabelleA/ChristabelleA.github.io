@@ -14,7 +14,7 @@
         "C: All G instant",
         "D: Top only"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Each stage Imax>sub*4-10 +\u0394t BS complex T13 M2.24 file3. Ex: 400mA Tier5 only. Practical: Factory floor. WC 320.",
       "bsref": "531.3.2"
     },
@@ -27,7 +27,7 @@
         "C: DC component",
         "D: Thermal MV"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: RMU HRC pre-energy VCB 50kA 3s discrim M2.28 file3 IEC282 EN60947 TCC file1. Ex: 80kA MV 0.1ms. Practical: Ring main. WC 335.",
       "bsref": "536.1"
     },
@@ -40,7 +40,7 @@
         "C: Ex ia 2fault",
         "D: Ex m"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Ex ic EPL low energy runtime safe EPL Gb zone1 M2.26 file3 IEC60079-15 file1. Practical: Wireless sensor. WC 345.",
       "bsref": "522.3"
     },
@@ -53,7 +53,7 @@
         "C: DC fast",
         "D: No interlock"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: ATS short-time >EV max fault discrim M2.28 file3. Practical: Fleet depot. WC 355.",
       "bsref": "536.1"
     },
@@ -66,7 +66,7 @@
         "C: Rogowski",
         "D: 1% CT"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: LPIT voltage optic 0.1s IEC61869 fibre M2.23 file3. Practical: Smart grid. WC 315.",
       "bsref": "Appendix 3"
     },
@@ -79,7 +79,7 @@
         "C: Trefoil fix",
         "D: Ignore"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Imbalance I uneven derate hottest M2.25 file3 App4(15) file1. Practical: Uneven SWA. WC 365.",
       "bsref": "522.1"
     },
@@ -92,7 +92,7 @@
         "C: Single T1",
         "D: No T4"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: 4-stage voltage/current impulse full protect M2.26 file3 EN61643-12 file1. Practical: Telecom. WC 340.",
       "bsref": "534.4"
     },
@@ -105,7 +105,7 @@
         "C: Unbal",
         "D: DC inj"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: G99 THD individual limits M2.27 file3. Practical: Grid code comp. WC 370.",
       "bsref": "445.1"
     },
@@ -118,7 +118,7 @@
         "C: 5mA",
         "D: Manual"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: PRCD auto monthly test portable high risk M2.24 file3 BS60043 file1. Practical: Constr site. WC 380.",
       "bsref": "411.3.3"
     }

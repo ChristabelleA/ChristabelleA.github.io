@@ -14,7 +14,7 @@
         "C: FAIL exceeds 2.3\u03a9 B16",
         "D: RCD required regardless"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Measured Zs=1.12\u03a9 < table max 1.92\u03a9 for B32 confirms compliance M5.4 file3. B IA calculation confirms. C wrong curve. D additional. Practical: verify MCB. WC 620.",
       "bsref": "Table 41.3"
     },
@@ -27,7 +27,7 @@
         "C: AC test only sufficient",
         "D: Selective Type S needed"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Type A general <40ms all multiples + ramp test PASS M5.4 file3. B within limit. C incomplete. D different application. Practical: record ramp current. WC 625.",
       "bsref": "612.9.1"
     },
@@ -40,7 +40,7 @@
         "C: Needs 100mA selective",
         "D: R_i correction optional"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Total ZE = R_E + R_i =475\u03a9 <2000\u03a9 30mA RCD Table 41.5 PASS M5.4 file3. B rod target. C alternative. D required. Practical: multiple rods. WC 630.",
       "bsref": "Table 41.5"
     },
@@ -53,7 +53,7 @@
         "C: FAIL 500V required",
         "D: RCD makes IR irrelevant"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Domestic lighting \u22651M\u03a9 at 250V DC PASS M5.4 file3. B all pass. C industrial. D separate test. Practical: bypass dimmers. WC 635.",
       "bsref": "612.3.2"
     },
@@ -66,7 +66,7 @@
         "C: C2 coordination fail",
         "D: FI standard practice"
       ],
-      "correctindex": 1,
+      "correct_index": 1,
       "explanation": "Why B correct: 32A exceeds 2.5mm\u00b2 ring capacity C3 M5.4 file3. A borderline. C table. D wrong. Practical: 20A RCBO radial. WC 640.",
       "bsref": "652.2"
     },
@@ -79,7 +79,7 @@
         "C: Functional \u2192 RCD \u2192 Zs",
         "D: Earth electrode \u2192 Zs \u2192 RCD"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Zs before RCD tests (RCD trips during Zs), then RCD, functional last M5.4 file3. B wrong order. C incomplete. D electrode first TT. Practical: note RCD trips. WC 645.",
       "bsref": "612.2"
     },
@@ -92,7 +92,7 @@
         "C: FAIL lighting 3% VD",
         "D: RCD bypasses Zs"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Measured exceeds table max Zs=3.7\u03a9 FAIL M5.4 file3. B manufacturer may allow but table governs. C different test. D no. Practical: upsize cable. WC 650.",
       "bsref": "Table 41.2"
     },
@@ -105,7 +105,7 @@
         "C: ZE includes R_i instrument",
         "D: Same test different names"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: R_E electrode quality, ZE = R_E + R_i total loop M5.4 file3. B AC/DC methods. C correction. D separate. Practical: 4-terminal ramp. WC 655.",
       "bsref": "612.8"
     },
@@ -118,7 +118,7 @@
         "C: Mechanical damage risk",
         "D: Colour coding obscured"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Buried accessories not readily accessible C3 M5.4 file3. B minor. C partial. D visible. Practical: shallow chase. WC 660.",
       "bsref": "652.1"
     },
@@ -131,7 +131,7 @@
         "C: 500V industrial only",
         "D: Lighting <1M\u03a9 limit"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: 250V prevents damage to dimmers/LED drivers M5.4 file3. B false. C guidance. D voltage specific. Practical: bypass if possible. WC 665.",
       "bsref": "612.3.1"
     }

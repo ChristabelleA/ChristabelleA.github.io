@@ -1,0 +1,139 @@
+{
+  "quiz": "M6 Earthing Quiz - Level 5 (Advanced Detailed)",
+  "source": "file69 file71 file77 syllabus",
+  "totalquestions": 10,
+  "date": "2026-04-13",
+  "instructions": "MCQ Choose ABCD. Answers are distributed across different option positions. Explanations are detailed and include why the correct answer is correct and why the other options are incorrect.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Which statement best explains why the TT system is especially relevant in Malta and why it often needs RCD protection?",
+      "options": [
+        "A: Because TT uses a PEN conductor and automatically keeps Ze very low",
+        "B: Because TT uses the general mass of earth as the fault return path, so fault current may be limited and RCDs are often needed",
+        "C: Because TT does not require any earth electrode or bonding",
+        "D: Because TT is only used for three-phase industrial motors"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source states that TT is the standard earthing arrangement used in Malta and that its fault current returns through the general mass of earth, which can make disconnection by overcurrent devices difficult, so RCDs are often preferred [file:71][file:69][file:77]. A is wrong because PEN belongs to TN-C-S, not TT. C is false because TT requires an earth electrode and bonding. D is incorrect because TT is a general installation earthing system, not only for motors [file:69][file:77].",
+      "bsref": "M6.4"
+    },
+    {
+      "id": 2,
+      "question": "What is the most accurate purpose of main protective bonding in a building?",
+      "options": [
+        "A: To carry normal load current from all services",
+        "B: To reduce the earth electrode resistance to zero",
+        "C: To make extraneous conductive parts and exposed conductive parts substantially equal in potential",
+        "D: To replace the need for automatic disconnection"
+      ],
+      "correct_index": 2,
+      "explanation": "The correct answer is C because main protective bonding connects metallic services such as pipes and structural steelwork to the earthing system so that accessible metalwork is kept at substantially equal potential [file:69][file:77]. A is wrong because bonding is not for normal load current. B is false because bonding does not reduce earth resistance to zero. D is incorrect because bonding works with automatic disconnection, not instead of it [file:69].",
+      "bsref": "M6.1"
+    },
+    {
+      "id": 3,
+      "question": "A line-to-earth fault on a circuit has fault current determined primarily by which relationship?",
+      "options": [
+        "A: I = U0 / Zs",
+        "B: I = P / V",
+        "C: I = R1 + R2",
+        "D: I = Ze x Zs"
+      ],
+      "correct_index": 0,
+      "explanation": "The correct answer is A because the source gives the fault current formula as I = U0 / Zs, where U0 is the nominal line voltage to earth and Zs is the earth fault loop impedance [file:69][file:77]. B is a power equation and does not determine fault current. C gives a resistance sum, not a current. D is dimensionally incorrect and not used in the fault calculation [file:69].",
+      "bsref": "M6.2"
+    },
+    {
+      "id": 4,
+      "question": "Why is the conductor operating temperature used when checking earth fault loop impedance or cable resistance?",
+      "options": [
+        "A: Because copper resistance falls sharply when loaded",
+        "B: Because fault-current calculations must reflect the higher resistance at working temperature",
+        "C: Because only the neutral conductor heats up",
+        "D: Because the regulatory tables are based on 0 C"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source explains that conductor resistance increases as temperature rises, so the 20 C resistance must be adjusted to the operating temperature when checking fault-loop values and protection performance [file:69]. A is wrong because resistance increases, not falls. C is incorrect because all loaded conductors can warm up. D is false because the reference values are based on 20 C, not 0 C [file:69].",
+      "bsref": "M6.2"
+    },
+    {
+      "id": 5,
+      "question": "Which of the following best describes prospective fault current (PFC)?",
+      "options": [
+        "A: The current that an appliance normally draws during use",
+        "B: The maximum current that may flow at a point during a fault, used for selecting breaking capacity",
+        "C: The leakage current through a person touching a faulty appliance",
+        "D: The current rating printed on the cable sheath"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because PFC refers to the prospective short-circuit or earth-fault current available at a point in the installation, and protective devices must have sufficient breaking capacity to interrupt it safely [file:69]. A describes normal load current, not fault current. C is unrelated. D is wrong because cable sheathing is not the measure of prospective fault current [file:69].",
+      "bsref": "M6.3"
+    },
+    {
+      "id": 6,
+      "question": "What is the main reason BS 7671 requires suitable breaking capacity for fuses and circuit breakers?",
+      "options": [
+        "A: To make the protective device trip faster in normal use",
+        "B: To ensure the device can safely interrupt high fault current without dangerous arcing or damage",
+        "C: To reduce voltage drop in long cables",
+        "D: To eliminate the need for earthing"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source states that when a fault occurs the current can reach hundreds or thousands of amperes, so the device must be able to make and break that current safely without arcing, overheating, or scattering hot particles [file:69]. A is not the aim. C is unrelated to breaking capacity. D is false because protective devices do not eliminate earthing requirements [file:69].",
+      "bsref": "M6.3"
+    },
+    {
+      "id": 7,
+      "question": "Why is the test method for continuity of protective conductors performed with a temporary link between line and cpc at the distribution board?",
+      "options": [
+        "A: To measure the earth electrode resistance directly",
+        "B: To prove continuity of the CPC route and obtain the circuit R1 + R2 value at the furthest point",
+        "C: To check phase sequence on a single-phase circuit",
+        "D: To test the overload setting of the MCB"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source describes linking line and cpc at the board and then checking continuity at outlets, with the final reading giving R1 + R2 for the circuit [file:69]. A is wrong because this is not an earth electrode resistance test. C is unrelated. D is also unrelated because the method checks continuity, not protective-device settings [file:69].",
+      "bsref": "M6.2"
+    },
+    {
+      "id": 8,
+      "question": "What is the best explanation of why ring final circuit testing is needed beyond a simple continuity check?",
+      "options": [
+        "A: Because simple continuity can reveal all interconnections automatically",
+        "B: Because a ring with interconnections can become a spur if a break occurs, creating overload risk",
+        "C: Because ring circuits are not permitted in any installation",
+        "D: Because continuity tests are only needed for lighting circuits"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source explains that interconnections in a ring can create hidden spurs if a break occurs, which is why ring continuity testing must confirm there are no unwanted interconnections [file:69]. A is wrong because a simple continuity check does not detect every interconnection. C is false because ring final circuits are a standard wiring arrangement. D is wrong because ring testing applies to ring final circuits, not lighting circuits [file:69].",
+      "bsref": "M9.1"
+    },
+    {
+      "id": 9,
+      "question": "Which arrangement best matches the purpose of additional protection by a 30 mA RCD under BS 7671?",
+      "options": [
+        "A: It is used to replace earthing on all circuits",
+        "B: It is intended to reduce the risk of electric shock for socket outlets, outdoor portable equipment, bathrooms, and similar higher-risk circuits",
+        "C: It is only used on circuits above 100 A",
+        "D: It is primarily an overload device for motors"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source lists many applications where 30 mA RCDs provide additional protection, especially socket outlets, outdoor equipment, bathrooms, caravans, and similar high-risk circuits [file:69][file:77]. A is wrong because RCDs do not replace earthing. C is false because 30 mA RCDs are generally for final circuits and portable equipment, not only above 100 A. D is incorrect because an RCD is not an overload device [file:69].",
+      "bsref": "M6.5"
+    },
+    {
+      "id": 10,
+      "question": "Why must test records and an appropriate sequence of inspection and testing be completed before energizing a new installation?",
+      "options": [
+        "A: Because testing is optional once the work is complete",
+        "B: Because Part 6 requires verification that the installation is safe and complies as far as practicable before service",
+        "C: Because the supply authority uses the paperwork to calculate the tariff only",
+        "D: Because visual inspection is enough and electrical tests are unnecessary"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source states that after design and installation the system must be inspected and tested before it is put into service, following the Part 6 sequence as far as relevant to prove compliance and safety [file:69]. A is wrong because testing is not optional. C is not the purpose of the testing records. D is false because visual inspection alone is not sufficient; electrical tests are also required [file:69].",
+      "bsref": "M9.1"
+    }
+  ]
+}

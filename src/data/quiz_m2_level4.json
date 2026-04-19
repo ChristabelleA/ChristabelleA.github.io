@@ -14,7 +14,7 @@
         "C: Instant both",
         "D: Type AC sub"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: 300mA Imax 3A >30mA 0.3A ratio10 +time 200ms vs 40ms BS T536.1.12 M2.24 file3. Ex: 1A leak sub only. B: Nuis. C: No. D: DC fail. Practical: Agri livestock. WC 250.",
       "bsref": "531.3.2"
     },
@@ -27,7 +27,7 @@
         "C: Equal",
         "D: No fuse"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Fuse pre-arc I\u00b2t << MCCB magnetic let-through discrim M2.28 file3 manuf TCC file1. Ex: 60kA fuse clear 100ms MCCB hold. Practical: Main incomer. WC 260.",
       "bsref": "536.1"
     },
@@ -40,7 +40,7 @@
         "C: 15A only",
         "D: MCB 32A"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Iz=27*0.94 Ca=25.4 *0.725 ff=18.4>20? Borderline coord M2.26 file3 BS App3 Tbl4D file1. B: No derate. C: Strict. D: Replace. Practical: Period insp uprate. WC 255.",
       "bsref": "435.1"
     },
@@ -53,7 +53,7 @@
         "C: Increased safety e",
         "D: IP54"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Ex d contain explosion IP67 IK10 gas/vapour M2.26 file3 BS EN IEC60079 file1. B: Dust. C: Terminals. D: General. Practical: Fuel zone ATEX. WC 265.",
       "bsref": "522.3"
     },
@@ -66,7 +66,7 @@
         "C: 50kA peak",
         "D: RCD time"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: MCCB short-time 20kA 3s I\u00b2t >> MCB discrim M2.28 file3 BS60947-2 file1. Ex: 15kA fault hold 3s. Practical: Generator changeover. WC 270.",
       "bsref": "536.1"
     },
@@ -79,7 +79,7 @@
         "C: Hall effect DC",
         "D: Whole current"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Rogowski mV out low phase err <1% M2.23 file3. B: High. C: DC. D: Low A. Practical: Retrofit clamp no sat. WC 245.",
       "bsref": "Appendix 3"
     },
@@ -92,7 +92,7 @@
         "C: Cg only",
         "D: Al less"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Proximity >Cg derate AC mutual field heat M2.25 file3 BS App4 file1. B: No. C: Basic. D: Similar. Practical: Trefoil vs flat. WC 275.",
       "bsref": "522.1"
     },
@@ -105,7 +105,7 @@
         "C: MCBO",
         "D: No monitor"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Smart SPD counter Uoc<1.5kV replace M2.26 file3 BS EN61643 file1. Practical: Critical SCADA. WC 268.",
       "bsref": "534.4"
     },
@@ -118,7 +118,7 @@
         "C: SELV",
         "D: UV main"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Contactor typ drop-out 70-80%Un=161-184V OV ok pick M2.27 file3. B: Supply. C: No. D: Sep relay. Practical: Storm OV prot. WC 280.",
       "bsref": "445.1"
     },
@@ -131,7 +131,7 @@
         "C: RF noise",
         "D: I\u00b2R"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: AFDD AI arc pattern >5A series loose M2.26 file3 BS62606 file1. Practical: Domestic fire prev. WC 290.",
       "bsref": "421.1.1"
     }

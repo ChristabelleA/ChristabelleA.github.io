@@ -14,7 +14,7 @@
         "C: Both 50mA let-go",
         "D: Wet safer higher R"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: I=V/R dry I=230/500=0.46A=460mA>>50mA VF, wet 230mA still lethal but path dependent M3.30 file3. B reversed. C below threshold. D wrong wet R lower I higher. Practical: Gloves wet? Dry hands. RCD backup. WC 245.",
       "bsref": "411.5.1"
     },
@@ -27,7 +27,7 @@
         "C: >300ms general",
         "D: Instant magnetic"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: 30mA RCD 5In <40ms shock prot BS531.3 M3.30 file3. B Type F. C TT max. D MCB. Practical: Test 1.5In ramp monthly. WC 240.",
       "bsref": "531.3.2"
     },
@@ -40,7 +40,7 @@
         "C: Isolate-CPR-Defib",
         "D: Move-Check-Pulse"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: FREE protocol safe rescue before aid M3.31 file3. B ABC after safe. C order wrong. D unsafe move. Practical: Malta cert mandatory. WC 238.",
       "bsref": "514.13"
     },
@@ -53,7 +53,7 @@
         "C: No PPE",
         "D: Rubber only"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Incident E=(4.2 V I t)/D\u00b2 approx NFPA70E cat2 for LV M3.32 file3. B low. C deadly. D gloves partial. Practical: CU flash suit FR hood. WC 265.",
       "bsref": "421.1.1"
     },
@@ -66,7 +66,7 @@
         "C: 0.5m",
         "D: Vertical"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: 75\u00b0 angle base=height/4=1m stabilisers tie M3.29 file3. B too far slip. C steep fall. D collapse. Practical: MEWP >2m pref. WC 245.",
       "bsref": "132.14"
     },
@@ -79,7 +79,7 @@
         "C: Water",
         "D: Powder"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Class K wet chem converts oil to soap blanket M3.36 file3. B reignite. C spread. D messy. Practical: Commercial kitchen isolator first. WC 255.",
       "bsref": "561.7"
     },
@@ -92,7 +92,7 @@
         "C: Visual only",
         "D: Voltage stick"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Prove tester on known live, prove dead, retest live after M3.33 file3 EAWR. B induced. C phantom. D no verify. Practical: CAT IV tester. WC 260.",
       "bsref": "132.1"
     },
@@ -105,7 +105,7 @@
         "C: 1000ppm lethal 1hr",
         "D: No toxic elec"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: OSHA TLV 50ppm 400ppm impair judgement fire evac M3.37 file3. B low alarm. C acute. D wrong. Practical: LSZH cables low CO. WC 270.",
       "bsref": "523.9"
     },
@@ -118,7 +118,7 @@
         "C: 50V SELV",
         "D: 100V"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Class 00 500V AC 1000V DC annual test 2.5kV M3.29 file3 EN60903. B class0. C safe. D wrong. Practical: Visual daily leather protectors. WC 275.",
       "bsref": "514.10"
     },
@@ -131,7 +131,7 @@
         "C: Never needed",
         "D: Replace training"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Hierarchy eliminate/control/engineering/PPE/admin M3.29 file3. B wrong order. C unsafe. D partial. Practical: RA method statement. WC 285.",
       "bsref": "132.14"
     }

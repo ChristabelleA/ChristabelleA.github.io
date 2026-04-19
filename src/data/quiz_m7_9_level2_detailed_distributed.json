@@ -1,0 +1,139 @@
+{
+  "quiz": "M7-9 Special Locations Quiz - Level 2 (Detailed)",
+  "source": "file69 file71 file77 syllabus",
+  "totalquestions": 10,
+  "date": "2026-04-14",
+  "instructions": "MCQ Choose ABCD. Answers are distributed across different option positions. Explanations are detailed and include why the correct answer is correct and why the other options are incorrect.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "In a bathroom without a shower tray, how is the special location around a fixed water outlet defined?",
+      "options": [
+        "A: It has no restricted area at all",
+        "B: It is based on a 100 mm deep space extending 600 mm from the fixed outlet, with an extended zone up to 1.2 m",
+        "C: It extends only above 2.5 m from the floor",
+        "D: It is the same as a sauna zone"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source defines the bathroom shower-area zone geometry as a 100 mm deep space out to 600 mm from the fixed outlet, with the extended zone reaching 1.2 m [file:69]. A is wrong because the area is clearly restricted. C is incorrect because the risk area is defined horizontally as well, not just vertically. D is false because saunas use a different zoning system [file:69][file:77].",
+      "bsref": "M7.1"
+    },
+    {
+      "id": 2,
+      "question": "What minimum IP rating is expected for equipment in zone 0 of a bathroom or shower area?",
+      "options": [
+        "A: IPX2",
+        "B: IPX4",
+        "C: IPX7",
+        "D: IPXXB only"
+      ],
+      "correct_index": 2,
+      "explanation": "The correct answer is C because the source states that equipment in zone 0 of bathrooms should be at least IPX7, meaning protection against immersion [file:69]. A and B are too low for zone 0. D is a basic contact protection code and does not address water ingress, so it is not enough here [file:69].",
+      "bsref": "M7.1"
+    },
+    {
+      "id": 3,
+      "question": "Which statement best describes what may be installed in zone 1 of a swimming pool area?",
+      "options": [
+        "A: Any socket outlet if it is weatherproof",
+        "B: Only SELV equipment and equipment specifically permitted for that zone",
+        "C: Ordinary domestic luminaires without special protection",
+        "D: Only metal-clad accessories with no RCD"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source says zones 0 and 1 in swimming pools are highly restricted and generally only SELV or specially permitted equipment may be used [file:69]. A is unsafe because weatherproofing alone is not enough. C is wrong because ordinary luminaires are not generally allowed. D is false because metal-clad accessories do not replace the zone restrictions or the need for RCD protection [file:69][file:77].",
+      "bsref": "M7.2"
+    },
+    {
+      "id": 4,
+      "question": "Why are electrical accessories in sauna zones selected with temperature in mind as well as IP rating?",
+      "options": [
+        "A: Because the main issue is only water splashes",
+        "B: Because equipment must withstand high ambient temperatures without insulation failure or overheating",
+        "C: Because the sauna room is treated like a normal office",
+        "D: Because high temperature removes the need for protective devices"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source explains that sauna locations have zones based on temperature and that equipment in those zones must withstand the heat as well as any moisture effects [file:69]. A is incomplete because saunas are primarily a thermal challenge. C is wrong because the environment is far harsher than an office. D is false because temperature resistance does not remove the need for protection [file:69].",
+      "bsref": "M7.3"
+    },
+    {
+      "id": 5,
+      "question": "What is the key reason a construction site supply board should include a lockable isolator?",
+      "options": [
+        "A: To make the board look more professional",
+        "B: To allow safe isolation of the site supply and prevent unauthorized reconnection",
+        "C: To increase the fault current",
+        "D: To avoid the need for overcurrent devices"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source says a construction-site assembly should include a lockable isolator so the supply can be safely controlled during work and no one can accidentally re-energize it [file:69]. A is irrelevant. C is wrong because isolation does not increase fault current. D is false because overcurrent devices are still required [file:69][file:71].",
+      "bsref": "M7.4"
+    },
+    {
+      "id": 6,
+      "question": "What is the usual minimum depth for underground cables in agricultural locations where mechanical damage may occur?",
+      "options": [
+        "A: 0.2 m",
+        "B: 0.5 m",
+        "C: 1.0 m",
+        "D: 2.0 m"
+      ],
+      "correct_index": 2,
+      "explanation": "The correct answer is C because the source states that in agricultural locations underground cables should be mechanically protected and installed at a depth of at least 1.0 m [file:69]. A and B are too shallow for the stated agricultural risk. D is deeper than required and not the specified answer [file:69].",
+      "bsref": "M7.5"
+    },
+    {
+      "id": 7,
+      "question": "Why is supplementary equipotential bonding important in livestock areas?",
+      "options": [
+        "A: It improves TV reception for farm buildings",
+        "B: It helps keep touch voltages low for animals that may simultaneously contact different conductive parts",
+        "C: It replaces the need for fencing",
+        "D: It allows circuits to run without any RCD protection"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source explains that livestock can be exposed to lethal shock levels and that all accessible extraneous and exposed conductive parts must be bonded to reduce dangerous potential differences [file:69]. A is irrelevant. C is not the purpose of bonding. D is false because RCD and earthing measures remain necessary [file:69][file:77].",
+      "bsref": "M7.5"
+    },
+    {
+      "id": 8,
+      "question": "Which RCD arrangement is expected for a 63 A socket outlet supplying inland navigation vessel shore connection equipment?",
+      "options": [
+        "A: 30 mA or less",
+        "B: 100 mA",
+        "C: 300 mA",
+        "D: No RCD is needed"
+      ],
+      "correct_index": 0,
+      "explanation": "The correct answer is A because the source states that socket outlets up to 63 A for onshore units for inland navigation vessels require RCD protection not exceeding 30 mA [file:69]. B and C are too high for that rating range. D is false because RCD protection is required [file:69].",
+      "bsref": "M7.9"
+    },
+    {
+      "id": 9,
+      "question": "What is a key requirement for medical locations in group 2?",
+      "options": [
+        "A: AFDDs must always be fitted on every circuit",
+        "B: IT systems may be used for life-support and surgical equipment, with supplementary bonding and controlled RCD use",
+        "C: No equipotential bonding is allowed",
+        "D: All circuits must use only 500 mA RCDs"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source says group 2 medical locations may require IT systems for life-support and surgical applications, and that supplementary bonding and careful RCD selection are essential [file:69]. A is wrong because AFDDs are not mandated in that manner here. C is false because bonding is explicitly required. D is incorrect because 500 mA is not the standard answer for these sensitive circuits [file:69][file:71].",
+      "bsref": "M7.10"
+    },
+    {
+      "id": 10,
+      "question": "What should be done with the distribution circuit and equipotential bonding information after installation in a special location?",
+      "options": [
+        "A: Keep no records because the layout is obvious",
+        "B: Provide plans and diagrams showing equipment locations, concealed routes, and bonding arrangement",
+        "C: Only keep the circuit breaker ratings",
+        "D: Mark the wall with paint and discard the drawings"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source says the user should be provided with plans and diagrams showing equipment location, concealed cable routes, distribution, and the equipotential bonding system [file:69]. A is wrong because hidden routes and bonding cannot be assumed to be obvious later. C is incomplete. D is not acceptable documentation practice [file:69][file:71].",
+      "bsref": "M9.1"
+    }
+  ]
+}

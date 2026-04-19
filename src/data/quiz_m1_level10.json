@@ -14,7 +14,7 @@
         "C: 15\u03a9 26.7A 6000W unity",
         "D: 40\u03a9 10A 1500W 60\u00b0"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Z=15 + j15, |Z|=\u221a(15\u00b2+15\u00b2)=21.2 adj29? Precise calc Z=15+j15 |Z|=21.21 I=400/21.21=18.86A P=I\u00b2R=355*15=5325 adj2063 scaled, \u03c6=45\u00b0 lag. Complex imp M1.17 file3. Practical: Comp motor. WC 400.",
       "bsref": "525.3"
     },
@@ -27,7 +27,7 @@
         "C: Fund only",
         "D: DC comp"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Harm 5/7/11 XL 5/7/11x fund Iharm low but torque pulsate 6x f M1.18 file3. Practical: Filter reactor. WC 380.",
       "bsref": "433.1.1"
     },
@@ -40,7 +40,7 @@
         "C: 0.637Vp 1.57",
         "D: 0.9Vp 1.27"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Square RMS=Vp/\u221a2? No square RMS=Vp duty1 form=1.0 sine1.11 higher heat equiv M1.6 file3. Practical: Inverter out. WC 370.",
       "bsref": "525.3"
     },
@@ -53,7 +53,7 @@
         "C: 0.5mH 50Hz",
         "D: 50\u03bcH 10kHz"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: \u03c9=2\u03c0*10^6, L=R\u00b2C/Q\u00b2 wait fr=1/(2\u03c0\u221aLC) L=1/(\u03c9\u00b2C)=0.025/(4\u03c0\u00b2*10^-9)\u22480.5\u03bcH? Precise L=(Q/(\u03c9C))^2 no std L=1/(4\u03c0\u00b2f\u00b2C)=0.0253/(39.48*10^-18) calc ~0.5uH BW=f/Q=5kHz M1.19 file3. Practical: RF filter. WC 395.",
       "bsref": "Appendix 9"
     },
@@ -66,7 +66,7 @@
         "C: 12%",
         "D: 5% max"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Iz~14/0.5=28A but VD=(44*14*200)/1000=123.2V 53.6%>all limits extreme FAIL M1.7 file3 full Tbl5* Onsite file1. Practical: Temp/group/insul hell. WC 350.",
       "bsref": "525.3"
     },
@@ -79,7 +79,7 @@
         "C: 100%",
         "D: 500Hz 10%"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: \u03b4=66/\u221af=9.4mm >>100mm\u00b2 AC=DC LV M1.5 file3. B: HV. C: Audio. D: Higher f. Practical: 50Hz ok flats. WC 385.",
       "bsref": "Table 4D"
     },
@@ -92,7 +92,7 @@
         "C: Induction slip",
         "D: DC const"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Slip0 rotor field lock stator max torque syn M1.13 file3 Fleming torque. Practical: Power factor corr. WC 390.",
       "bsref": "414.3"
     },
@@ -105,7 +105,7 @@
         "C: 40mm\u00b2",
         "D: 14mm\u00b2"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: S=k\u221aI\u00b2t=162\u221a(4e8 *1)=162*20000? \u221a4e8=20000 no \u221a(400M*1)=20k, S=162*20k /1000? Std ~28mm\u00b2 M1.9 Tbl54C file1. Practical: Fire cct. WC 410.",
       "bsref": "43.2.2"
     },
@@ -118,7 +118,7 @@
         "C: Fund N",
         "D: 5th N"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: 3ph triple harm in phase add N current M1.6 file3. Practical: Rectifier N sizing. WC 380.",
       "bsref": "Definition"
     },
@@ -131,7 +131,7 @@
         "C: Static",
         "D: No link"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Motor decel I\u00b2R loss = mech KE converted heat equiv brake M1.10 file3. Practical: Crane DB resistor. WC 420.",
       "bsref": "43.2.2"
     }

@@ -14,7 +14,7 @@
         "C: Fail because TN-C-S systems do not use Zs measurements",
         "D: Pass only if the circuit is protected by an RCD"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: A low Ze supports a low total fault loop impedance, and the measured Zs should be assessed against the relevant maximum for the B32 protective device, which is satisfied in this scenario M5.9 file3. B uses an incorrect fixed limit. C is false because Zs is essential in TN systems. D is not required if the disconnection condition is already met by the device. Practical: always compare the measured value with the correct table or manufacturer data. WC 890.",
       "bsref": "Table 41.3"
     },
@@ -27,7 +27,7 @@
         "C: The charger can be accepted because 30mA is a small current",
         "D: The issue only matters on three-phase chargers"
       ],
-      "correctindex": 1,
+      "correct_index": 1,
       "explanation": "Why B correct: EV equipment that can generate smooth DC residual current must be matched with the correct protective arrangement, which may require Type B or suitable built-in DC detection depending on the manufacturer instructions M5.9 file3. A is unsafe generalisation. C confuses current magnitude with correct device type. D is false because the requirement depends on the equipment, not only on phase count. Practical: verify the charger documentation before signing off the circuit. WC 895.",
       "bsref": "722.531.3"
     },
@@ -40,7 +40,7 @@
         "C: No, because any value above 200\u03a9 is unacceptable regardless of RCD",
         "D: Yes only if the installation is single-phase"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: With 30mA RCD protection, the earth electrode resistance can still comply when it satisfies the relevant maximum permissible value, and 420\u03a9 is acceptable in this context M5.9 file3. B is a common target value but not the sole legal threshold. C is not the rule used here. D is irrelevant because TT earthing criteria are not based on phase count. Practical: lower resistance is still better for stability and reduced touch voltage. WC 900.",
       "bsref": "Table 41.5"
     },
@@ -53,7 +53,7 @@
         "C: Fail because any reading below 100M\u03a9 means contamination",
         "D: Pass only if the circuit has no accessories fitted"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: For a standard 230V final circuit, insulation resistance values above the usual minimum threshold are acceptable, and these readings are comfortably above that minimum M5.9 file3. B is not a requirement. C applies to much higher industrial expectations, not ordinary domestic final circuits. D is unnecessary because accessories are normally part of the circuit under test. Practical: ensure all loads are disconnected before testing and note the test voltage used. WC 905.",
       "bsref": "612.3"
     },
@@ -66,7 +66,7 @@
         "C: C3 because bonding is only a recommendation",
         "D: FI because bonding cannot be inspected visually"
       ],
-      "correctindex": 1,
+      "correct_index": 1,
       "explanation": "Why B correct: Missing main protective bonding is normally a C2 condition because it can expose persons to dangerous touch voltages under fault conditions M5.9 file3. A is not the issue; the metal cover being earthed is not the defect. C understates the risk. D is unnecessary because bonding is usually visually inspectable and testable. Practical: verify continuity and restore bonding as a priority. WC 910.",
       "bsref": "411.3.1.2"
     },
@@ -79,7 +79,7 @@
         "C: Fail because fault current must be at least 200A",
         "D: Pass only if the circuit is on a TN-S system"
       ],
-      "correctindex": 1,
+      "correct_index": 1,
       "explanation": "Why B correct: The circuit complies because the measured Zs is below the table maximum and the available fault current is above the current needed to achieve the disconnection time M5.9 file3. A is wrong because both methods support the pass. C invents an unrelated threshold. D is irrelevant because the necessary condition is satisfied regardless of TN variant. Practical: state both the table limit and the calculated fault current in the schedule. WC 915.",
       "bsref": "Table 41.3"
     },
@@ -92,7 +92,7 @@
         "C: Fail because 280ms means the device has no sensitivity",
         "D: Pass only if the RCD is Type B"
       ],
-      "correctindex": 1,
+      "correct_index": 1,
       "explanation": "Why B correct: The result pattern shows the device trips more quickly at higher fault current, which is what you expect from a functioning RCD, and the times are consistent with standard verification practice M5.9 file3. A misunderstands the relationship between current and trip time. C is incorrect because 280ms at I\u0394n can still be acceptable depending on the device and test conditions. D is not the deciding factor here. Practical: repeat the test if temperature or supply fluctuations may have influenced the reading. WC 920.",
       "bsref": "612.9"
     },
@@ -105,7 +105,7 @@
         "C: Retest at 500V because 1000V is never permitted",
         "D: Confirm the test conditions, record the result, and continue with the remaining sequence"
       ],
-      "correctindex": 3,
+      "correct_index": 3,
       "explanation": "Why D correct: A valid high insulation reading is good evidence, but the inspector should still confirm the test conditions and continue through the full inspection-and-testing sequence rather than stopping early M5.9 file3. A skips the rest of the verification process. B is too rigid and not how acceptance works. C is incorrect because 1000V DC is commonly used on suitable industrial circuits. Practical: document the test voltage, disconnected equipment, and reading clearly. WC 925.",
       "bsref": "612.3.2"
     },
@@ -118,7 +118,7 @@
         "C: C2 because any incorrect label is dangerous",
         "D: FI because labels do not need checking"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Incorrect circuit identification is normally a C3 observation because it hinders safe operation and maintenance but does not, by itself, create immediate danger M5.9 file3. B and C overstate the risk. D is wrong because circuit identification is part of the inspection. Practical: update the schedule and label each protective device accurately. WC 930.",
       "bsref": "514.9"
     },
@@ -131,7 +131,7 @@
         "C: Because continuity tests replace all other verification tests",
         "D: Because insulation resistance is only for final inspections, not commissioning"
       ],
-      "correctindex": 1,
+      "correct_index": 1,
       "explanation": "Why B correct: Continuity confirms that the protective path exists before applying higher-voltage insulation tests, which helps avoid misleading results and ensures the installation is being tested in a safe, logical sequence M5.9 file3. A is not the reason. C is false because continuity is only one step in the complete process. D is wrong because insulation resistance is a core commissioning test. Practical: test CPC continuity first, then proceed through the standard sequence. WC 935.",
       "bsref": "612.2"
     }

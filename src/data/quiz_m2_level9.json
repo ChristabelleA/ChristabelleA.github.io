@@ -14,7 +14,7 @@
         "C: Top heavy trip",
         "D: Single 30mA"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Tiered G/S/F/A Imax logarithmic time BS advanced T14 M2.24 file3. Ex: 50mA bottom only. Practical: Process plant. WC 350.",
       "bsref": "531.3.2"
     },
@@ -27,7 +27,7 @@
         "C: DC component",
         "D: No ring"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: MV striker fuse LV RMU short-time discrim M2.28 file3 IEC282 BS EN TCC file1. Ex: 200kA MV 0.05ms. Practical: Urban ring. WC 365.",
       "bsref": "536.1"
     },
@@ -40,7 +40,7 @@
         "C: 48A",
         "D: MCB 63A"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Multi derate Iz48 Ca0.63=30.24 Cg0.8=24.2 ff0.725=17.6<40 U/S M2.26 file3 App3 T4* file1. Practical: Factory EICR uprate. WC 355.",
       "bsref": "435.1"
     },
@@ -53,7 +53,7 @@
         "C: Ex ia 2fault",
         "D: Ex m"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Ex ic EPL low energy runtime safe EPL Gb zone1 M2.26 file3 IEC60079-15 file1. Practical: Wireless sensor. WC 370.",
       "bsref": "522.3"
     },
@@ -66,7 +66,7 @@
         "C: DC HVDC",
         "D: No ATS"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: ATS withstand wind SC discrim grid code M2.28 file3. Practical: Offshore. WC 385.",
       "bsref": "536.1"
     },
@@ -79,7 +79,7 @@
         "C: PT transfo",
         "D: 1% class"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: LPVT low power voltage trans 0.05s IEC61869 M2.23 file3. Practical: HV sub digital. WC 340.",
       "bsref": "Appendix 3"
     },
@@ -92,7 +92,7 @@
         "C: Trefoil balance",
         "D: Ignore 3ph"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Unbal max I derate all runs to mean + factor M2.25 file3 App4(16) file1. Practical: Phase uneven load. WC 395.",
       "bsref": "522.1"
     },
@@ -105,7 +105,7 @@
         "C: T3 telecom only",
         "D: No N-G"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: PDN cascade telecom protect N-G L-G M2.26 file3 EN61643-21 file1. Practical: 5G tower. WC 360.",
       "bsref": "534.4"
     },
@@ -118,7 +118,7 @@
         "C: Unbal N",
         "D: DC inj 0.5%"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: G99 THD per harm <8% 11th<2% M2.27 file3. Practical: Large PV comp test. WC 390.",
       "bsref": "445.1"
     },
@@ -131,7 +131,7 @@
         "C: 5mA med",
         "D: PRCD only"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: SRCD socket manual/auto test 13A high risk M2.24 file3 BS7288 file1. Practical: Constr extension lead. WC 400.",
       "bsref": "411.3.3"
     }

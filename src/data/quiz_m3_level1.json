@@ -14,7 +14,7 @@
         "C: 1mA let-go",
         "D: 500mA arrest"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Around 50mA through the body can cause ventricular fibrillation, which is often fatal if not interrupted quickly M3.30 file3. B: 10mA is usually perception/tingle. C: 1mA is below let-go. D: 500mA can cause severe burns and arrest but the key teaching value is VF threshold. Practical: 30mA RCDs are used to reduce risk. BS7671 411.5.1.2 file1. WC 236.",
       "bsref": "411.5.1"
     },
@@ -27,7 +27,7 @@
         "C: Short circuit",
         "D: Fire only"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: An RCD detects residual current caused by leakage to earth and disconnects quickly to reduce shock risk M3.30 file3. B and C are mainly the job of fuses/MCBs. D is incomplete because the main purpose is shock protection, although it can also help reduce fire risk. Practical: 30mA RCDs for socket circuits and bathrooms. BS7671 531.3.2 file1. WC 224.",
       "bsref": "531.3.2"
     },
@@ -40,7 +40,7 @@
         "C: Cold water burns",
         "D: Move if breathing"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: The first step is to make the scene safe and isolate the supply before touching the casualty, then assess breathing and start CPR if needed M3.31 file3. B is unsafe if the victim is still live. C is for burns only and not the primary response. D is unsafe because moving the victim can expose you to shock. Practical: Follow safe rescue and emergency response procedures. BS7671 514.13 file1. WC 231.",
       "bsref": "514.13"
     },
@@ -53,7 +53,7 @@
         "C: High VD",
         "D: No RCD"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Correctly rated overload and short-circuit protection disconnects the circuit before overheating can ignite insulation or nearby materials M3.32 file3. B is unsafe because earthing is a safety measure. C is a symptom of a poor design and can increase heating, not prevent fire. D is not the main fire-prevention measure. Practical: choose protective devices and cable sizes correctly. BS7671 421.1.1 file1. WC 242.",
       "bsref": "421.1.1"
     },
@@ -66,7 +66,7 @@
         "C: No helmet",
         "D: No LOTO"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Work at height requires proper access equipment, secure ladders, and fall protection where needed; a risk assessment determines whether additional measures such as harnesses are required M3.29 file3. B is unsafe, C ignores PPE, and D ignores safe isolation. Practical: Use the right access equipment and keep the area tidy. BS7671 132.14 file1. WC 218.",
       "bsref": "132.14"
     },
@@ -79,7 +79,7 @@
         "C: Earth fault",
         "D: RCD"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: The fire triangle consists of fuel, oxygen, and heat/ignition; removing any one of them can stop combustion M3.34 file3. B, C, and D are unrelated to the basic chemistry of fire. Practical: Keep electrical gear cool and avoid ignition sources. BS7671 422.1 file1. WC 226.",
       "bsref": "422.1"
     },
@@ -92,7 +92,7 @@
         "C: Foam",
         "D: Powder ABC"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: CO2 is non-conductive and suitable for electrical fires because it displaces oxygen and leaves no residue M3.36 file3. Water can conduct electricity, foam can be unsafe on live equipment, and powder leaves residue. Practical: Isolate power first if safe, then use the correct extinguisher. BS7671 561.7 file1. WC 233.",
       "bsref": "561.7"
     },
@@ -105,7 +105,7 @@
         "C: No PPE",
         "D: Work alone"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Safe isolation means lockout/tagout, prove dead with a tester, and use proper procedures before work begins M3.33 file3. B is only a secondary technique and does not make live work safe. C and D are unsafe. Practical: Test the tester before and after proving dead. BS7671 132.1 file1. WC 229.",
       "bsref": "132.1"
     },
@@ -118,7 +118,7 @@
         "C: Only heat",
         "D: Water vapour"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Burning PVC can produce corrosive hydrogen chloride fumes and dense smoke, which are dangerous to breathe and can reduce visibility M3.37 file3. B, C, and D ignore the toxic and corrosive nature of smoke. Practical: evacuate and ventilate safely. BS7671 523.9 file1. WC 241.",
       "bsref": "523.9"
     },
@@ -131,7 +131,7 @@
         "C: Class 2 5000V",
         "D: Class 4 36000V"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Class 0 insulated gloves are rated for 1000V AC and are commonly referenced for LV work; the correct class depends on the task and voltage M3.29 file3. B is lower rated, C and D are HV classes. Practical: inspect gloves before use and use leather over-gloves where required. BS7671 514.10 file1. WC 237.",
       "bsref": "514.10"
     }

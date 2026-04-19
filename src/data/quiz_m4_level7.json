@@ -14,7 +14,7 @@
         "C: Yes, thermal insulation does not affect current rating",
         "D: No, because only 10mm\u00b2 may be used for showers"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Thermal insulation, ambient temperature, and grouping all reduce current-carrying capacity, so a 6mm\u00b2 cable that may be acceptable unclipped can become undersized after correction factors are applied M4.8 file3. B is unsafe because size alone does not guarantee compliance. C is false because insulation has a major derating effect. D is too absolute because sizing depends on method and design current. Practical: recalculate with Ci, Ca, and Cg or change the route. WC 420.",
       "bsref": "523.7"
     },
@@ -27,7 +27,7 @@
         "C: No equipment at all is permitted in Zone 2",
         "D: Only SELV luminaires are allowed in every bathroom zone"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Bathroom equipment in Zone 2 must be suitable for the location and comply with the relevant section requirements, including the correct ingress protection and additional protection measures M4.4 file3. B is wrong because a standard 13A twin socket is not allowed there. C is too broad. D is incorrect because Zone 2 allows more than luminaires. Practical: always check the manufacturer's installation zone declaration. WC 415.",
       "bsref": "701.512.3"
     },
@@ -40,7 +40,7 @@
         "C: No, because SWA must always be 4mm\u00b2 outdoors",
         "D: Yes, because voltage drop does not apply to outbuildings"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: The usual limit for a power circuit is 5% of 230V, which is 11.5V, so a drop of 10.2V is within the recommended design limit M4.8 file3. B uses the lighting limit. C is false because cable size depends on design. D is wrong because voltage drop still matters in submains and outbuildings. Practical: future load growth may still justify upsizing. WC 425.",
       "bsref": "525.3"
     },
@@ -53,7 +53,7 @@
         "C: CPCs should always be omitted from metallic containment",
         "D: Ferrous trunking must not be used for AC circuits"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Conductors of the same circuit must be kept together in ferrous containment so their magnetic fields cancel as far as possible and do not cause excessive heating M4.6 file3. B increases induced heating. C is unsafe. D is false because metallic containment is common when correctly arranged. Practical: this is especially important with high-current single-core cables. WC 430.",
       "bsref": "521.5.1"
     },
@@ -66,7 +66,7 @@
         "C: It must only be installed there if hidden behind stored items",
         "D: It does not need labelling if under stairs"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: A consumer unit may be under stairs provided it remains accessible, can be operated safely, and does not obstruct escape or maintenance access M4.7 file3. B is too absolute. C is poor practice because access would be hindered. D is wrong because labelling is still required. Practical: avoid cluttered cupboards and preserve clear working space. WC 435.",
       "bsref": "513.1"
     },
@@ -79,7 +79,7 @@
         "C: Fill with ordinary decorator's caulk only",
         "D: No action is needed in a domestic building"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Where a cable passes through a building element that provides fire separation, the penetration must be sealed so that the original fire-resisting performance is maintained M4.12 file3. B defeats the barrier. C may not provide rated fire stopping. D is incorrect. Practical: use an approved fire-stopping product for the required rating. WC 440.",
       "bsref": "527.2.1"
     },
@@ -92,7 +92,7 @@
         "C: Use only plastic screws to avoid earthing",
         "D: Earthing is optional if the lamp is LED"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: A metal external fitting must be connected to the protective conductor where required and also be suitable for exposure to rain and weather M4.9/10 file3. B and D are unsafe. C does not remove the need for proper protective measures. Practical: check the class of equipment and manufacturer instructions. WC 445.",
       "bsref": "411.3.1.1"
     },
@@ -105,7 +105,7 @@
         "C: 2.5mm\u00b2 copper",
         "D: 6mm\u00b2 copper"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Supplementary bonding is typically 2.5mm\u00b2 if mechanically protected, or 4mm\u00b2 if not mechanically protected M4.10 file3. B is too small. C would only apply when protected. D is generally main bonding territory. Practical: route and clip bonding neatly and accessibly. WC 450.",
       "bsref": "701.415.2"
     },
@@ -118,7 +118,7 @@
         "C: The schedule is optional in domestic work",
         "D: It only matters for three-phase installations"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Circuit identification is part of safe operation and maintenance, so missing or outdated schedules can lead to confusion and incorrect isolation M4.14 file3. B is not enough. C is false. D is wrong because identification matters on all systems. Practical: update schedules at the time of alteration. WC 455.",
       "bsref": "514.9.1"
     },
@@ -131,7 +131,7 @@
         "C: It is acceptable only if no bonding is installed",
         "D: ZE is irrelevant in TT systems with RCDs"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: For a 30mA RCD-protected TT arrangement, the measured external earth fault loop impedance can still be acceptable if it remains within the maximum value used for the required disconnection time M4.5 file3. B is a common practical target, not an absolute rule. C is unrelated. D is false because ZE still matters. Practical: lower values are usually preferred in real installations. WC 460.",
       "bsref": "Table 41.5"
     }

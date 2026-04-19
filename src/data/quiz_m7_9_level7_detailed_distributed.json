@@ -1,0 +1,139 @@
+{
+  "quiz": "M7-9 Special Locations Quiz - Level 7 (Detailed)",
+  "source": "file69 file71 file77 syllabus",
+  "totalquestions": 10,
+  "date": "2026-04-19",
+  "instructions": "MCQ Choose ABCD. Answers are distributed across different option positions. Explanations are detailed and include why the correct answer is correct and why the other options are incorrect.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "In a medical location group 2, which combination best matches the requirements for the power supply to critical medical equipment and the associated final circuits?",
+      "options": [
+        "A: Ordinary TN circuits with no special bonding because the equipment is portable",
+        "B: IT systems for life-support and surgical applications, supplementary equipotential bonding, and unswitched socket outlets with supply indicators",
+        "C: Only SELV circuits may be used for all equipment in group 2",
+        "D: Any socket outlet is acceptable if it is within a lockable room"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source states that IT systems shall be used for equipment and systems in group 2 intended for life support and surgical applications, supplementary equipotential bonding shall be provided, and socket outlets supplying medical equipment must be unswitched and fitted with a supply indicator [file:69]. A is wrong because ordinary arrangements do not address the life-support risk. C is too absolute and does not reflect the section. D is false because room access control does not replace the specified electrical measures [file:69][file:71].",
+      "bsref": "M7.10"
+    },
+    {
+      "id": 2,
+      "question": "What is the correct arrangement for final circuits in medical locations group 1 and group 2 when TN systems are used?",
+      "options": [
+        "A: All final circuits above 6 A must be protected by 100 mA RCDs",
+        "B: Final circuits up to 63 A shall have protection by 30 mA or less RCDs",
+        "C: Final circuits may omit RCD protection if the room is labelled",
+        "D: Only lighting circuits need residual current protection"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source states that for TN systems in groups 1 and 2, final circuits up to 63 A shall have protection by 30 mA or less RCDs [file:69]. A is incorrect because 100 mA is not the requirement for these medical groups. C is false because signage does not remove the shock protection requirement. D is too narrow and misses the stated rule for all qualifying final circuits [file:69][file:71].",
+      "bsref": "M7.10"
+    },
+    {
+      "id": 3,
+      "question": "In a caravan or motor caravan, what is the correct requirement for the supply inlet when interchangeability is needed?",
+      "options": [
+        "A: It should be to BS EN 60309-1 or 2, not more than 1.8 m above ground, readily accessible, and in a suitable enclosure outside the caravan",
+        "B: It may be hidden inside the caravan if the cable is short",
+        "C: It can use any domestic socket because the load is small",
+        "D: It must be more than 2.5 m above ground to avoid tampering"
+      ],
+      "correct_index": 0,
+      "explanation": "The correct answer is A because the source says that, where interchangeability is required, the inlet should conform to BS EN 60309-1 or 2, be no more than 1.8 m above ground, be readily accessible, and be in a suitable enclosure outside the caravan [file:69]. B is wrong because the inlet must be accessible and external. C is false because caravan inlets need the specified connector standard. D is incorrect because the required height is limited, not increased [file:69][file:77].",
+      "bsref": "M7.21"
+    },
+    {
+      "id": 4,
+      "question": "What is the correct moisture-related accessory rating for a caravan installation exposed to weather or spray?",
+      "options": [
+        "A: IP20",
+        "B: IP44",
+        "C: IP55",
+        "D: IPX8"
+      ],
+      "correct_index": 2,
+      "explanation": "The correct answer is C because the source states that any accessory exposed to moisture should be IP55 rated, meaning dustproof and jetproof [file:69]. A and B are too low for the stated exposure. D is for immersion and is not the normal requirement for caravan accessories [file:69][file:77].",
+      "bsref": "M7.21"
+    },
+    {
+      "id": 5,
+      "question": "Which statement is correct for agricultural and horticultural locations regarding socket outlets and residual current protection?",
+      "options": [
+        "A: Socket outlets up to 32 A need 30 mA RCD protection, outlets over 32 A need 100 mA, and all other circuits 300 mA",
+        "B: All socket outlets need 500 mA RCDs only",
+        "C: RCDs are not used because animals can cause nuisance tripping",
+        "D: Only lighting circuits need RCD protection"
+      ],
+      "correct_index": 0,
+      "explanation": "The correct answer is A because the source gives the agricultural protective arrangement as 30 mA for socket outlets up to 32 A, 100 mA for socket outlets over 32 A, and 300 mA for all other circuits [file:69]. B is too high and does not match the section. C is incorrect because the regulations still require RCD protection despite nuisance concerns. D is wrong because many circuits in the location require residual current protection [file:69][file:77].",
+      "bsref": "M7.5"
+    },
+    {
+      "id": 6,
+      "question": "What is the correct cable burial depth for underground cables in arable land serving agricultural or caravan locations?",
+      "options": [
+        "A: 0.25 m",
+        "B: 0.5 m",
+        "C: 0.75 m",
+        "D: 1.0 m"
+      ],
+      "correct_index": 3,
+      "explanation": "The correct answer is D because the source states that where underground cables are installed in arable land, they should be at least 1.0 m deep [file:69]. A, B and C are shallower than the required depth and would not give adequate protection against agricultural operations [file:69][file:77].",
+      "bsref": "M7.5"
+    },
+    {
+      "id": 7,
+      "question": "For marinas, what is the correct location and type of socket outlets used on a floating pontoon or walkway?",
+      "options": [
+        "A: They may be any standard indoor socket if sheltered by a canopy",
+        "B: They should be at least 1 m above the highest water level, but on floating pontoons and walkways this may be reduced to 300 mm",
+        "C: They must be underwater proof and placed at deck level",
+        "D: They are exempt if the marina has a protective earth rod"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source states that marina socket outlets should normally be at least 1 m above the highest water level, but on floating pontoons and walkways the height may be reduced to 300 mm [file:69]. A is too general and ignores the standard height requirement. C is unsafe and contradicts the section. D is false because earthing arrangements do not exempt socket placement rules [file:69][file:77].",
+      "bsref": "M7.9"
+    },
+    {
+      "id": 8,
+      "question": "Which statement best describes the supply cable and protection for mobile or transportable units such as canteens or workshops?",
+      "options": [
+        "A: Ordinary 1.5 mm2 twin-and-earth with 100 mA RCD",
+        "B: HORN-F oil and flame resistant heavy duty rubber cable with minimum 2.5 mm2 copper conductors, plus RCD-based automatic disconnection",
+        "C: Any cable is acceptable because the unit is mobile",
+        "D: Only a fuse at the plug is needed"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source specifies that mobile or transportable units should use HORN-F oil and flame resistant heavy duty rubber cable with a minimum copper conductor size of 2.5 mm2, and automatic disconnection should be by RCD [file:69]. A is too light-duty and not the specified cable type. C is wrong because mobility increases the need for robust protection. D is incomplete and does not satisfy the required protective arrangement [file:69][file:71].",
+      "bsref": "M7.17"
+    },
+    {
+      "id": 9,
+      "question": "For outdoor lighting installations, what minimum protection code is stated for the equipment and what disconnection time is expected for the supply?",
+      "options": [
+        "A: IP20 and 0.4 s",
+        "B: IP44 and 1 s",
+        "C: IP33 and 5 s",
+        "D: IPX8 and 0.2 s"
+      ],
+      "correct_index": 2,
+      "explanation": "The correct answer is C because the source states that equipment for outdoor lighting installations should be at least IP33 rated and that automatic disconnection of supply should occur within 5 s [file:69]. A and B do not match the stated protection code and time. D is for immersion-grade protection and is not the general outdoor lighting requirement [file:69][file:71].",
+      "bsref": "M7.14"
+    },
+    {
+      "id": 10,
+      "question": "In extra-low-voltage lighting installations using bare conductors, what is the correct maximum voltage and what additional safety issue must the designer address?",
+      "options": [
+        "A: 50 V a.c. only, and no special fire measures are needed",
+        "B: 25 V a.c. or 60 V d.c., and protection against fire risk from transformers and short circuits is required",
+        "C: 110 V centre-tapped only, and no isolation is needed",
+        "D: 230 V a.c. provided the conductors are colour coded"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source says that extra-low-voltage lighting with bare conductors is limited to 25 V a.c. or 60 V d.c., and the designer must provide protection against fire risk from the transformer and from short circuits [file:69]. A is incorrect because the bare-conductor system has tighter voltage limits and still needs fire protection. C is the construction-site reduced-low-voltage concept, not the bare-conductor ELV lighting limit. D is far above the permitted voltage and is unsafe [file:69][file:71].",
+      "bsref": "M7.15"
+    }
+  ]
+}

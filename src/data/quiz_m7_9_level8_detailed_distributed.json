@@ -1,0 +1,139 @@
+{
+  "quiz": "M7-9 Special Locations Quiz - Level 8 (Detailed)",
+  "source": "file69 file71 file77 syllabus",
+  "totalquestions": 10,
+  "date": "2026-04-19",
+  "instructions": "MCQ Choose ABCD. Answers are distributed across different option positions. Explanations are detailed and include why the correct answer is correct and why the other options are incorrect.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "In a bathroom installation, what is the correct rule for socket outlets relative to zone 1 and what extra condition must be met if one is installed outside the restricted zone boundary?",
+      "options": [
+        "A: A standard socket outlet may be installed within zone 1 if it has an RCD",
+        "B: Socket outlets other than SELV may not be installed within 3 m of the boundary of zone 1, and where permitted outside the zone they must still suit the location",
+        "C: Any socket outlet is allowed if it is at least IPX4",
+        "D: Socket outlets are only restricted in showers, not baths"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source states that socket outlets other than SELV may not be installed within 3 m of the boundary of zone 1 in bathrooms and shower areas [file:69]. A is wrong because RCD protection does not override the location restriction. C is incorrect because IP rating alone does not permit installation in the prohibited zone. D is false because the restriction applies to both bath and shower locations covered by the section [file:69][file:71].",
+      "bsref": "M7.1"
+    },
+    {
+      "id": 2,
+      "question": "Which statement about swimming pools is correct for equipment in zone 0 and zone 1?",
+      "options": [
+        "A: Zone 0 equipment may be IPX4 if it is fixed",
+        "B: Zone 0 equipment must be SELV, and zone 1 equipment must be designed for the location with supplementary bonding and suitable IP rating",
+        "C: Zone 1 socket outlets are freely allowed if 30 mA RCDs are fitted",
+        "D: Zones 0 and 1 are identical for electrical equipment"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source states that zone 0 in swimming pools requires SELV and that equipment in zones 0 and 1 must follow the special location rules, including bonding and the correct IP rating [file:69]. A is wrong because zone 0 requires SELV, not merely an IP rating. C is false because socket outlets are not generally freely allowed in these zones. D is incorrect because zones 0 and 1 have different extents and equipment permissions [file:69][file:71].",
+      "bsref": "M7.2"
+    },
+    {
+      "id": 3,
+      "question": "For construction and demolition sites, what is the correct protection arrangement for socket outlet circuits rated above 32 A?",
+      "options": [
+        "A: 30 mA RCD protection only",
+        "B: No RCD is required if the cable is armoured",
+        "C: A 500 mA RCD is required",
+        "D: A fuse only, because the site is temporary"
+      ],
+      "correct_index": 2,
+      "explanation": "The correct answer is C because the source states that socket outlet circuits rated above 32 A on construction sites require a 500 mA RCD [file:69]. A is only the requirement for circuits up to 32 A or for additional protection categories, not for this higher rating. B is wrong because armour does not remove the RCD requirement. D is incorrect because temporary status does not eliminate fault protection [file:69][file:71].",
+      "bsref": "M7.4"
+    },
+    {
+      "id": 4,
+      "question": "What is the correct arrangement for protection and wiring on a conductive location with restrictive movement, such as a metal tank or boiler interior?",
+      "options": [
+        "A: Ordinary wiring can be used if the area is inspected monthly",
+        "B: Fixed equipment should use automatic disconnection with supplementary bonding, Class II with 30 mA RCD, electrical separation, or SELV, while hand lamps and portable tools should use SELV or separation",
+        "C: Only overcurrent protection is needed",
+        "D: The safest option is to omit protective conductors completely"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source lists the acceptable protective measures for fixed equipment in restrictive conductive locations as automatic disconnection with supplementary bonding, Class II equipment backed by a 30 mA RCD, electrical separation, or SELV, with hand lamps and tools restricted to SELV or electrical separation [file:69]. A is wrong because inspection does not replace the required protection methods. C is insufficient because the special location requires shock protection, not only overcurrent protection. D is dangerous and contrary to the section [file:69][file:71].",
+      "bsref": "M7.6"
+    },
+    {
+      "id": 5,
+      "question": "In an exhibition, show or stand installation, what is the correct minimum protection and mounting arrangement for socket outlets?",
+      "options": [
+        "A: BS EN 60309-2 IP44 outlets mounted between 0.5 m and 1.5 m above ground, each with individual overcurrent and 30 mA RCD protection",
+        "B: Any socket outlet is acceptable if the stand is indoors",
+        "C: Socket outlets must be less than 0.3 m above ground",
+        "D: An MCB alone is enough because the installation is temporary"
+      ],
+      "correct_index": 0,
+      "explanation": "The correct answer is A because the source states that socket outlets at exhibitions and stands should be to BS EN 60309-2, IP44, mounted between 0.5 m and 1.5 m above ground, and protected individually by overcurrent devices and 30 mA RCDs [file:69]. B is wrong because indoor status does not remove the special requirements. C is not the stated mounting height and would be poorly protected. D is incorrect because RCD protection is specifically required [file:69][file:71].",
+      "bsref": "M7.11"
+    },
+    {
+      "id": 6,
+      "question": "What is the correct requirement for PV system isolation when the installation may run in parallel with the public supply?",
+      "options": [
+        "A: Isolation is needed only on the a.c. side because the inverter converts d.c. to a.c.",
+        "B: Isolation is needed only on the d.c. side because the panels produce direct current",
+        "C: Isolation should be provided on both the d.c. and a.c. sides of the inverter",
+        "D: No isolation is needed if anti-islanding protection is installed"
+      ],
+      "correct_index": 2,
+      "explanation": "The correct answer is C because the source states that PV installations require isolation on both the d.c. and a.c. sides of the inverter [file:69]. A and B are each only half the requirement. D is false because anti-islanding does not replace physical isolation for safe maintenance and switching [file:69][file:71].",
+      "bsref": "M7.12"
+    },
+    {
+      "id": 7,
+      "question": "For a caravan or motor caravan installation, what is the correct requirement for additional protection of all circuits?",
+      "options": [
+        "A: 30 mA or less RCD protection for all circuits",
+        "B: 300 mA RCD protection only for socket outlets",
+        "C: RCD protection is optional if the unit is small",
+        "D: Only the main incoming cable requires RCD protection"
+      ],
+      "correct_index": 0,
+      "explanation": "The correct answer is A because the source states that all circuits in caravans and motor caravans shall be protected by 30 mA or less RCDs [file:69]. B is too high and does not cover all circuits. C is wrong because the section makes the protection mandatory. D is incomplete and misses the requirement for all final circuits within the unit [file:69][file:71].",
+      "bsref": "M7.21"
+    },
+    {
+      "id": 8,
+      "question": "What is the correct supply protection for socket outlets up to 63 A on onshore units supplying inland navigation vessels?",
+      "options": [
+        "A: No residual current protection is required because the supply is shore-based",
+        "B: RCD protection not exceeding 30 mA",
+        "C: RCD protection not exceeding 300 mA",
+        "D: 500 mA RCDs are used only where the cable is buried"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source states that socket outlets up to 63 A for inland navigation vessel shore supplies require RCD protection not exceeding 30 mA [file:69]. A is false because shore supplies still require protection. C is the requirement for outlets over 63 A, not up to 63 A. D is unrelated to the section [file:69][file:71].",
+      "bsref": "M7.30"
+    },
+    {
+      "id": 9,
+      "question": "What is the correct minimum IP and mechanical impact expectation for equipment in amusement devices, fairgrounds and circuses?",
+      "options": [
+        "A: IP20 and IK02",
+        "B: IP44 and suitable for the harsh conditions, with additional protection by 30 mA on lighting, socket outlets up to 32 A and mobile equipment up to 32 A",
+        "C: IPX8 and no RCDs",
+        "D: Only ordinary indoor-rated accessories are required"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source states that equipment in amusement devices, fairgrounds and circuses should be at least IP44, and that additional protection by 30 mA is required for lighting circuits, socket outlet circuits up to 32 A, and mobile equipment supplied by flexible cable up to 32 A [file:69]. A is too low for the environment. C is incorrect because immersion protection is not the issue, and RCDs are required. D is false because the section is explicitly a special location with enhanced protection needs [file:69][file:71].",
+      "bsref": "M7.40"
+    },
+    {
+      "id": 10,
+      "question": "For floor and ceiling heating systems, what is the correct external influence rating and temperature-limiting concept for the design?",
+      "options": [
+        "A: IPX1 for ceilings and IPX7 for floors, with the floor temperature limited where skin or footwear may contact it and the heating zone limited to a maximum of 80C",
+        "B: IP20 for both floors and ceilings and no temperature limit",
+        "C: IPX4 for all heating systems and 125C allowed anywhere",
+        "D: The system needs only overload protection, not temperature control"
+      ],
+      "correct_index": 0,
+      "explanation": "The correct answer is A because the source states that floor and ceiling heating systems require at least IPX1 for ceilings and IPX7 for floors, and that the surface temperature where skin or footwear may contact the floor should be limited, with any heating zone limited to a maximum of 80C [file:69]. B is too low and ignores thermal safety. C is not the stated protection level and the temperature is excessive. D is incorrect because these systems need both electrical and thermal safeguards [file:69][file:71].",
+      "bsref": "M7.53"
+    }
+  ]
+}

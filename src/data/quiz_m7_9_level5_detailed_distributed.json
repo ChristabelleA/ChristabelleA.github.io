@@ -1,0 +1,139 @@
+{
+  "quiz": "M7-9 Special Locations Quiz - Level 5 (Detailed)",
+  "source": "file69 file71 file77 syllabus",
+  "totalquestions": 10,
+  "date": "2026-04-17",
+  "instructions": "MCQ Choose ABCD. Answers are distributed across different option positions. Explanations are detailed and include why the correct answer is correct and why the other options are incorrect.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "A floor heating system is being designed for a bathroom. What is the most important electrical safety condition for the heating element and its associated protective measures?",
+      "options": [
+        "A: The system may run without RCD protection if it is under tiles",
+        "B: The system should be protected by 30 mA RCD additional protection and any conductive parts that are accessible must be properly earthed or covered by a suitable metallic grid",
+        "C: The system is exempt from shock protection because the floor is insulated",
+        "D: The system must only use 300 mA RCD protection"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source states that floor and ceiling heating systems require automatic disconnection with 30 mA RCD protection, and where the system has no exposed conductive parts a metallic grid must be installed and connected to the protective conductor [file:69]. A is wrong because being under tiles does not remove the shock risk. C is false because insulation does not replace automatic disconnection. D is incorrect because 300 mA is not the additional protection level required here [file:69][file:77].",
+      "bsref": "M7.53"
+    },
+    {
+      "id": 2,
+      "question": "Why is a comprehensive installation drawing important for a floor or ceiling heating system?",
+      "options": [
+        "A: Because it helps the customer choose furniture placement",
+        "B: Because it must show the layout so the system can be avoided during future drilling, maintenance or alterations",
+        "C: Because it replaces the need for testing",
+        "D: Because only the supplier needs to know the layout"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source says the designer must provide a detailed plan of the heating system fixed on or adjacent to the distribution board [file:69]. A is irrelevant. C is wrong because drawings never replace testing. D is false because the end user and future installers need the information to avoid damaging the concealed heating circuits [file:69].",
+      "bsref": "M7.53"
+    },
+    {
+      "id": 3,
+      "question": "At an amusement device installation such as a fairground ride, what combination best matches the source requirements?",
+      "options": [
+        "A: IP20 equipment, 100 mA RCDs only, and no periodic testing",
+        "B: Minimum IP44 equipment, 30 mA RCDs for lighting, sockets and mobile equipment up to 32 A, and inspection/testing after each assembly",
+        "C: No bonding is needed because the equipment moves",
+        "D: Only 500 mA RCDs are permitted on all final circuits"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source states that amusement devices, fairgrounds and circuses require at least IP44 equipment, 30 mA additional protection for lighting and socket outlets up to 32 A, and inspection and testing after each on-site assembly [file:69]. A is too weak on protection and omits the mandatory testing. C is wrong because movement increases the need for safe bonding and protection, not lessens it. D is incorrect because 500 mA is not the final-circuit additional protection level for this section [file:69][file:77].",
+      "bsref": "M7.40"
+    },
+    {
+      "id": 4,
+      "question": "What is the correct protective requirement for a supply cable to an exhibition stand origin?",
+      "options": [
+        "A: Time-delayed RCD not exceeding 300 mA at the origin",
+        "B: 30 mA RCD at the origin only",
+        "C: No RCD at the origin if the stand is temporary",
+        "D: 100 mA RCD at the origin and 500 mA at the final socket outlets"
+      ],
+      "correct_index": 0,
+      "explanation": "The correct answer is A because the source says the supply cable to a stand or unit must be protected at the cable origin by a time-delayed RCD of residual current rating not exceeding 300 mA [file:69]. B is too sensitive for the origin protection and does not match the stated requirement. C is false because temporary structures still require protection. D does not match the section\u2019s specified arrangement [file:69].",
+      "bsref": "M7.11"
+    },
+    {
+      "id": 5,
+      "question": "Which statement best describes socket outlet circuits in exhibition stands and shows?",
+      "options": [
+        "A: All final socket circuits up to 32 A require additional protection by 30 mA RCDs",
+        "B: Only lighting circuits require RCD protection",
+        "C: Socket outlets may be omitted from protection if the stand is indoors",
+        "D: RCD protection is only needed for emergency lighting"
+      ],
+      "correct_index": 0,
+      "explanation": "The correct answer is A because the source states that all socket outlet circuits not exceeding 32 A and all other final circuits except emergency lighting require additional protection by 30 mA RCDs [file:69]. B is too narrow. C is false because indoor location does not remove the requirement. D is wrong because emergency lighting is specifically exempted from that particular rule, not singled out as the only circuit needing protection [file:69].",
+      "bsref": "M7.11"
+    },
+    {
+      "id": 6,
+      "question": "When a medical location is classified as group 2, what is the correct approach to socket outlets supplying medical equipment?",
+      "options": [
+        "A: They should be switched only by a local wall switch near the bed",
+        "B: They must be unswitched and fitted with a supply indicator, because the supply must remain suitable for life-support and surgical equipment",
+        "C: They should be protected only by 300 mA RCDs",
+        "D: They are allowed without supplementary equipotential bonding"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source says that in group 2 medical locations, socket outlets supplying medical equipment must be unswitched and fitted with a supply indicator, and the installations are intended for life-support and surgical applications [file:69]. A is unsafe because local switching could interrupt critical loads. C is incorrect because 300 mA is not the key requirement for these circuits. D is false because supplementary equipotential bonding is required in group 2 [file:69][file:77].",
+      "bsref": "M7.10"
+    },
+    {
+      "id": 7,
+      "question": "Why are conductive locations with restrictive movement treated as especially dangerous?",
+      "options": [
+        "A: Because the space is usually dark and noisy",
+        "B: Because a person can touch conductive parts while movement is restricted, making shock consequences more serious",
+        "C: Because the only hazard is dust",
+        "D: Because RCDs are never permitted in such locations"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source explains that in conductive locations with restrictive movement, access is through spaces such as tanks or ducts where bodily movement is limited, increasing the severity of shock risk [file:69]. A is not the principal issue. C is too limited. D is false because RCDs may be part of the protective measures, especially with Class II equipment [file:69].",
+      "bsref": "M7.6"
+    },
+    {
+      "id": 8,
+      "question": "What is the correct protection strategy for fixed equipment in a conductive location with restrictive movement?",
+      "options": [
+        "A: Use only ordinary tools and hope the space is dry",
+        "B: Use automatic disconnection with supplementary bonding, or Class II equipment with 30 mA RCD, or electrical separation, or SELV",
+        "C: Use only 500 mA RCDs on all circuits",
+        "D: Use no earthing because the space is metallic"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source lists the permitted methods for fixed equipment in such locations: ADS with supplementary bonding, Class II equipment backed up by a 30 mA RCD, electrical separation, or SELV [file:69]. A is unsafe and ignores the hazards. C is too weak as an additional protection measure. D is false because metallic surroundings make earthing and bonding even more important [file:69][file:77].",
+      "bsref": "M7.6"
+    },
+    {
+      "id": 9,
+      "question": "What is the most appropriate arrangement for caravans and motor caravans in relation to socket outlets exposed to moisture?",
+      "options": [
+        "A: They can be ordinary indoor accessories because caravans are small",
+        "B: Accessories exposed to moisture should be at least IP55, and the supply inlet should be readily accessible and not more than 1.8 m above ground",
+        "C: The inlet should be hidden inside the caravan to prevent weather damage",
+        "D: A 100 mA RCD is sufficient for the caravan inlet by itself"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source states that caravan accessories exposed to moisture should be IP55 and the inlet should be no more than 1.8 m above ground and readily accessible [file:69]. A is wrong because caravans have movement and environmental exposure. C is incorrect because the inlet must be accessible and correctly enclosed outside. D is too high a residual current rating for the inlet arrangement described [file:69][file:77].",
+      "bsref": "M7.21"
+    },
+    {
+      "id": 10,
+      "question": "What is the main requirement for extra-low-voltage lighting installations with bare conductors?",
+      "options": [
+        "A: They may use up to 100 V a.c. because ELV covers that range",
+        "B: The bare-conductor system must remain within 25 V a.c. or 60 V d.c., and the transformer side must be isolated and protected against short circuits and fire",
+        "C: Bare conductors are only allowed if the lighting is outdoors",
+        "D: No isolation is needed if the supply is ELV"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source states that extra-low-voltage lighting with bare conductors is limited to 25 V a.c. or 60 V d.c. and requires protection against fire risk and short circuits, with suitable transformer-side isolation [file:69]. A is false because 100 V is above the ELV limit. C is not the governing rule. D is wrong because isolation and protective measures are still required even in ELV systems [file:69][file:71].",
+      "bsref": "M7.15"
+    }
+  ]
+}

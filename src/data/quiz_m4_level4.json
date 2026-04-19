@@ -14,7 +14,7 @@
         "C: 6 fittings only",
         "D: No limit diversity"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Total load 200W=0.87A well below B6 thermal pickup ~6A; 1.5mm\u00b2 Iz=18A M4.2 file3 433.1.204 diversity not required fixed lighting. B overload. C conservative. D wrong. Practical: 6A MCB RCBO. WC 340.",
       "bsref": "433.1.204"
     },
@@ -27,7 +27,7 @@
         "C: PVC sleeve insulation",
         "D: DC only"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Single-core AC cables in steel conduit cause eddy heating; all cores together cancel flux M4.6 file3 522.8.9. B worst. C partial. D no heat. Practical: Non-magnetic conduit or trefoil. WC 345.",
       "bsref": "522.8.9"
     },
@@ -40,7 +40,7 @@
         "C: 2.3% lighting",
         "D: No VD buried"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: mV/A/m=11 SWA 2.5mm\u00b2 VD=(11\u00d720\u00d720)/1000=4.4V 1.9% <5% power M4.8 file3 Tbl4B3. B 4mm\u00b2. C half. D required. Practical: 4mm\u00b2 longer run. WC 350.",
       "bsref": "525.3"
     },
@@ -53,7 +53,7 @@
         "C: 60 minutes",
         "D: Metal only"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: 513.1 no fire resistance mandated for domestic CU if accessible; metal preferred M4.7 file3. B/C escape route. D good practice. Practical: RCBO AFDD metal. WC 355.",
       "bsref": "513.1"
     },
@@ -66,7 +66,7 @@
         "C: 1.00",
         "D: 0.71"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Tbl5E Cg=0.81 for 3 multicore cables touching perforated tray M4.8 file3. B 2 cables. C spaced. D 6 cables. Practical: Space or upsize. WC 360.",
       "bsref": "Table 5E"
     },
@@ -79,7 +79,7 @@
         "C: IP44 surge only",
         "D: IP20 sheltered"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: External luminaire IP44 min + RCD additional prot 526.5 M4.9 file3. B no prot. C wrong. D insuff. Practical: SS fixings salt. WC 365.",
       "bsref": "526.5"
     },
@@ -92,7 +92,7 @@
         "C: 25mm\u00b2 steel",
         "D: Inside pipe"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: 544.1.2 bonding mechanically protected G/Y M4.10 file3. B damage. C wrong mat. D impossible. Practical: Accessible clamp. WC 370.",
       "bsref": "544.1.2"
     },
@@ -105,7 +105,7 @@
         "C: IP seal only",
         "D: Flexible bush sufficient"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: 527.2.1 compartmentation penetrations fire stopped equivalent rating M4.12 file3. B wrong. C water. D no. Practical: Intumescent putty. WC 375.",
       "bsref": "527.2.1"
     },
@@ -118,7 +118,7 @@
         "C: Timer only",
         "D: No RCD"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: 427.3 thermostat accessible overtemperature cut-out M4.13 file3. B inaccessible. C partial. D required. Practical: Floor sensor. WC 380.",
       "bsref": "427.3"
     },
@@ -131,7 +131,7 @@
         "C: No diagram needed",
         "D: Voltage only"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: 514.9.1 schedules identify circuits protective device ratings M4.14 file3. B partial. C EICR fail. D insuff. Practical: Laminated A4. WC 385.",
       "bsref": "514.9.1"
     }

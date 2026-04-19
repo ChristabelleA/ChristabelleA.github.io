@@ -1,0 +1,139 @@
+{
+  "quiz": "M7-9 Special Locations Quiz - Level 1 (Detailed)",
+  "source": "file69 file71 file77 syllabus",
+  "totalquestions": 10,
+  "date": "2026-04-14",
+  "instructions": "MCQ Choose ABCD. Answers are distributed across different option positions. Explanations are detailed and include why the correct answer is correct and why the other options are incorrect.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "In a bathroom or shower room, what is the main reason zones are defined around the bath or shower?",
+      "options": [
+        "A: To decide where wallpaper can be fitted",
+        "B: To control the risk of electric shock by limiting what equipment and wiring can be installed near water",
+        "C: To increase the number of socket outlets",
+        "D: To permit any appliance if it is small enough"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source says bathrooms and shower rooms are divided into zones 0, 1 and 2 so that the equipment and wiring allowed there reduces electric shock risk [file:69]. A is unrelated to electrical safety. C is wrong because sockets are heavily restricted in these areas. D is false because size alone does not make equipment suitable [file:69][file:77].",
+      "bsref": "M7.1"
+    },
+    {
+      "id": 2,
+      "question": "Which type of supply is required for most equipment in zone 0 of a bathroom, swimming pool, or sauna area?",
+      "options": [
+        "A: SELV or another very low-voltage supply designed for the zone",
+        "B: Standard 230 V socket outlets",
+        "C: A three-phase supply",
+        "D: Any supply, as long as the circuit is fused"
+      ],
+      "correct_index": 0,
+      "explanation": "The correct answer is A because the source states that zone 0 areas in bathrooms and swimming pools are restricted to SELV, and similar very low-voltage provisions are used in other special locations [file:69]. B and C are too dangerous for such zones. D is wrong because fuses do not make ordinary voltage acceptable in a wet zone [file:69][file:77].",
+      "bsref": "M7.1"
+    },
+    {
+      "id": 3,
+      "question": "What is the minimum rating of RCD protection normally required for low-voltage circuits in bathrooms, swimming pools, caravans, and many other special locations?",
+      "options": [
+        "A: 500 mA",
+        "B: 100 mA",
+        "C: 30 mA or less",
+        "D: No RCD is needed if the cable is new"
+      ],
+      "correct_index": 2,
+      "explanation": "The correct answer is C because the source repeatedly states that low-voltage circuits in these special locations must have 30 mA or less RCD protection [file:69]. A and B are too high for the standard additional-protection requirement in these areas. D is false because cable age does not remove the need for RCD protection [file:69][file:77].",
+      "bsref": "M7.1"
+    },
+    {
+      "id": 4,
+      "question": "What is the main purpose of IP ratings in special locations?",
+      "options": [
+        "A: To show how much current a cable can carry",
+        "B: To indicate the enclosure's protection against access, dust, and water",
+        "C: To prove that the circuit is earthed",
+        "D: To identify the conductor colour code"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source explains that IP codes describe the degree of protection against solid objects and liquids, which is essential in bathrooms, pools, outdoor lighting, and other special locations [file:69]. A is a cable sizing matter, not an IP matter. C is a different safety issue. D is unrelated [file:69].",
+      "bsref": "M7.2"
+    },
+    {
+      "id": 5,
+      "question": "Why are caravan inlets required to be readily accessible and not more than 1.8 m above ground level?",
+      "options": [
+        "A: So that the inlet is easy to reach, disconnect, and inspect safely",
+        "B: So that the caravan can be connected by any domestic plug without testing",
+        "C: To increase the voltage at the inlet",
+        "D: To allow the cable to hang lower for cooling"
+      ],
+      "correct_index": 0,
+      "explanation": "The correct answer is A because the source states that caravan inlets should be readily accessible, outside the caravan, and not more than 1.8 m high, which supports safe connection and disconnection [file:69]. B is wrong because only suitable connectors are used and testing is still required. C is unrelated. D is not a stated design objective [file:69][file:77].",
+      "bsref": "M7.8"
+    },
+    {
+      "id": 6,
+      "question": "Which statement best describes the protection needed for socket outlets in marinas?",
+      "options": [
+        "A: They only need a fuse at the origin",
+        "B: They should be individually protected by RCDs and overcurrent devices, with suitable IP protection",
+        "C: They may be left unprotected because boats are isolated from shore",
+        "D: They must only be supplied at 500 mA"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source says marina socket outlets should be protected individually by RCDs and overcurrent devices, and the equipment must meet the required environmental protection levels [file:69]. A is incomplete and unsafe. C is false because shore supplies still present shock and damage risks. D is too general and does not match the required arrangement [file:69][file:77].",
+      "bsref": "M7.9"
+    },
+    {
+      "id": 7,
+      "question": "What is the main reason construction sites require stronger protection measures than ordinary domestic circuits?",
+      "options": [
+        "A: They are always indoors",
+        "B: They are temporary, exposed to harsh conditions, and have a higher risk of shock and mechanical damage",
+        "C: They never use socket outlets",
+        "D: They do not need inspection after use"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source says construction sites are hazardous areas with increased shock risk and require additional measures such as RCD protection and suitable wiring systems [file:69]. A is wrong because many construction areas are outdoors or semi-open. C is false because socket outlets are common. D is incorrect because inspection and testing are essential [file:69][file:71].",
+      "bsref": "M7.4"
+    },
+    {
+      "id": 8,
+      "question": "Which protection is preferred for socket outlets up to 32 A on construction sites?",
+      "options": [
+        "A: 30 mA RCD additional protection",
+        "B: 300 mA time-delayed RCD only",
+        "C: No RCD if the cable is armored",
+        "D: Only a main switch with no overcurrent device"
+      ],
+      "correct_index": 0,
+      "explanation": "The correct answer is A because the source states that socket outlets up to and including 32 A on construction sites should have protection by automatic disconnection with additional 30 mA RCD protection, or equivalent arrangements as specified [file:69]. B is associated with upstream or specific higher-level fire protection contexts, not the standard socket-outlet rule. C is false because armor does not replace RCD protection. D is unsafe and incomplete [file:69].",
+      "bsref": "M7.4"
+    },
+    {
+      "id": 9,
+      "question": "What is the main safety purpose of supplementary equipotential bonding in locations such as bathrooms and swimming pools?",
+      "options": [
+        "A: To make metal parts look connected",
+        "B: To keep simultaneously accessible metalwork at similar potential so dangerous touch voltages are reduced",
+        "C: To replace insulation resistance testing",
+        "D: To permit higher current ratings for cables"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source explains that supplementary bonding connects exposed and extraneous conductive parts to reduce potential differences and shock risk in special locations [file:69]. A is superficial and wrong. C is false because testing is still required. D is unrelated to bonding [file:69][file:77].",
+      "bsref": "M7.1"
+    },
+    {
+      "id": 10,
+      "question": "Why are medical locations treated as a special case compared with ordinary premises?",
+      "options": [
+        "A: Because they only use extra-low voltage equipment",
+        "B: Because life-support and treatment areas need stricter protection, standby supplies, and carefully selected RCD arrangements",
+        "C: Because no bonding is allowed in hospitals",
+        "D: Because all circuits can be left without testing"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source notes that medical locations, especially groups 1 and 2, require special measures such as standby systems, supplementary bonding, and appropriate RCD selection to avoid unwanted tripping while maintaining safety [file:69]. A is wrong because medical locations may use a range of voltages and equipment types. C is false because bonding is important in medical settings. D is incorrect because verification and testing are essential [file:69][file:71].",
+      "bsref": "M7.10"
+    }
+  ]
+}

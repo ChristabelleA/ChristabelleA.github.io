@@ -63,21 +63,40 @@ for (const path in quizModules) {
   });
 }
 
+
 export default function App() {
   const [selectedQuiz, setSelectedQuiz] = useState<Quiz | null>(null);
   const [started, setStarted] = useState(false);
   const [currentQuestionIdx, setCurrentQuestionIdx] = useState(0);
-  
   // States for MC Quizzes
   const [selectedOption, setSelectedOption] = useState<string | null>(null);
-  
   // States for Free Text Quizzes
   const [freeTextAnswer, setFreeTextAnswer] = useState<string>('');
-  
   // Shared States
   const [isAnswerSubmitted, setIsAnswerSubmitted] = useState(false);
   const [score, setScore] = useState(0);
   const [showResults, setShowResults] = useState(false);
+
+  // Group quizzes by the first part of their name (split by '-')
+  const groupedQuizzes: { [group: string]: Quiz[] } = {};
+  ALL_QUIZZES.forEach(quiz => {
+    const groupKey = (quiz.title.includes(' - ') ? quiz.title.split(' - ')[0] : quiz.title.split('_')[0] || 'Other').replace(/_/g, ' ');
+    if (!groupedQuizzes[groupKey]) groupedQuizzes[groupKey] = [];
+    groupedQuizzes[groupKey].push(quiz);
+  });
+  const groupKeys = Object.keys(groupedQuizzes).sort();
+  // Collapsible state for each group (all collapsed by default)
+  const [collapsedGroups, setCollapsedGroups] = useState<{ [group: string]: boolean }>(
+    () => Object.fromEntries(groupKeys.map(g => [g, true]))
+  );
+  const toggleGroup = (group: string) => {
+    setCollapsedGroups(prev => ({ ...prev, [group]: !prev[group] }));
+  };
+  // Double click handler for quiz
+  const handleQuizDoubleClick = (quiz: Quiz) => {
+    setSelectedQuiz(quiz);
+    setTimeout(() => handleStart(), 0);
+  };
 
   // Helper to reset quiz state
   const resetQuizState = () => {
@@ -111,22 +130,50 @@ export default function App() {
         <div className="glass-panel" style={{ textAlign: 'center' }}>
           <div className="q-badge">Select a Quiz</div>
           <h1 style={{ marginBottom: '2rem' }}>Practice Exams</h1>
-          
-          <div className="options-grid">
-            {ALL_QUIZZES.map(quiz => (
-              <button 
-                key={quiz.id}
-                className={`option-btn ${selectedQuiz?.id === quiz.id ? 'selected' : ''}`}
-                onClick={() => handleSelectQuiz(quiz)}
-              >
-                <div style={{ display: 'flex', flexDirection: 'column', gap: '0.25rem' }}>
-                  <strong style={{ fontSize: '1.1rem', color: 'var(--text-main)' }}>{quiz.name}</strong>
-                  <span style={{ fontSize: '0.9rem', color: 'var(--text-muted)' }}>{quiz.questions.length} questions &bull; {quiz.type === 'free_text' ? 'Self Graded' : 'Multiple Choice'}</span>
-                </div>
-              </button>
+          <div style={{ width: '100%', textAlign: 'left' }}>
+            {groupKeys.map(group => (
+              <div key={group} style={{ marginBottom: '2.5rem' }}>
+                <h2
+                  style={{
+                    fontSize: '1.2rem',
+                    color: 'var(--primary)',
+                    margin: '1.5rem 0 1rem 0',
+                    borderBottom: '1px solid var(--glass-border)',
+                    paddingBottom: '0.25rem',
+                    cursor: 'pointer',
+                    userSelect: 'none',
+                    display: 'flex',
+                    alignItems: 'center',
+                    gap: '0.5rem',
+                  }}
+                  onClick={() => toggleGroup(group)}
+                >
+                  <span style={{ fontSize: '1.3em', transition: 'transform 0.2s', display: 'inline-block' }}>
+                    {collapsedGroups[group] ? '▶' : '▼'}
+                  </span>
+                  {group.replace(/\b\w/g, c => c.toUpperCase())}
+                </h2>
+                {!collapsedGroups[group] && (
+                  <div className="options-grid">
+                    {groupedQuizzes[group].map(quiz => (
+                      <button
+                        key={quiz.id}
+                        className={`option-btn ${selectedQuiz?.id === quiz.id ? 'selected' : ''}`}
+                        onClick={() => handleSelectQuiz(quiz)}
+                        onDoubleClick={() => handleQuizDoubleClick(quiz)}
+                        title="Double click to start"
+                      >
+                        <div style={{ display: 'flex', flexDirection: 'column', gap: '0.25rem' }}>
+                          <strong style={{ fontSize: '1.1rem', color: 'var(--text-main)' }}>{quiz.name}</strong>
+                          <span style={{ fontSize: '0.9rem', color: 'var(--text-muted)' }}>{quiz.questions.length} questions &bull; {quiz.type === 'free_text' ? 'Self Graded' : 'Multiple Choice'}</span>
+                        </div>
+                      </button>
+                    ))}
+                  </div>
+                )}
+              </div>
             ))}
           </div>
-          
           <div className="actions" style={{ justifyContent: 'center', marginTop: '2rem' }}>
             <button className="primary-btn" onClick={handleStart} disabled={!selectedQuiz}>
               Start Quiz

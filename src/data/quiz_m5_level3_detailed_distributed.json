@@ -14,7 +14,7 @@
         "C: L-E open circuit",
         "D: Ring break between L and N"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: N-E ~double L-E/N-E confirms correct ring topology with CPC end-to-end path M5.3 file3. B low N-E. C high L-E. D uneven readings. Practical: expect N-E \u2248 2\u00d7 L-E. WC 565.",
       "bsref": "612.2.5"
     },
@@ -27,7 +27,7 @@
         "C: FAIL lighting <2M\u03a9",
         "D: Retest 500V only"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Lighting 250V DC \u22651M\u03a9 dimmer bypassed PASS M5.3 file3. B not fault. C wrong voltage. D industrial. Practical: document bypass. WC 570.",
       "bsref": "612.3.2"
     },
@@ -40,7 +40,7 @@
         "C: RCD required regardless",
         "D: Lighting B6 only"
       ],
-      "correctindex": 1,
+      "correct_index": 1,
       "explanation": "Why B correct: B16 max Zs=2.3\u03a9 for 0.4s disconnection 0.95\u03a9 PASS M5.3 file3 Tbl41.2. A wrong curve. C additional. D different. Practical: verify MCB type. WC 575.",
       "bsref": "Table 41.2"
     },
@@ -53,7 +53,7 @@
         "C: FAIL general <40ms",
         "D: AC only <300ms"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Type S selective intentional delay >100ms In \u2264500ms 5In M5.3 file3. B fire max. C general. D AC ramp. Practical: coordination upstream. WC 580.",
       "bsref": "612.9.2"
     },
@@ -66,7 +66,7 @@
         "C: Needs 100mA RCD",
         "D: R_E only matters"
       ],
-      "correctindex": 1,
+      "correct_index": 1,
       "explanation": "Why B correct: Total ZE=370\u03a9 <2000\u03a9 limit 30mA RCD Table 41.5 PASS M5.3 file3. A rod target. C alternative. D total ZE. Practical: verify RCD. WC 585.",
       "bsref": "Table 41.5"
     },
@@ -79,7 +79,7 @@
         "C: Functional test only",
         "D: Zs before RCD"
       ],
-      "correctindex": 1,
+      "correct_index": 1,
       "explanation": "Why B correct: Standard sequence t\u0394 0.5/1/5In then ramp M5.3 file3. A partial. C insufficient. D correct order. Practical: record all times. WC 590.",
       "bsref": "612.9"
     },
@@ -92,7 +92,7 @@
         "C: C2 overload risk",
         "D: FI satisfactory"
       ],
-      "correctindex": 1,
+      "correct_index": 1,
       "explanation": "Why B correct: Inappropriate accessory C3 M5.3 file3. A protection issue. C partial. D wrong. Practical: Replace 3A fuse SPUR. WC 595.",
       "bsref": "652.2"
     },
@@ -105,7 +105,7 @@
         "C: IR only sufficient",
         "D: RCD test mandatory"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Standard sequence 612.2 M5.3 file3. B wrong. C incomplete. D if RCD. Practical: document each step. WC 600.",
       "bsref": "612.2"
     },
@@ -118,7 +118,7 @@
         "C: IA current rating",
         "D: Max Zs table lookup only"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: k\u00d7IA determines max Zs for compliance proof M5.3 file3. B wrong. C MCB rating. D partial. Practical: manufacturer data. WC 605.",
       "bsref": "612.11"
     },
@@ -131,7 +131,7 @@
         "C: IP rating test",
         "D: Label position only"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Missing covers expose live parts C2 hazard M5.3 file3. B secondary. C separate. D minor. Practical: all lids secure. WC 610.",
       "bsref": "611.3"
     }

@@ -1,0 +1,139 @@
+{
+  "quiz": "M7-9 Special Locations Quiz - Level 3 (Detailed)",
+  "source": "file69 file71 file77 syllabus",
+  "totalquestions": 10,
+  "date": "2026-04-14",
+  "instructions": "MCQ Choose ABCD. Answers are distributed across different option positions. Explanations are detailed and include why the correct answer is correct and why the other options are incorrect.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is the key difference between zone 1 and zone 2 in a bathroom with a bath?",
+      "options": [
+        "A: Zone 1 is the region immediately around the bath up to 2.25 m high, while zone 2 extends a further 0.6 m beyond zone 1",
+        "B: Zone 1 is outside the bathroom and zone 2 is inside the bath",
+        "C: Zone 1 allows ordinary socket outlets and zone 2 does not",
+        "D: Zone 1 and zone 2 have no difference"
+      ],
+      "correct_index": 0,
+      "explanation": "The correct answer is A because the source defines zone 1 as the area above the bath or shower basin up to 2.25 m, and zone 2 as a further 0.6 m beyond zone 1 [file:69]. B is backwards. C is wrong because ordinary socket outlets are generally not permitted in those zones. D is false because the zones have different extents and restrictions [file:69][file:77].",
+      "bsref": "M7.1"
+    },
+    {
+      "id": 2,
+      "question": "Which statement best describes the requirement for circuits in a bathroom or shower room?",
+      "options": [
+        "A: Only lighting circuits need protection",
+        "B: All low-voltage circuits in or passing through the location must have 30 mA RCD protection or less",
+        "C: RCD protection is optional if the room is tiled",
+        "D: Protection is only needed for outdoor bathrooms"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source explicitly states that all low-voltage circuits in or passing through the bathroom/shower location require 30 mA RCD protection or less [file:69]. A is too narrow. C is false because tiles do not affect the requirement. D is incorrect because the rule applies regardless of whether the bathroom is indoor or outdoor [file:69][file:77].",
+      "bsref": "M7.1"
+    },
+    {
+      "id": 3,
+      "question": "Why are swimming pool zones 0, 1 and 2 measured both horizontally and vertically?",
+      "options": [
+        "A: Because the electrical risk depends only on distance from the pool edge",
+        "B: Because water and touch risk can exist above the pool and around features like diving boards or platforms",
+        "C: Because it is easier for installers to mark on drawings",
+        "D: Because horizontal zones replace the need for IP ratings"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source explains that swimming pool zone boundaries extend horizontally from the pool and vertically above it, and special features like diving boards and viewing galleries also extend the zone [file:69]. A is incomplete. C is not the safety reason. D is false because IP ratings remain necessary alongside zoning [file:69].",
+      "bsref": "M7.2"
+    },
+    {
+      "id": 4,
+      "question": "What minimum protection is required for enclosures in zone 0 of a swimming pool?",
+      "options": [
+        "A: IPX2",
+        "B: IPX4",
+        "C: IPX8",
+        "D: IPXXB"
+      ],
+      "correct_index": 2,
+      "explanation": "The correct answer is C because the source states that zone 0 of a swimming pool requires IPX8, reflecting immersion conditions [file:69]. A and B are insufficient for full submersion. D is only a touch-protection code and does not address water ingress [file:69][file:77].",
+      "bsref": "M7.2"
+    },
+    {
+      "id": 5,
+      "question": "In a sauna, why are zone 3 materials and cable sheaths given very high temperature requirements?",
+      "options": [
+        "A: To protect against frost",
+        "B: To ensure the wiring remains safe and intact under sustained high heat near the heater",
+        "C: Because the room is treated as an ordinary dry office",
+        "D: To allow unprotected spurs from the heater circuit"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source says sauna zone 3 equipment must withstand very high temperatures, and the cable sheaths must tolerate much higher heat than normal [file:69]. A is irrelevant. C is wrong because saunas are one of the hottest special locations. D is unsafe because the heater circuit still needs proper protection and compliant wiring methods [file:69].",
+      "bsref": "M7.3"
+    },
+    {
+      "id": 6,
+      "question": "Which statement best describes the supply arrangement for a mobile or transportable unit?",
+      "options": [
+        "A: The unit should be permanently wired like a fixed house",
+        "B: The supply should be via a suitable flexible connection, with the unit's external socket outlets protected by 30 mA RCDs",
+        "C: The unit should never be isolated",
+        "D: The unit is exempt from overcurrent protection"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source says mobile or transportable units require flexible connection methods and socket outlets used outside the unit need 30 mA RCD protection [file:69]. A is wrong because the structure is movable. C is unsafe because isolation is essential. D is false because overcurrent protection still applies [file:69][file:77].",
+      "bsref": "M7.7"
+    },
+    {
+      "id": 7,
+      "question": "Why are fixed installations in caravans and motor caravans subject to special vibration and movement concerns?",
+      "options": [
+        "A: Because the caravan never moves once manufactured",
+        "B: Because cables and accessories must survive flexible mechanical stress during travel and use",
+        "C: Because only the interior walls matter",
+        "D: Because flexible cables are banned everywhere"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source explains that caravan wiring must account for flexible mechanical stresses caused by movement, vibration and transport [file:69]. A is false because caravans are designed to move. C is too narrow. D is incorrect because flexible cables are often required, not banned [file:69].",
+      "bsref": "M7.8"
+    },
+    {
+      "id": 8,
+      "question": "What is the special requirement for socket outlets at marinas and caravan parks that supply equipment for use outside mobile units?",
+      "options": [
+        "A: They must be protected by 30 mA RCDs and be suitable for the environment",
+        "B: They may be connected directly with no additional protection",
+        "C: They should only be 500 mA RCD protected",
+        "D: They should not be earthed"
+      ],
+      "correct_index": 0,
+      "explanation": "The correct answer is A because the source states that socket outlets in caravan parks and marinas should have 30 mA RCD protection and suitable environmental ratings [file:69]. B is unsafe. C is too high for the required additional protection. D is wrong because earthing remains essential [file:69][file:77].",
+      "bsref": "M7.9"
+    },
+    {
+      "id": 9,
+      "question": "Why must medical group 2 installations pay special attention to unwanted tripping of RCDs?",
+      "options": [
+        "A: Because all RCDs should be removed from hospitals",
+        "B: Because loss of supply to critical medical equipment can create serious danger even when the RCD is working correctly",
+        "C: Because medical areas are never wet",
+        "D: Because RCDs cannot be tested in medical locations"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source says group 2 medical locations must consider unwanted tripping, since critical loads such as life-support and operating-room equipment cannot simply be interrupted [file:69]. A is false because RCDs are still used where appropriate. C is irrelevant. D is wrong because verification and testing are required [file:69][file:71].",
+      "bsref": "M7.10"
+    },
+    {
+      "id": 10,
+      "question": "What is the best description of the main earthing concern in a premises with both electrical and lightning protection earthing systems?",
+      "options": [
+        "A: They should always be kept completely separate with no coordination",
+        "B: They must be connected in a controlled way according to the design so dangerous potential differences are avoided",
+        "C: Lightning protection removes the need for all main bonding",
+        "D: Earth electrodes are only needed if the installation is TT"
+      ],
+      "correct_index": 1,
+      "explanation": "The correct answer is B because the source states that electrical earthing may need to be connected with other earthing systems such as lightning protection in a coordinated way to prevent dangerous differences of potential [file:69][file:71]. A is too absolute and unsafe. C is false because bonding is still required. D is incorrect because additional electrodes and earthing arrangements may be used in multiple systems [file:69][file:77].",
+      "bsref": "M6.6"
+    }
+  ]
+}

@@ -14,7 +14,7 @@
         "C: Instant all",
         "D: Single 30mA"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Tier1 1A/1s >Tier2 3A/500ms >Tier3 0.3A/40ms BS T12 full chain M2.24 file3. Ex: 0.5A leak Tier3 only. Practical: High rise TT. WC 280.",
       "bsref": "531.3.2"
     },
@@ -27,7 +27,7 @@
         "C: Peak asymmetric",
         "D: No MV"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: MV fuse ultra fast pre-arc limit LV fault kA to ACB rating M2.28 file3 BS2692 TCC file1. Ex: 100kA sys fuse 0.001s. Practical: Transformer HV/LV. WC 295.",
       "bsref": "536.1"
     },
@@ -40,7 +40,7 @@
         "C: 10A only",
         "D: Replace all"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: MCB20 < fuse max 0.725*27=19.6 coord M2.26 file3 mixed TCC file1. B: Over. C: Under. D: Modernize. Practical: Hybrid EICR. WC 285.",
       "bsref": "435.1"
     },
@@ -53,7 +53,7 @@
         "C: Ex p purged",
         "D: Ex n normal"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Ex mb direct mb enclosure no int spark IP68 vapours M2.26 file3 IEC60079-18 file1. B: Joint. C: Pressur. D: Runtime. Practical: Sensor pots. WC 300.",
       "bsref": "522.3"
     },
@@ -66,7 +66,7 @@
         "C: DC side",
         "D: No ATS"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: MCCB short-time > PV SC discrim anti-island M2.28 file3 BS60947 file1. Practical: Rooftop hybrid. WC 310.",
       "bsref": "536.1"
     },
@@ -79,7 +79,7 @@
         "C: High offset",
         "D: Burden 10VA"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Closed loop Hall zero offset low err DC/AC M2.23 file3. B: Toroid. C: Open. D: Low. Practical: Net billing bi-flow. WC 275.",
       "bsref": "Appendix 3"
     },
@@ -92,7 +92,7 @@
         "C: 1.2 touch",
         "D: HF skin"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Trefoil sym B cancel proximity=1 AC=DC M2.25 file3 App4(18) file1. B: Flat. C: Multi. D: >1kHz. Practical: 11kV feeder. WC 320.",
       "bsref": "522.1"
     },
@@ -105,7 +105,7 @@
         "C: T3 origin",
         "D: No T3"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: T2 protect T3 from front-of-wave >5m U rise M2.26 file3 EN61643-21 file1. Practical: IT equip. WC 305.",
       "bsref": "534.4"
     },
@@ -118,7 +118,7 @@
         "C: Steady",
         "D: Harm"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Flicker Pst<1 short-term UV mod from Ist<<In M2.27 file3 ESQCR G5.5 file1. Practical: Compresser DOL. WC 330.",
       "bsref": "445.1"
     },
@@ -131,7 +131,7 @@
         "C: Fire only",
         "D: DC smooth"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: RCM continuous monitor alarm >threshold no nuisance M2.24 file3 IEC62020 file1. Practical: Data centre early warn. WC 340.",
       "bsref": "411.3.3"
     }

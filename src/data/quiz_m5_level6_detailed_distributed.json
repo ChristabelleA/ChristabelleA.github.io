@@ -14,7 +14,7 @@
         "C: Fail circuit immediately",
         "D: Test RCD first then Zs"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: RCD trips during Zs indicates additional protection working - record accordingly M5.6 file3. B dangerous. C premature. D sequence Zs before RCD. Practical: note trip level. WC 730.",
       "bsref": "612.11"
     },
@@ -27,7 +27,7 @@
         "C: 6mA DC test current",
         "D: No special tests"
       ],
-      "correctindex": 2,
+      "correct_index": 2,
       "explanation": "Why C correct: Type B requires DC residual current test at 6mA DC M5.6 file3. A partial. B not field. D insufficient. Practical: specialist tester. WC 735.",
       "bsref": "612.9.3"
     },
@@ -40,7 +40,7 @@
         "C: Instrument calibration",
         "D: Same result expected"
       ],
-      "correctindex": 1,
+      "correct_index": 1,
       "explanation": "Why B correct: 4-terminal gold standard, clamp approximate M5.6 file3. A multiple rods. C possible. D no. Practical: use 4-terminal confirmation. WC 740.",
       "bsref": "612.8"
     },
@@ -53,7 +53,7 @@
         "C: 0.2M\u03a9 extra-low",
         "D: 10M\u03a9 high voltage"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: SELV circuits \u22650.5M\u03a9 M5.6 file3. B normal. C too low. D industrial. Practical: test SELV separately. WC 745.",
       "bsref": "612.3"
     },
@@ -66,7 +66,7 @@
         "C: C1 exposed live parts",
         "D: FI if RCD present"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: No isolation means potentially dangerous C2 M5.6 file3. B minor. C no. D insufficient. Practical: install switch. WC 750.",
       "bsref": "652.3"
     },
@@ -79,7 +79,7 @@
         "C: Earth electrode test",
         "D: Correct, then earth fault loop impedance Zs"
       ],
-      "correctindex": 3,
+      "correct_index": 3,
       "explanation": "Why D correct: Continuity \u2192 IR \u2192 Polarity \u2192 Zs \u2192 RCD \u2192 functional M5.6 file3. B last. C TT only. Practical: Zs before RCD trips it. WC 755.",
       "bsref": "612.2"
     },
@@ -92,7 +92,7 @@
         "C: Lighting no Zs limit",
         "D: RCD function bypasses"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Measured 4.2\u03a9 > table 3.7\u03a9 FAIL M5.6 file3. B IA insufficient. C required. D no. Practical: upsize conductors. WC 760.",
       "bsref": "Table 41.2"
     },
@@ -105,7 +105,7 @@
         "C: 500V domestic only",
         "D: Motor exempt IR"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Industrial \u2265100M\u03a9 at appropriate voltage PASS M5.6 file3. B wrong limit. C voltage. D required. Practical: disconnect motor. WC 765.",
       "bsref": "612.3.2"
     },
@@ -118,7 +118,7 @@
         "C: C2 identification fail",
         "D: Code 4 optional"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Missing warning labels C3 M5.6 file3. B over. C partial. D mandatory. Practical: standard label. WC 770.",
       "bsref": "514.11"
     },
@@ -131,7 +131,7 @@
         "C: RCD trips functional",
         "D: Zs changes function"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Functional switching confirms all works correctly after safety tests M5.6 file3. B first dead test. C avoid. D no. Practical: lamps/sockets operate. WC 775.",
       "bsref": "612.12"
     }

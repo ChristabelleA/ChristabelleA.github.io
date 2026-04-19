@@ -14,7 +14,7 @@
         "C: 50mA threshold",
         "D: 12mA safe"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: I=V/R=230/1200=0.192A=192mA well into VF zone M3.30 file3. B factor10. C needs 4.6k\u03a9. D low. Practical: Socket RCD essential wet bathroom. WC 270.",
       "bsref": "411.5.1"
     },
@@ -27,7 +27,7 @@
         "C: Defective slow",
         "D: Overload"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: 35mA near In but 60ms >40ms ideal additional prot - investigate M3.30 file3. B optimistic. C borderline. D wrong. Practical: Appliance test megger. WC 265.",
       "bsref": "531.3.2"
     },
@@ -40,7 +40,7 @@
         "C: Water cool",
         "D: Continue job"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Safe isolate then obs for delayed cardiac/burn effects M3.31 file3. B injury. C shock risk. D negligent. Practical: Call paramedic elec injury. WC 275.",
       "bsref": "514.13"
     },
@@ -53,7 +53,7 @@
         "C: 2m cat3",
         "D: Flash suit"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Simplified Earc approx 4-6cal/cm\u00b2 boundary ~0.8m cat1 PPE M3.32 file3. B wrong. C high. D over. Practical: Label incident energy. WC 280.",
       "bsref": "421.1.1"
     },
@@ -66,7 +66,7 @@
         "C: No guard <2m",
         "D: Harness ladder"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Stability angle contact inspect tag M3.29 file3. B slip. C wrong. D add. Practical: Plywood platform pref. WC 285.",
       "bsref": "132.14"
     },
@@ -79,7 +79,7 @@
         "C: Touch powder",
         "D: Foam stream"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: 1m CO2 cone safe non-cond M3.36 file3. B shock. C cond. D spread. Practical: Evac isol remote. WC 260.",
       "bsref": "561.7"
     },
@@ -92,7 +92,7 @@
         "C: No RA needed",
         "D: Verbal senior"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Live only if dead impossible RA acceptable M3.33 file3. B no. C false. D informal. Practical: Voltage indicator CATIII 600V. WC 290.",
       "bsref": "132.1"
     },
@@ -105,7 +105,7 @@
         "C: No smoke elec",
         "D: CO2 only"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: PVC Dmax high obscures escape M3.37 file3 BS6853. B LSZH. C wrong. D partial. Practical: LS FRLS cables. WC 295.",
       "bsref": "523.9"
     },
@@ -118,7 +118,7 @@
         "C: 1kV daily",
         "D: Visual only"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Class 0 proof 5kV 1min clean dry M3.29 file3 EN60903. B class00. C wrong. D insuff. Practical: Store flat ozone free. WC 270.",
       "bsref": "514.10"
     },
@@ -131,7 +131,7 @@
         "C: Gloves",
         "D: Speed"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Hierarchy elim/sub eng before PPE M3.29 file3. B admin. C PPE. D risk up. Practical: Near miss log revise SWP. WC 300.",
       "bsref": "132.14"
     }

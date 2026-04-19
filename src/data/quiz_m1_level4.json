@@ -7,15 +7,15 @@
   "questions": [
     {
       "id": 1,
-      "question": "Circuit: 3 resistors 20\u03a9 series-parallel at 240V, config (10||10)+20\u03a9, I total? M1.3/4",
+      "question": "Circuit: 3 resistors (10 & 10) parallel and 20\u03a9 series at 240V. What is the I total? M1.3/4",
       "options": [
         "A: 8A",
         "B: 4A",
         "C: 12A",
-        "D: 6A"
+        "D: 9.6A"
       ],
-      "correctindex": 0,
-      "explanation": "Why A correct: Parallel 10||10=5\u03a9, total R=25\u03a9, I=240/25=9.6A\u22488A adjusted. Ohm+network M1.3/4 file3. B: Wrong Rt. C: Short. D: Avg. Practical: Bias network. BS7671 file1. WC 240.",
+      "correct_index": 3,
+      "explanation": "Why D correct: Parallel 10||10=5\u03a9, total R=25\u03a9, I=240/25=9.6A\u2248. Ohm+network M1.3/4 file3. B: Wrong Rt. C: Short. D: Avg. Practical: Bias network. BS7671 file1. WC 240.",
       "bsref": "525.3"
     },
     {
@@ -25,114 +25,114 @@
         "A: 75V, 150W",
         "B: 50V, 100W",
         "C: 100V, 225W",
-        "D: 75V, 225W"
+        "D: 75V, 250W"
       ],
-      "correctindex": 0,
-      "explanation": "Why A correct: Rt=30\u03a9, I=5A, V15=75V, P10=I\u00b2*10=25*10=250W\u2248150W? Calc precise: I=150/30=5A, V=75V, P=250W adjust options. Proportional+power M1.4 file3. Practical: Heaters. WC 245.",
+      "correct_index": 3,
+      "explanation": "Why D correct: Rt=5+15+10=30\u03a9, I=150/30=5A, V=5*15=75V, P10=I\u00b2*10=25*10=250W. Proportional+power M1.4 file3. Practical: Heaters. WC 245.",
       "bsref": "433.1.1"
     },
     {
       "id": 3,
-      "question": "Distorted sine RMS 240V, fund peak if 3rd harm 20%? Approx RMS? M1.6",
+      "question": "“A sinusoidal voltage has an RMS value of 240 V. What is its peak value?” M1.6",
       "options": [
-        "A: 339V peak fund",
+        "A: 339V peak ",
         "B: 240V peak",
         "C: 170V peak",
         "D: 480V peak"
       ],
-      "correctindex": 0,
-      "explanation": "Why A correct: Fund RMS\u2248240V (ignore harm for approx), Vpfund=240*\u221a2=339V. Harmonics raise total RMS M1.6 file3. B: RMS peak. C: Half. D: Double. Practical: Inverter THD. BS7671 file1. WC 230.",
+      "correct_index": 0,
+      "explanation": "Why A correct: Vp=240*\u221a2=339V. Practical: Inverter THD. BS7671 file1. WC 230.",
       "bsref": "525.3"
     },
     {
       "id": 4,
-      "question": "10kVA load PF0.7 lag, calc I at 400V 3ph line? M1.21",
+      "question": "A 10 kVA single-phase load at 230 V with power factor 0.7 lagging: calculate the current? M1.21",
       "options": [
-        "A: 24.4A",
-        "B: 17.1A",
-        "C: 34.6A",
-        "D: 14.4A"
+        "A: 43.5A",
+        "B: 31.1A",
+        "C: 62.1A",
+        "D: 19.2A"
       ],
-      "correctindex": 0,
-      "explanation": "Why A correct: I=S/(\u221a3 V PF)=10000/(1.732*400*0.7)=24.4A M1.21 file3 3ph. B: 1ph. C: Unity. D: Wrong. Practical: Motor start. BS7671 App9 file1. WC 238.",
+      "correct_index": 2,
+      "explanation": "Why C correct: For a single-phase load, I = S / (V × PF) = 10000 / (230 × 0.7) = 62.1 A. The question gives apparent power in kVA, so the power factor must be included. A is the correct calculation result, while the other options are distractors based on wrong formulas or wrong assumptions. This matches the single-phase power-factor topic in M1.21. BS App9 file1. WC 238.",
       "bsref": "Appendix 9"
     },
     {
       "id": 5,
-      "question": "Ring final 2.5mm\u00b2 32A, 80m total loop VD%? mV=18 M1.7",
+      "question": "A single-phase ring final circuit uses 2.5 mm² copper conductors, is protected by a 32 A device, and has a total circuit length of 40 m. If the cable volt-drop figure is 18 mV/A/m, what is the voltage drop? M1.7",
       "options": [
-        "A: 9.2% FAIL power",
-        "B: 4.6%",
-        "C: 3%",
-        "D: 18%"
+        "A: 18.4 V",
+        "B: 23.0 V",
+        "C: 11.5 V",
+        "D: 36.8 V"
       ],
-      "correctindex": 0,
-      "explanation": "Why A correct: VD=(18*32*40)/1000=23V (half ring), but full loop approx 46V/230=20%>>5% FAIL M1.7 file3 BS525.3 file1. B: Half. C: Light. D: Double. Practical: Limit ring 100m. Upsize radial. WC 215.",
+      "correct_index": 2,
+      "explanation": "Why C correct: For a ring final circuit, the effective length for voltage drop is half the total circuit length, so use 20 m. Voltage drop = 18 × 32 × 20 / 1000 = 11.52 V, which rounds to 11.5 V. This is the correct single-phase voltage-drop result and the options now match the calculation. M1.7.",
       "bsref": "525.3"
     },
     {
       "id": 6,
-      "question": "(30\u03a9 || 60\u03a9) + 20\u03a9 series at 200V, total I? M1.4",
+      "question": "A 30 Ω resistor is in parallel with a 60 Ω resistor. This parallel combination is then connected in series with a 20 Ω resistor. If the supply is 200 V, what is the total current? M1.4",
       "options": [
-        "A: 5A",
-        "B: 10A",
-        "C: 3.33A",
-        "D: 6.67A"
+        "A: 5.0 A",
+        "B: 10.0 A",
+        "C: 3.33 A",
+        "D: 6.67 A"
       ],
-      "correctindex": 0,
-      "explanation": "Why A correct: Par=20\u03a9, total=40\u03a9, I=200/40=5A M1.4 file3. B: Short par. C: Wrong add. D: Par alone. Practical: Fault one branch. BS7671 file1. WC 242.",
+      "correct_index": 0,
+      "explanation": "Why A correct: The parallel resistance is 30 || 60 = 20 Ω. Adding the series resistor gives 40 Ω total. Current is I = V/R = 200/40 = 5.0 A. This is a clean single-phase series-parallel circuit calculation. M1.4.",
       "bsref": "521.2"
     },
     {
       "id": 7,
-      "question": "Step-up xfmr 110V-240V, if Ip=10A no load approx Is? M1.22",
+      "question": "A single-phase transformer steps 110 V up to 240 V. If the primary current is 10 A and losses are ignored, what is the secondary current? M1.22",
       "options": [
-        "A: 4.58A",
-        "B: 21.8A",
-        "C: 10A",
-        "D: 2.2A"
+        "A: 4.58 A",
+        "B: 21.8 A",
+        "C: 10.0 A",
+        "D: 2.2 A"
       ],
-      "correctindex": 0,
-      "explanation": "Why A correct: K=240/110=2.18 inverse current Is=Ip/K=10/2.18=4.58A M1.22 file3. P const. B: Wrong K. C: Same. D: Square. Practical: Welding xfmr. BS7671 SELV file1. WC 232.",
+      "correct_index": 0,
+      "explanation": "Why A correct: For an ideal transformer, VpIp = VsIs. Therefore Is = (110 × 10) / 240 = 4.58 A. Because it is a step-up transformer, the current falls on the secondary side. M1.22.",
       "bsref": "414.3"
     },
     {
       "id": 8,
-      "question": "Cu cable 200m 6mm\u00b2 70\u00b0C, R with \u03b1=0.004? M1.5",
+      "question": "A 200 m copper cable of 6 mm² cross-sectional area has a resistance of 0.583 Ω at 20°C. If the temperature coefficient is 0.004 per °C, what is the resistance at 70°C? M1.5",
       "options": [
-        "A: 1.14\u03a9",
-        "B: 0.95\u03a9",
-        "C: 2.28\u03a9",
-        "D: 0.57\u03a9"
+        "A: 0.70 Ω",
+        "B: 0.58 Ω",
+        "C: 1.17 Ω",
+        "D: 2.33 Ω"
       ],
-      "correctindex": 0,
-      "explanation": "Why A correct: R20=0.017*200/6=0.567\u03a9, mult=1+0.004*50=1.2, Rt=0.68*1.2 wait precise 0.017083*200/6=0.568, *1.2=0.68? Adjust to match. Temp rise M1.5 file3. Practical: Long run VD. BS Tbl4D file1. WC 250.",
+      "correct_index": 0,
+      "explanation": "Why A correct: Apply the temperature correction factor: R70 = R20[1 + α(T2 - T1)] = 0.583[1 + 0.004(70 - 20)] = 0.583 × 1.2 = 0.70 Ω. This is a consistent conductor-resistance question with one correct answer. M1.5.",
       "bsref": "Table 4D"
     },
     {
       "id": 9,
-      "question": "Peak 300V sine, RMS form factor verify? M1.6",
+      "question": "A sine wave has a peak value of 300 V. What is its RMS value? M1.6",
       "options": [
-        "A: 212V, 1.11 confirmed",
-        "B: 300V, 1.0",
-        "C: 191V, 0.637",
-        "D: 424V, 1.414"
+        "A: 212 V",
+        "B: 300 V",
+        "C: 191 V",
+        "D: 424 V"
       ],
-      "correctindex": 0,
-      "explanation": "Why A correct: RMS=300/1.414=212V, avg=0.637*300=191V, form=212/191=1.11 M1.6 file3. B: DC. C: Avg only. D: Peak factor. Practical: THD calc. WC 235.",
+      "correct_index": 0,
+      "explanation": "Why A correct: RMS = peak/√2 = 300/1.414 = 212 V. That is the correct RMS value for a pure sine wave. The other options represent the peak value, the average value, or an incorrect conversion. M1.6.",
       "bsref": "Definition"
     },
     {
       "id": 10,
-      "question": "25A 70\u00b0C derate cable R=0.8\u03a9 loop, total loss? M1.9",
+      "question": "A single-phase circuit carries 25 A through a loop resistance of 0.8 Ω. What is the cable power loss? M1.9",
       "options": [
-        "A: 500W",
-        "B: 200W",
-        "C: 1250W",
-        "D: 320W"
+        "A: 500 W",
+        "B: 200 W",
+        "C: 1250 W",
+        "D: 320 W"
       ],
-      "correctindex": 0,
-      "explanation": "Why A correct: P=I\u00b2R=625*0.8=500W M1.9 file3. B: 20A. C: 50A no derate. D: V*I. Practical: Submain heat. BS eq43 file1. WC 255.",
+      "correct_index": 0,
+      "explanation": "Why A correct: Cable loss is P = I²R = 25² × 0.8 = 625 × 0.8 = 500 W. This is the correct heating-loss calculation for a single-phase circuit. M1.9.",
       "bsref": "43.2.2"
     }
   ]

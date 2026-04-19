@@ -14,7 +14,7 @@
         "C: 6mA safe",
         "D: 600mA only burn"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: I=V/R=230/600=0.383A=383mA, far above ventricular fibrillation threshold and dangerous M3.30 file3. B is still hazardous and would require a much higher resistance. C is below likely shock perception. D is numerically wrong. Practical: wet gloves reduce protection; use isolation and RCDs, not PPE alone. WC 285.",
       "bsref": "411.5.1"
     },
@@ -27,7 +27,7 @@
         "C: It proves the circuit is safe",
         "D: The meter is always wrong"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Near-threshold residual current combined with appliance EMI filters and switching transients can trigger nuisance trips, indicating the installation should be reviewed M3.30 file3. B confuses current and overload. C is unsafe because a trip does not guarantee good insulation. D is not a proper diagnosis. Practical: isolate appliances one by one and test insulation resistance. WC 280.",
       "bsref": "531.3.2"
     },
@@ -40,7 +40,7 @@
         "C: Start chest compressions immediately without checking breathing",
         "D: Move them to the bathroom"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: After making the scene safe, a breathing unconscious casualty should be placed in the recovery position if safe and monitored until help arrives M3.31 file3. B and D are unsafe. C is only for unresponsive, not breathing casualties. Practical: assess burns and watch for delayed deterioration. WC 290.",
       "bsref": "514.13"
     },
@@ -53,7 +53,7 @@
         "C: Cat 1 only",
         "D: No arc PPE required"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: 6 cal/cm\u00b2 exceeds basic workwear and fits within typical Category 2 arc-rated PPE ranges, so face protection and rated clothing are appropriate M3.32 file3. B and C are below the required protection level. D ignores the calculated hazard. Practical: use a label and boundary system before opening energised equipment. WC 300.",
       "bsref": "421.1.1"
     },
@@ -66,7 +66,7 @@
         "C: Use thicker gloves",
         "D: Ask someone to watch"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: The hierarchy of control prioritises elimination and substitution, so replacing a ladder with a more stable access platform is the safest improvement M3.29 file3. B, C, and D are weaker administrative or PPE controls. Practical: keep tools away from live parts and minimise work at height time. WC 295.",
       "bsref": "132.14"
     },
@@ -79,7 +79,7 @@
         "C: Foam",
         "D: Wet chemical"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: CO2 is non-conductive and suitable for live electrical equipment because it leaves no residue and does not conduct current M3.36 file3. Water and foam can conduct electricity, and wet chemical is for cooking oil fires. Practical: only fight the fire if trained and safe to do so; otherwise evacuate. WC 285.",
       "bsref": "561.7"
     },
@@ -92,7 +92,7 @@
         "C: A verbal okay from a colleague",
         "D: PPE alone is enough"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Live work is only justifiable when a documented risk assessment shows that de-energising is not reasonably practicable and suitable controls are in place M3.33 file3. B and C are not formal authorisation. D is wrong because PPE is only one control layer. Practical: include method statement, competence, and supervision. WC 300.",
       "bsref": "132.1"
     },
@@ -105,7 +105,7 @@
         "C: The smoke is harmless if the fire is small",
         "D: It improves airflow"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Burning PVC can generate dense smoke and corrosive gases such as hydrogen chloride, making evacuation difficult and irritating the respiratory system M3.37 file3. B and C underestimate the hazard. D is false. Practical: get out low, close doors if safe, and call emergency services. WC 290.",
       "bsref": "523.9"
     },
@@ -118,7 +118,7 @@
         "C: Retest in 6 months without action",
         "D: Use them with cotton gloves"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Gloves failing dielectric leakage criteria must be withdrawn from service even if they look acceptable, because dielectric integrity is what matters M3.29 file3. B is unsafe. C delays a known defect. D does not restore insulation. Practical: follow inspection, test, and storage records carefully. WC 295.",
       "bsref": "514.10"
     },
@@ -131,7 +131,7 @@
         "C: Buy better gloves",
         "D: Work faster to reduce exposure"
       ],
-      "correctindex": 0,
+      "correct_index": 0,
       "explanation": "Why A correct: Repeated near misses indicate a systemic issue, so the hierarchy of control says remove the ladder hazard by using a better access method where practicable M3.29 file3. B and C are weaker controls. D increases risk. Practical: update the risk assessment and record the corrective action. WC 305.",
       "bsref": "132.14"
     }
